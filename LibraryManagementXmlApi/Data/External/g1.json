@@ -1,0 +1,1432 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1000000,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Pei5AF0ccGwC",
+      "etag": "p0YNaMFHTzM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Pei5AF0ccGwC",
+      "volumeInfo": {
+        "title": "Computer Literature Bibliography: 1964-1967",
+        "authors": [
+          "W. W. Youden"
+        ],
+        "publishedDate": "1965",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015086416164"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 392,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.9.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Pei5AF0ccGwC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Pei5AF0ccGwC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=Pei5AF0ccGwC&pg=PA233&dq=programming&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Pei5AF0ccGwC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Pei5AF0ccGwC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=Pei5AF0ccGwC&rdid=book-Pei5AF0ccGwC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com.tr/books/download/Computer_Literature_Bibliography_1964_19.epub?id=Pei5AF0ccGwC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Pei5AF0ccGwC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ePROGRAMMING\u003c/b\u003e NONLINEAR \u003cb\u003ePROGRAMMING\u003c/b\u003e DATALESS \u003cb\u003ePROGRAMMING\u003c/b\u003e PATTERN CLASSIFIER DESIGN BY LINEAR \u003cb\u003ePROGRAMMING\u003c/b\u003e DIAMAG , A MULTI - ACCESS SYSTEM FOR ON - LINE ALGOL \u003cb\u003ePROGRAMMING\u003c/b\u003e AN INTERPRETATIVE INPUT ROUTINE FOR LINEAR \u003cb\u003ePROGRAMMING\u003c/b\u003e STATISTICAL&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "otw9AQAAIAAJ",
+      "etag": "O+5xkNLX5Vs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/otw9AQAAIAAJ",
+      "volumeInfo": {
+        "title": "Computer Literature Bibliography: 1946-1963",
+        "authors": [
+          "W. W. Youden"
+        ],
+        "publishedDate": "1965",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCSC:32106012011760"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 478,
+        "printType": "BOOK",
+        "categories": [
+          "Computer science"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.7.7.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=otw9AQAAIAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=otw9AQAAIAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=otw9AQAAIAAJ&pg=PA293&dq=programming&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=otw9AQAAIAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=otw9AQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=otw9AQAAIAAJ&rdid=book-otw9AQAAIAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com.tr/books/download/Computer_Literature_Bibliography_1946_19.epub?id=otw9AQAAIAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=otw9AQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ePROGRAMMING\u003c/b\u003e CUTTING COSTS WITH LINEAR \u003cb\u003ePROGRAMMING\u003c/b\u003e COMPUTER DESIGN TO FACILITATE LINEAR \u003cb\u003ePROGRAMMING\u003c/b\u003e GESTALT \u003cb\u003ePROGRAMMING\u003c/b\u003e , A NEW CONCEPT IN AUTOMATIC \u003cb\u003ePROGRAMMING\u003c/b\u003e THE PROCEDURE TRANSLATOR , A SYSTEM OF AUTOMATIC \u003cb\u003ePROGRAMMING\u003c/b\u003e AUTOMATIC&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "tqW75bfJkxIC",
+      "etag": "UL+HI4zxIPk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/tqW75bfJkxIC",
+      "volumeInfo": {
+        "title": "Processing",
+        "subtitle": "A Programming Handbook for Visual Designers and Artists",
+        "authors": [
+          "Casey Reas",
+          "Ben Fry"
+        ],
+        "publisher": "MIT Press",
+        "publishedDate": "2007",
+        "description": "An introduction to the ideas of computer programming within the context of the visual arts that also serves as a reference and text for Processing, an open-source programming language designed for creating images, animation, and interactivity.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780262182621"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0262182629"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 737,
+        "printType": "BOOK",
+        "categories": [
+          "Art"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 14,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=tqW75bfJkxIC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=tqW75bfJkxIC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=tqW75bfJkxIC&printsec=frontcover&dq=programming&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=tqW75bfJkxIC&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Processing.html?hl=&id=tqW75bfJkxIC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Processing-sample-pdf.acsm?id=tqW75bfJkxIC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=tqW75bfJkxIC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "An introduction to the ideas of computer programming within the context of the visual arts that also serves as a reference and text for Processing, an open-source programming language designed for creating images, animation, and ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cz9u2mpUrakC",
+      "etag": "IJWampU48bk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cz9u2mpUrakC",
+      "volumeInfo": {
+        "title": "A Selected Annotated Bibliography on the Analysis of Water Resource Systems",
+        "publishedDate": "1969",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "IND:30000090517818"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 504,
+        "printType": "BOOK",
+        "categories": [
+          "Water resources development"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cz9u2mpUrakC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cz9u2mpUrakC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=cz9u2mpUrakC&pg=PA421&dq=programming&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=cz9u2mpUrakC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=cz9u2mpUrakC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=cz9u2mpUrakC&rdid=book-cz9u2mpUrakC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com.tr/books/download/A_Selected_Annotated_Bibliography_on_the.epub?id=cz9u2mpUrakC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cz9u2mpUrakC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ePROGRAMMING\u003c/b\u003e , GEOMETRIC EOMETRIC \u003cb\u003ePROGRAMMING\u003c/b\u003e , NONLINEAR TION , DEMAND FUNCTION , NONLINEAR SE RESERVOIRS , NETWORKS , * LINEAR JECTS , COMPUTER PROGRAMS , LINEAR ILIZATION , * WATER REUSE , * LINEAR NG , DESIGN VALUES , S&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "mZhQAAAAMAAJ",
+      "etag": "4XeAOCitu8w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/mZhQAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Programming in Martin-Löf's Type Theory",
+        "subtitle": "An Introduction",
+        "authors": [
+          "Bengt Nordström",
+          "Kent Petersson",
+          "Jan M. Smith"
+        ],
+        "publishedDate": "1990",
+        "description": "In recent years, several formalisms for program construction have appeared. One such formalism is the type theory developed by Per Martin-Löf. Well suited as a theory for program construction, it makes possible the expression of both specifications and programs within the same formalism. Furthermore, the proof rules can be used to derive a correct program from a specification as well as to verify that a given program has a certain property. This book contains a thorough introduction to type theory, with information on polymorphic sets, subsets, monomorphic sets, and a full set of helpful examples.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015018505134"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 240,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=mZhQAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=mZhQAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=mZhQAAAAMAAJ&q=programming&dq=programming&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=mZhQAAAAMAAJ&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Programming_in_Martin_L%C3%B6f_s_Type_Theory.html?hl=&id=mZhQAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=mZhQAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eprogramming\u003c/b\u003e process and the \u003cb\u003eprogramming\u003c/b\u003e language . The specification process is the ac- tivity of finding and formulating the problem which the program is to solve . This process is not dealt with in this book . We assume that the&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "WpdQAAAAMAAJ",
+      "etag": "TLcgKfqHjr4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/WpdQAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Unifying Theories of Programming",
+        "authors": [
+          "Charles Antony Richard Hoare",
+          "He Jifeng"
+        ],
+        "publishedDate": "1998",
+        "description": "This book provides a synthesis of the theory of programming. It aims to use mathematical theory of programming to provide a similar basis for specification, design and implementation of programs. It is wide ranging both in its subject matter and also in its approach and style. The first five chapters justify and introduce the main concepts and methods to be used within the text, relating the goal of unification to the achievements of other branches of science and mathematics. The remaining chapters introduce more advanced programming language features one by one. The main methods of programming are summarised and concluded in a manner suitable for those already familiar with programming semantics. Definitions are accompanied by examples and the theorems by meticulous proof.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015047062917"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 328,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.11.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=WpdQAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=WpdQAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=WpdQAAAAMAAJ&q=programming&dq=programming&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=WpdQAAAAMAAJ&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Unifying_Theories_of_Programming.html?hl=&id=WpdQAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=WpdQAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eProgramming\u003c/b\u003e BEN - ARI , M. , Mathematical Logic for Computer Science BEST , E. , Semantics of Sequential and Parallel Programs BIRD , R. , and DE MOOR , O. , The Algebra of \u003cb\u003eProgramming\u003c/b\u003e BIRD , R. , and WADLER , P. , Introduction to&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ALvakk-4dfMC",
+      "etag": "OesQBJ1lMzA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ALvakk-4dfMC",
+      "volumeInfo": {
+        "title": "Library of Congress Subject Headings",
+        "authors": [
+          "Library of Congress"
+        ],
+        "publishedDate": "1992",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OSU:32435058897521"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 1358,
+        "printType": "BOOK",
+        "categories": [
+          "Subject headings, Library of Congress"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.6.6.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ALvakk-4dfMC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ALvakk-4dfMC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=ALvakk-4dfMC&pg=PA3687&dq=programming&hl=&cd=7&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=ALvakk-4dfMC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ALvakk-4dfMC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=ALvakk-4dfMC&rdid=book-ALvakk-4dfMC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com.tr/books/download/Library_of_Congress_Subject_Headings.epub?id=ALvakk-4dfMC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ALvakk-4dfMC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eProgramming\u003c/b\u003e SA subdivision \u003cb\u003eProgramming\u003c/b\u003e under individual programmable calculators Programmable controllers [ TJ223.P76 ] UF Controllers , Programmable BT Automatic control Process control NT Sequence controllers , Programmable&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "m6lQAAAAMAAJ",
+      "etag": "Qf0F0neVH10",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/m6lQAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Borland C++ 4.0 Programming for Windows",
+        "authors": [
+          "Paul Yao"
+        ],
+        "publisher": "Random House Puzzles & Games",
+        "publishedDate": "1994",
+        "description": "This book offers Windows and Windows NT programmers a truly authoritative guide to developing applications with Borland's C++ compiler. Presents a wealth of Windows and Windows NT programming techniques and brings Windows programmers up to speed on Windows NT issues and differences.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015032438031"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 826,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.11.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=m6lQAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=m6lQAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=m6lQAAAAMAAJ&q=programming&dq=programming&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=m6lQAAAAMAAJ&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Borland_C++_4_0_Programming_for_Windows.html?hl=&id=m6lQAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=m6lQAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eprogrammers\u003c/b\u003e who work for you who have no previous Windows \u003cb\u003eprogramming\u003c/b\u003e experience ? Assuming that a \u003cb\u003eprogrammer\u003c/b\u003e is proficient in C ++ , the three primary challenges are understanding event - driven \u003cb\u003eprogramming\u003c/b\u003e , controlling graphical&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "180WbYLy0dwC",
+      "etag": "M+FG6+eB7JI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/180WbYLy0dwC",
+      "volumeInfo": {
+        "title": "Fundamentals of Structured Programming Using FORTRAN with SF/k and WATFIV-S",
+        "authors": [
+          "Richard C. Holt",
+          "J. N. P. Hume"
+        ],
+        "publisher": "Reston, Va. : Reston Publishing Company",
+        "publishedDate": "1977",
+        "description": "Introduction to programming; The computer; Structuring control flow; Programming in standard fortran; Modular programming; Searching and sorting; Making sure the program works; Data structures.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "087909303X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780879093037"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 370,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=180WbYLy0dwC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=180WbYLy0dwC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=180WbYLy0dwC&q=programming&dq=programming&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=180WbYLy0dwC&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Fundamentals_of_Structured_Programming_U.html?hl=&id=180WbYLy0dwC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=180WbYLy0dwC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eprogrammer\u003c/b\u003e . Sometimes a \u003cb\u003eprogrammer\u003c/b\u003e can write his program so that it detects and reports bad data . This is called defensive \u003cb\u003eprogramming\u003c/b\u003e . Some programs are written to accept absolutely any data ; after reporting a bad data item , the&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "YL1QAAAAMAAJ",
+      "etag": "FwQ/MChMHqk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/YL1QAAAAMAAJ",
+      "volumeInfo": {
+        "title": "CICS Application and System Programming",
+        "subtitle": "Tools and Techniques",
+        "authors": [
+          "Barry K. Nirmal"
+        ],
+        "publisher": "QED Information Sciences",
+        "publishedDate": "1992",
+        "description": "This book gives you tools--BMS maps, programs, JCL, etc.--you can easily copy to your own data sets, compile or assemble, and execute with little or no change. And it teaches you how to develop similar tools yourself. These utilities solve practical problems commonly faced by application and system programmers and analysts in MVS and DOS/VSE environments.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015025192082"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 568,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=YL1QAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=YL1QAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=YL1QAAAAMAAJ&q=programming&dq=programming&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=YL1QAAAAMAAJ&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/CICS_Application_and_System_Programming.html?hl=&id=YL1QAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=YL1QAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eprogramming\u003c/b\u003e . This book also does not teach the basics of COBOL and assembler lan- guage \u003cb\u003eprogramming\u003c/b\u003e . So , in order to understand the COBOL programs in this book , one should have basic knowledge of COBOL , and in order to understand&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NXoOrjq9XawC",
+      "etag": "ir1nisBgd2w",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NXoOrjq9XawC",
+      "volumeInfo": {
+        "title": "Beginning Object-Oriented Programming with C#",
+        "authors": [
+          "Jack Purdum"
+        ],
+        "publisher": "John Wiley & Sons",
+        "publishedDate": "2012-11-05",
+        "description": "The ideal beginner's guide to C# and object-oriented programming Wrox beginners' guides have the perfect formula for getting programming newcomers up and running. This one introduces beginners to object-oriented programming using C# to demonstrate all of the core constructs of this programming framework. Using real-world situations, you'll discover how to create, test, and deliver your programs and how to work with classes, arrays, collections, and all the elements of object-oriented programming. Covers exactly what beginners, even those with no prior programming experience, need to know to understand object-oriented programming and start writing programs in C# Explains the advantages and disadvantages of C#, and tips for understanding C# syntax Explores properties, encapsulation, and classes; value data types; operands and operators; errors and debugging; variables; and reference types Shows how to use statement repetition and program loops, understand arrays and collections, and write your own classes Also covers inheritance and polymorphism Beginning Object-Oriented Programming with C# uses the tried-and-true Wrox formula for making this popular programming method easy to learn.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781118416471"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1118416473"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 626,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NXoOrjq9XawC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NXoOrjq9XawC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=NXoOrjq9XawC&printsec=frontcover&dq=programming&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=NXoOrjq9XawC&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Beginning_Object_Oriented_Programming_wi.html?hl=&id=NXoOrjq9XawC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Beginning_Object_Oriented_Programming_wi-sample-epub.acsm?id=NXoOrjq9XawC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Beginning_Object_Oriented_Programming_wi-sample-pdf.acsm?id=NXoOrjq9XawC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NXoOrjq9XawC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Beginning Object-Oriented Programming with C#: Teaches programming language fundamentals using C# with Visual Studio 2012 as the programming environment Helps you fully understand how reference and value data types differ and how those ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "pZtQAAAAMAAJ",
+      "etag": "2RJqr1LKIQE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/pZtQAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Perl CGI Programming",
+        "authors": [
+          "Erik Strom"
+        ],
+        "publisher": "Sybex",
+        "publishedDate": "1997",
+        "description": "Experienced HTML authors, Webmaster, and Intranet programmers will find this book one of the fastest ways to learn CGI programming. Topics include catalog, search engine, order forms, database referencing, and user feedback scripts. Real world examples emphasize creating forms and user-driven, interactive Web sites.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015047103349"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 460,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=pZtQAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=pZtQAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=pZtQAAAAMAAJ&q=programming&dq=programming&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=pZtQAAAAMAAJ&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Perl_CGI_Programming.html?hl=&id=pZtQAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=pZtQAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ePROGRAMMERS\u003c/b\u003e Design CCVB . Cobol exp . Call 534-555- server &amp; 5543 от fax 534-555-6544 . xp . Fax \u003cb\u003ePROGRAMMING\u003c/b\u003e MRFS inc . is looking for a Sr. Wisual Windows NT developer . Reas . 3-5 nalysts / yrs . Exp . In C under Windows , software&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "D5dQAAAAMAAJ",
+      "etag": "B15AC9I3yKA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/D5dQAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Real-time Systems and Their Programming Languages",
+        "authors": [
+          "Alan Burns",
+          "Andrew J. Wellings"
+        ],
+        "publisher": "Addison Wesley Publishing Company",
+        "publishedDate": "1990",
+        "description": "A survey of real-time systems and the programming languages used in their development. Shows how modern real-time programming techniques are used in a wide variety of applications, including robotics, factory automation, and control. A critical requirement for such systems is that the software must",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015020839224"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 602,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.11.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=D5dQAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=D5dQAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=D5dQAAAAMAAJ&q=programming&dq=programming&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=D5dQAAAAMAAJ&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Real_time_Systems_and_Their_Programming.html?hl=&id=D5dQAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=D5dQAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A survey of real-time systems and the programming languages used in their development."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "6MuYzgEACAAJ",
+      "etag": "Od085GCXmR8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/6MuYzgEACAAJ",
+      "volumeInfo": {
+        "title": "Programming Languages and Systems",
+        "subtitle": "12th European Symposium on Programming, ESOP 2003, Held as Part of the Joint European Conferences on Theory and Practice of Software, ETAPS 2003, Warsaw, Poland, April 7-11, 2003, Proceedings",
+        "authors": [
+          "Pierpaolo Degano"
+        ],
+        "publisher": "Springer",
+        "publishedDate": "2003-03-14",
+        "description": "This book constitutes the refereed proceedings of the 12th European Symposium on Programming, ESOP 2003, held in Warsaw, Poland, in April 2003. The 25 revised full papers presented together with two invited papers were carefully reviewed and selected from 99 submissions. Among the topics addressed are programming paradigms and their integration, program semantics, calculi of computation, security, advanced type systems, program analysis, program transformation, and practical algorithms based on theoretical developments.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "3540008861"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9783540008866"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 420,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=6MuYzgEACAAJ&dq=programming&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=6MuYzgEACAAJ&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Programming_Languages_and_Systems.html?hl=&id=6MuYzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=6MuYzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book constitutes the refereed proceedings of the 12th European Symposium on Programming, ESOP 2003, held in Warsaw, Poland, in April 2003."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "o-1HAAAAIAAJ",
+      "etag": "Z0pxy6Acd74",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/o-1HAAAAIAAJ",
+      "volumeInfo": {
+        "title": "Computer Organization and Programming",
+        "authors": [
+          "Charles William Gear"
+        ],
+        "publisher": "McGraw-Hill Companies",
+        "publishedDate": "1974",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCAL:$B279178"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 490,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=o-1HAAAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=o-1HAAAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=o-1HAAAAIAAJ&q=programming&dq=programming&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=o-1HAAAAIAAJ&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Computer_Organization_and_Programming.html?hl=&id=o-1HAAAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=o-1HAAAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "eHq9CgAAQBAJ",
+      "etag": "MtyrZ2xVjbw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eHq9CgAAQBAJ",
+      "volumeInfo": {
+        "title": "Start Programming Using HTML, CSS, and JavaScript",
+        "authors": [
+          "Iztok Fajfar"
+        ],
+        "publisher": "CRC Press",
+        "publishedDate": "2015-10-14",
+        "description": "This text is a manual for undergraduate students in engineering and the natural sciences to discover how computer programming works. Using a dialog format between two students and a professor, the text teaches students how the mainstream web languages HTML, CSS, and JavaScript interact and how to harness their capabilities in practical settings. Each chapter focuses on a specific theme supported by a gradual development of engaging worked examples of live web documents and applications using the three languages.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781498731454"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1498731457"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 453,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=eHq9CgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=eHq9CgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=eHq9CgAAQBAJ&printsec=frontcover&dq=programming&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=eHq9CgAAQBAJ&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Start_Programming_Using_HTML_CSS_and_Jav.html?hl=&id=eHq9CgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Start_Programming_Using_HTML_CSS_and_Jav-sample-pdf.acsm?id=eHq9CgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eHq9CgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This text is a manual for undergraduate students in engineering and the natural sciences to discover how computer programming works."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vEXtBwAAQBAJ",
+      "etag": "ASYTR55/Xu8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vEXtBwAAQBAJ",
+      "volumeInfo": {
+        "title": "An Introduction to Programming in Prolog",
+        "authors": [
+          "Patrick Saint-Dizier"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2012-12-06",
+        "description": "This book is an introduction to Prolog (£rQgramming in ~ic). It presents the basic foundations of Prolog and basic and fundamental programming methods. This book is written for programmers familiar with other programming languages, as well as for novices in computer science, willing to have an original introduction to programming. The approach adopted in this book is thus based on methodological elements together with some pragmatic aspects. The book is composed of two parts. In the fIrst part the major aspects of programming in Prolog are presented step by step. Each new aspect is illustrated by short examples and exercises. The second part is composed of more developed examples, which are often games, that illustrate major aspects of artifIcial intelligence. More advanced books are given in the bibliography and will allow the reader to deepen his or her know ledge of Prolog. Prolog was first designed in France at OJ.A., Marseille, with a specific syntax. We have adopted here a more common notation, defIned at Edinburgh, which tends to be an implicit norm. At the end of each chapter of the fIrst part, there are exercises that the reader is invited to do and to test on his or her machine. Complete answers are given in Appendix A, at the end of the book.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781461233329"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1461233321"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 195,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.3.3.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vEXtBwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vEXtBwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=vEXtBwAAQBAJ&printsec=frontcover&dq=programming&hl=&cd=17&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=vEXtBwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=vEXtBwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3095.29,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 2166.7,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=vEXtBwAAQBAJ&rdid=book-vEXtBwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3095290000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 2166700000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/An_Introduction_to_Programming_in_Prolog-sample-pdf.acsm?id=vEXtBwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vEXtBwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The approach adopted in this book is thus based on methodological elements together with some pragmatic aspects. The book is composed of two parts. In the fIrst part the major aspects of programming in Prolog are presented step by step."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "kRgTAQAAMAAJ",
+      "etag": "4MgkZRpzkKQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/kRgTAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Dr. Dobb's Journal of Software Tools for the Professional Programmer",
+        "publishedDate": "1988",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "CHI:51518708"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 664,
+        "printType": "BOOK",
+        "categories": [
+          "Microcomputers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.9.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=kRgTAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=kRgTAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=kRgTAQAAMAAJ&q=programming&dq=programming&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=kRgTAQAAMAAJ&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Dr_Dobb_s_Journal_of_Software_Tools_for.html?hl=&id=kRgTAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=kRgTAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eProgramming\u003c/b\u003e ? One \u003cb\u003eprogramming\u003c/b\u003e paradigm that has become extremely popular of late is object - oriented \u003cb\u003eprogramming\u003c/b\u003e . Object - oriented is the current vogue word , displacing structured as syn- onymous with whatever is good and true and&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "G8w7zgEACAAJ",
+      "etag": "jj7vEQ2ZCrQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/G8w7zgEACAAJ",
+      "volumeInfo": {
+        "title": "Computer Programming and Cyber Security for Beginners",
+        "subtitle": "This Book Includes: Python Machine Learning, SQL, Linux, Hacking with Kali Linux, Ethical Hacking. Coding and Cybersecurity Fundamentals.",
+        "authors": [
+          "Zach Codings"
+        ],
+        "publishedDate": "2021-02-05",
+        "description": "55% OFF for bookstores! Do you feel that informatics is indispensable in today's increasingly digital world? Your customers never stop to use this book!",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1801444374"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781801444378"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 410,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=G8w7zgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=G8w7zgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=G8w7zgEACAAJ&dq=programming&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=G8w7zgEACAAJ&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Computer_Programming_and_Cyber_Security.html?hl=&id=G8w7zgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=G8w7zgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Do you feel that informatics is indispensable in today&#39;s increasingly digital world? Your customers never stop to use this book!"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3SGRQwAACAAJ",
+      "etag": "M9TNwn+X2w0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3SGRQwAACAAJ",
+      "volumeInfo": {
+        "title": "Exploring Computer Science with Scheme",
+        "authors": [
+          "Oliver Grillmeyer"
+        ],
+        "publisher": "Springer",
+        "publishedDate": "1998-10-30",
+        "description": "A presentation of the central and basic concepts, techniques, and tools of computer science, with the emphasis on presenting a problem-solving approach and on providing a survey of all of the most important topics covered in degree programmes. Scheme is used throughout as the programming language and the author stresses a functional programming approach to create simple functions so as to obtain the desired programming goal. Such simple functions are easily tested individually, which greatly helps in producing programs that work correctly first time. Throughout, the author aids to writing programs, and makes liberal use of boxes with \"Mistakes to Avoid.\" Programming examples include: * abstracting a problem; * creating pseudo code as an intermediate solution; * top-down and bottom-up design; * building procedural and data abstractions; * writing progams in modules which are easily testable. Numerous exercises help readers test their understanding of the material and develop ideas in greater depth, making this an ideal first course for all students coming to computer science for the first time.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0387948953"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780387948959"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 582,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3SGRQwAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3SGRQwAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=3SGRQwAACAAJ&dq=programming&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=3SGRQwAACAAJ&dq=programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Exploring_Computer_Science_with_Scheme.html?hl=&id=3SGRQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3SGRQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A presentation of the central and basic concepts, techniques, and tools of computer science, with the emphasis on presenting a problem-solving approach and on providing a survey of all of the most important topics covered in degree ..."
+      }
+    }
+  ]
+}

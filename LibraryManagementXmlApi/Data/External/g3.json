@@ -1,0 +1,1669 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1000000,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "hCxKEQAAQBAJ",
+      "etag": "w42VCdJ+psk",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/hCxKEQAAQBAJ",
+      "volumeInfo": {
+        "title": "YAZILIM MÜHENDİSLİĞİNDE MODERN YAKLAŞIMLAR - Modern Approaches in Software Engineering",
+        "authors": [
+          "Fatih Yücalar",
+          "Emin Borandağ"
+        ],
+        "publisher": "Nobel Akademik Yayıncılık",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9786254025761"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "6254025760"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 180,
+        "printType": "BOOK",
+        "categories": [
+          "Education"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.0.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=hCxKEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=hCxKEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "tr",
+        "previewLink": "http://books.google.com.tr/books?id=hCxKEQAAQBAJ&pg=PA168&dq=software+engineering&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=hCxKEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=hCxKEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 122.5,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 122.5,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=hCxKEQAAQBAJ&rdid=book-hCxKEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 122500000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 122500000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/YAZILIM_M%C3%9CHEND%C4%B0SL%C4%B0%C4%9E%C4%B0NDE_MODERN_YAKL-sample-pdf.acsm?id=hCxKEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=hCxKEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003eSoftware Engineering\u003c/b\u003e , New York , ACM Press , pp . 91-101 . Gray , E. , Sampaio , A. , and Benediktsson , O. ( 2005 ) . “ An Incremental Approach to Software Process Assessment and Improvement &quot; . Software Quality Journal . Vol : 13&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-8yGDwAAQBAJ",
+      "etag": "EDUTrCCymEw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-8yGDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Encyclopedia of Software Engineering Three-Volume Set (Print)",
+        "authors": [
+          "Phillip A. Laplante"
+        ],
+        "publisher": "CRC Press",
+        "publishedDate": "2010-11-22",
+        "description": "Software engineering requires specialized knowledge of a broad spectrum of topics, including the construction of software and the platforms, applications, and environments in which the software operates as well as an understanding of the people who build and use the software. Offering an authoritative perspective, the two volumes of the Encyclopedia of Software Engineering cover the entire multidisciplinary scope of this important field. More than 200 expert contributors and reviewers from industry and academia across 21 countries provide easy-to-read entries that cover software requirements, design, construction, testing, maintenance, configuration management, quality control, and software engineering management tools and methods. Editor Phillip A. Laplante uses the most universally recognized definition of the areas of relevance to software engineering, the Software Engineering Body of Knowledge (SWEBOK®), as a template for organizing the material. Also available in an electronic format, this encyclopedia supplies software engineering students, IT professionals, researchers, managers, and scholars with unrivaled coverage of the topics that encompass this ever-changing field. Also Available Online This Taylor & Francis encyclopedia is also available through online subscription, offering a variety of extra benefits for researchers, students, and librarians, including: Citation tracking and alerts Active reference linking Saved searches and marked lists HTML and PDF format options Contact Taylor and Francis for more information or to inquire about subscription options and print/online combination packages. US: (Tel) 1.888.318.2367; (E-mail) e-reference@taylorandfrancis.com International: (Tel) +44 (0) 20 7017 6062; (E-mail) online.sales@tandf.co.uk",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781351249263"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1351249266"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 1441,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-8yGDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-8yGDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=-8yGDwAAQBAJ&pg=PA658&dq=software+engineering&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=-8yGDwAAQBAJ&dq=software+engineering&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Encyclopedia_of_Software_Engineering_Thr.html?hl=&id=-8yGDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Encyclopedia_of_Software_Engineering_Thr-sample-pdf.acsm?id=-8yGDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-8yGDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... programming I learned in kindergarten . Commun . ACM 2000 , 43 ( 5 ) , 108–114 . 14. Vanhanen , J .; Lassenius , C. Perceived effects of pair programming in an industrial context . In 33rd EUROMICRO Conference on \u003cb\u003eSoftware Engineering\u003c/b\u003e&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GFGNEQAAQBAJ",
+      "etag": "wNqosKlI970",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GFGNEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Software Engineering Foundations",
+        "subtitle": "A Software Science Perspective",
+        "authors": [
+          "Yingxu Wang"
+        ],
+        "publisher": "CRC Press",
+        "publishedDate": "2007-08-09",
+        "description": "A groundbreaking book in this field, Software Engineering Foundations: A Software Science Perspective integrates the latest research, methodologies, and their applications into a unified theoretical framework. Based on the author's 30 years of experience, it examines a wide range of underlying theories from philosophy, cognitive informatics, denota",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781040160428"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1040160425"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 1202,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=GFGNEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=GFGNEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=GFGNEQAAQBAJ&pg=PT506&dq=software+engineering&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=GFGNEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=GFGNEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 12010.03,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 12010.03,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=GFGNEQAAQBAJ&rdid=book-GFGNEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 12010030000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 12010030000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Software_Engineering_Foundations-sample-epub.acsm?id=GFGNEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Software_Engineering_Foundations-sample-pdf.acsm?id=GFGNEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GFGNEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A Software Science Perspective Yingxu Wang. assurance systems and the like, in the development of large-scale software. The aims of \u003cb\u003esoftware engineering\u003c/b\u003e are to improve productivity and quality, keep timeliness, prolong software life span&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "T-KvN5OiZCEC",
+      "etag": "71KH8mXw8u8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/T-KvN5OiZCEC",
+      "volumeInfo": {
+        "title": "Software Engineering for Image Processing Systems",
+        "authors": [
+          "Philip A. Laplante"
+        ],
+        "publisher": "CRC Press",
+        "publishedDate": "2003-07-28",
+        "description": "Software Engineering for Image Processing Systems creates a modern engineering framework for the specification, design, coding, testing, and maintenance of image processing software and systems. The text is designed to benefit not only software engineers, but also workers with backgrounds in mathematics, the physical sciences, and other engineering",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780203496107"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0203496108"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 230,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.5.4.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=T-KvN5OiZCEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=T-KvN5OiZCEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=T-KvN5OiZCEC&pg=PA7&dq=software+engineering&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=T-KvN5OiZCEC&dq=software+engineering&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Software_Engineering_for_Image_Processin.html?hl=&id=T-KvN5OiZCEC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Software_Engineering_for_Image_Processin-sample-epub.acsm?id=T-KvN5OiZCEC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Software_Engineering_for_Image_Processin-sample-pdf.acsm?id=T-KvN5OiZCEC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=T-KvN5OiZCEC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003esoftware engineering\u003c/b\u003e practices, which will be illustrated in subsequent chapters. 1.6 MISCONCEPTIONS ABOUT \u003cb\u003eSOFTWARE ENGINEERING\u003c/b\u003e There are many misconceptions about what \u003cb\u003esoftware engineering\u003c/b\u003e is and what it is intended to do. Often&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Jd8eEQAAQBAJ",
+      "etag": "/sQbJeUSCik",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Jd8eEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Experimentation in Software Engineering",
+        "authors": [
+          "Claes Wohlin",
+          "Per Runeson",
+          "Martin Höst",
+          "Magnus C. Ohlsson",
+          "Björn Regnell",
+          "Anders Wesslén"
+        ],
+        "publisher": "Springer Nature",
+        "publishedDate": "2024-09-03",
+        "description": "This textbook, which has become the leading source for empirical software engineering research through its earlier editions, provides an in-depth introduction to experimentation in software engineering. The focus is on the steps to go through when conducting experiments. It also introduces a structure for selecting a research design and an introduction to systematic literature reviews, surveys, and case study research. Experiments are valuable tools for all software engineers who evaluate and choose between different solutions, methods, techniques, languages, and tools. The book has three main parts. Part I introduces empirical research through a structure for selecting a research design and explains several essential areas related to empirical research. Moreover, it provides introductions to systematic literature reviews, experiments, surveys, and case studies. Part II devotes one chapter to each of the five experiment steps: scoping, planning, execution, analysis, and result presentation. Part III completes the presentation with two examples. Assignments and statistical material are provided in appendices. The book provides indispensable information regarding empirical studies, particularly for experiments, but also for systematic literature studies, surveys, and case studies. This new edition comprises substantial new material. This includes a chapter on selecting a research design, which helps put experimentation into a broader context of other research approaches. Furthermore, a new chapter on survey research has been added. Novel contributions concerning A/B testing, replications, open science, validity threats, paired comparison design and tools for statistical analysis have been added. Moreover, systematic literature studies, experiments, and case study research descriptions have been consolidated. The book has also been updated based on the evolution of software engineering since the previous edition's publication. The book is intended for students, teachers, researchers, and practitioners who would like to compare different options, for example, feature designs, or different development methods, techniques, languages, or tools. Teachers can use the book for undergraduate or graduate students; the book can be used as a course book on experimentation and empirical studies in general. Researchers will also benefit from the book by learning more about how to conduct empirical studies. Likewise, practitioners may use it as a “cookbook” when evaluating different solutions, alternatively for evaluating new methods or techniques before implementing them in their organisation.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783662693063"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "3662693062"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 282,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Jd8eEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Jd8eEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=Jd8eEQAAQBAJ&pg=PA266&dq=software+engineering&hl=&cd=5&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Jd8eEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Jd8eEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4952.78,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 3466.95,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Jd8eEQAAQBAJ&rdid=book-Jd8eEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4952780000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 3466950000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Experimentation_in_Software_Engineering-sample-epub.acsm?id=Jd8eEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Experimentation_in_Software_Engineering-sample-pdf.acsm?id=Jd8eEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Jd8eEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003esoftware engineering\u003c/b\u003e. IEEE Trans. Software Eng. 42(8), 786–804 (2016). https://doi.org/10. 1109/TSE.2016.2519887 220. Shepperd, M.: Foundations of Software Measurement. Prentice-Hall International, Hoboken (1995) 221. Shepperd, M&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "fp-AzAEACAAJ",
+      "etag": "bZZ2yztMWCs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/fp-AzAEACAAJ",
+      "volumeInfo": {
+        "title": "Effective Methods for Software Engineering",
+        "authors": [
+          "Boyd L. Summers"
+        ],
+        "publisher": "Auerbach Publications",
+        "publishedDate": "2020",
+        "description": "\"This book presents methods for analyzing software engineering problems, designing solutions, coding effectively, and testing software\"--",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0367458381"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780367458386"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 166,
+        "printType": "BOOK",
+        "categories": [
+          "Software engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=fp-AzAEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=fp-AzAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=fp-AzAEACAAJ&dq=software+engineering&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=fp-AzAEACAAJ&dq=software+engineering&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Effective_Methods_for_Software_Engineeri.html?hl=&id=fp-AzAEACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=fp-AzAEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Software is important because it is used by a great many people in companies and institutions. This book presents engineering methods for designing and building software."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cCAiAQAAIAAJ",
+      "etag": "s5SFSLOQnlw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cCAiAQAAIAAJ",
+      "volumeInfo": {
+        "title": "The New Software Engineering",
+        "authors": [
+          "Sue A. Conger"
+        ],
+        "publisher": "Wadsworth Publishing Company",
+        "publishedDate": "1994",
+        "description": "This text is written with a business school orientation, stressing the how to and heavily employing CASE technology throughout. The courses for which this text is appropriate include software engineering, advanced systems analysis, advanced topics in information systems, and IS project development. Software engineer should be familiar with alternatives, trade-offs and pitfalls of methodologies, technologies, domains, project life cycles, techniques, tools CASE environments, methods for user involvement in application development, software, design, trade-offs for the public domain and project personnel skills. This book discusses much of what should be the ideal software engineer's project related knowledge in order to facilitate and speed the process of novices becoming experts. The goal of this book is to discuss project planning, project life cycles, methodologies, technologies, techniques, tools, languages, testing, ancillary technologies (e.g. database) and CASE. For each topic, alternatives, benefits and disadvantages are discussed.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UCSC:32106011814719"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 840,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.11.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cCAiAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cCAiAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=cCAiAQAAIAAJ&q=software+engineering&dq=software+engineering&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=cCAiAQAAIAAJ&dq=software+engineering&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_New_Software_Engineering.html?hl=&id=cCAiAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cCAiAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This text is written with a business school orientation, stressing the how to and heavily employing CASE technology throughout."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "UYRyEAAAQBAJ",
+      "etag": "VJTPfPy+5gQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/UYRyEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Engineer Your Software!",
+        "authors": [
+          "Scott A. Whitmire"
+        ],
+        "publisher": "Springer Nature",
+        "publishedDate": "2022-06-01",
+        "description": "Software development is hard, but creating good software is even harder, especially if your main job is something other than developing software. Engineer Your Software! opens the world of software engineering, weaving engineering techniques and measurement into software development activities. Focusing on architecture and design, Engineer Your Software! claims that no matter how you write software, design and engineering matter and can be applied at any point in the process. Engineer Your Software! provides advice, patterns, design criteria, measures, and techniques that will help you get it right the first time. Engineer Your Software! also provides solutions to many vexing issues that developers run into time and time again. Developed over 40 years of creating large software applications, these lessons are sprinkled with real-world examples from actual software projects. Along the way, the author describes common design principles and design patterns that can make life a lot easierfor anyone tasked with writing anything from a simple script to the largest enterprise-scale systems.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783031015304"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "3031015304"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 136,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=UYRyEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=UYRyEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=UYRyEAAAQBAJ&printsec=frontcover&dq=software+engineering&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=UYRyEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=UYRyEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3404.87,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 2383.41,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=UYRyEAAAQBAJ&rdid=book-UYRyEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3404870000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 2383410000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Engineer_Your_Software-sample-pdf.acsm?id=UYRyEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=UYRyEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Engineer Your Software! opens the world of software engineering, weaving engineering techniques and measurement into software development activities."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "_N0zEAAAQBAJ",
+      "etag": "Tib5dlRv6UA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/_N0zEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Software Engineering",
+        "subtitle": "A Methodical Approach, 2nd Edition",
+        "authors": [
+          "Elvis Foster",
+          "Bradford Towle Jr."
+        ],
+        "publisher": "CRC Press",
+        "publishedDate": "2021-07-19",
+        "description": "Software Engineering: A Methodical Approach (Second Edition) provides a comprehensive, but concise introduction to software engineering. It adopts a methodical approach to solving software engineering problems, proven over several years of teaching, with outstanding results. The book covers concepts, principles, design, construction, implementation, and management issues of software engineering. Each chapter is organized systematically into brief, reader-friendly sections, with itemization of the important points to be remembered. Diagrams and illustrations also sum up the salient points to enhance learning. Additionally, the book includes the author’s original methodologies that add clarity and creativity to the software engineering experience. New in the Second Edition are chapters on software engineering projects, management support systems, software engineering frameworks and patterns as a significant building block for the design and construction of contemporary software systems, and emerging software engineering frontiers. The text starts with an introduction of software engineering and the role of the software engineer. The following chapters examine in-depth software analysis, design, development, implementation, and management. Covering object-oriented methodologies and the principles of object-oriented information engineering, the book reinforces an object-oriented approach to the early phases of the software development life cycle. It covers various diagramming techniques and emphasizes object classification and object behavior. The text features comprehensive treatments of: Project management aids that are commonly used in software engineering An overview of the software design phase, including a discussion of the software design process, design strategies, architectural design, interface design, database design, and design and development standards User interface design Operations design Design considerations including system catalog, product documentation, user message management, design for real-time software, design for reuse, system security, and the agile effect Human resource management from a software engineering perspective Software economics Software implementation issues that range from operating environments to the marketing of software Software maintenance, legacy systems, and re-engineering This textbook can be used as a one-semester or two-semester course in software engineering, augmented with an appropriate CASE or RAD tool. It emphasizes a practical, methodical approach to software engineering, avoiding an overkill of theoretical calculations where possible. The primary objective is to help students gain a solid grasp of the activities in the software development life cycle to be confident about taking on new software engineering projects.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781000393811"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "100039381X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 617,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=_N0zEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=_N0zEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=_N0zEAAAQBAJ&printsec=frontcover&dq=software+engineering&hl=&cd=9&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=_N0zEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=_N0zEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4803.57,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 3835.15,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=_N0zEAAAQBAJ&rdid=book-_N0zEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4803570000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 3835150000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Software_Engineering-sample-epub.acsm?id=_N0zEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Software_Engineering-sample-pdf.acsm?id=_N0zEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=_N0zEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The book covers concepts, principles, design, construction, implementation, and management issues of software engineering."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GLFQAAAAMAAJ",
+      "etag": "Fwj1hgLv8jM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GLFQAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Software Engineering",
+        "subtitle": "A Programming Approach",
+        "authors": [
+          "Doug Bell",
+          "Ian Morrey",
+          "John R. Pugh"
+        ],
+        "publishedDate": "1992",
+        "description": "This work offers an introduction to software engineering for students in undergraduate courses in computing at university or college level, defining it as the body of knowledge and practical techniques that can be brought to bear on the process of developing software. This includes all types of software - commercial applications, programs, scientific and engineering programs and systems software (for example, compilers, operating systems and database management systems). Design of the ACM curriculum and provides coverage of newer programming paradigms. It is also intended for the use of practising workers in the software industry. high-level language; a little knowledge of data structures; one or two years programming experience; and (preferably) involvement in at least one moderate-sized project. object-oriented design and parallel programming, as all of these have become increasingly important and, in the case of parallel programming, all-pervasive, in recent times and for the foreseeable future.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015022248374"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 360,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=GLFQAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=GLFQAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=GLFQAAAAMAAJ&q=software+engineering&dq=software+engineering&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=GLFQAAAAMAAJ&dq=software+engineering&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Software_Engineering.html?hl=&id=GLFQAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GLFQAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... Engineering . Metrics and Models , Addison - Wesley Publishers Ltd , 1986 . A possible future for software ... \u003cb\u003esoftware engineering\u003c/b\u003e ( see Chapter 1 ) . List all the tools and techniques of \u003cb\u003esoftware engineering\u003c/b\u003e . Draw up a table , with&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KZKylX9oH8IC",
+      "etag": "0Xe9iOJfGcE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KZKylX9oH8IC",
+      "volumeInfo": {
+        "title": "Database Design Using Entity-Relationship Diagrams",
+        "authors": [
+          "Sikha Bagui",
+          "Richard Earp"
+        ],
+        "publisher": "CRC Press",
+        "publishedDate": "2003-06-27",
+        "description": "Entity-relationship (E-R) diagrams are time-tested models for database development well-known for their usefulness in mapping out clear database designs. Also commonly known is how difficult it is to master them. With this comprehensive guide, database designers and developers can quickly learn all the ins and outs of E-R diagramming to become expe",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780203486054"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0203486056"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 263,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 2,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.4.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KZKylX9oH8IC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KZKylX9oH8IC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=KZKylX9oH8IC&pg=PA2&dq=software+engineering&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=KZKylX9oH8IC&dq=software+engineering&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Database_Design_Using_Entity_Relationshi.html?hl=&id=KZKylX9oH8IC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Database_Design_Using_Entity_Relationshi-sample-epub.acsm?id=KZKylX9oH8IC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Database_Design_Using_Entity_Relationshi-sample-pdf.acsm?id=KZKylX9oH8IC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KZKylX9oH8IC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... Software. Engineering. Process? The term “\u003cb\u003esoftware engineering\u003c/b\u003e” refers to a process of specifying, designing, writing, delivering, maintaining, and finally retiring software. There are many excellent references on the topic of software&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "lYeNEQAAQBAJ",
+      "etag": "f/7fAtQcOTo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/lYeNEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Research and Evidence in Software Engineering",
+        "subtitle": "From Empirical Studies to Open Source Artifacts",
+        "authors": [
+          "Varun Gupta",
+          "Chetna Gupta"
+        ],
+        "publisher": "CRC Press",
+        "publishedDate": "2021-06-15",
+        "description": "Research and Evidence in Software Engineering: From Empirical Studies to Open Source Artifacts introduces advanced software engineering to software engineers, scientists, postdoctoral researchers, academicians, software consultants, management executives, doctoral students, and advanced level postgraduate computer science students. This book contains research articles addressing numerous software engineering research challenges associated with various software development-related activities, including programming, testing, measurements, human factors (social software engineering), specification, quality, program analysis, software project management, and more. It provides relevant theoretical frameworks, empirical research findings, and evaluated solutions addressing the research challenges associated with the above-mentioned software engineering activities. To foster collaboration among the software engineering research community, this book also reports datasets acquired systematically through scientific methods and related to various software engineering aspects that are valuable to the research community. These datasets will allow other researchers to use them in their research, thus improving the quality of overall research. The knowledge disseminated by the research studies contained in the book will hopefully motivate other researchers to further innovation in the way software development happens in real practice.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781000398878"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1000398870"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 340,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=lYeNEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=lYeNEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=lYeNEQAAQBAJ&printsec=frontcover&dq=software+engineering&hl=&cd=12&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=lYeNEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=lYeNEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5070.46,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 4048.66,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=lYeNEQAAQBAJ&rdid=book-lYeNEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5070460000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 4048660000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Research_and_Evidence_in_Software_Engine-sample-epub.acsm?id=lYeNEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Research_and_Evidence_in_Software_Engine-sample-pdf.acsm?id=lYeNEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=lYeNEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book contains research articles addressing numerous software engineering research challenges associated with various software development-related activities, including programming, testing, measurements, human factors (social software ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ttaMIFv8bv8C",
+      "etag": "R7Tx/aI3SHU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ttaMIFv8bv8C",
+      "volumeInfo": {
+        "title": "Software Engineering",
+        "subtitle": "Barry W. Boehm's Lifetime Contributions to Software Development, Management, and Research",
+        "authors": [
+          "Richard W. Selby"
+        ],
+        "publisher": "John Wiley & Sons",
+        "publishedDate": "2007-06-04",
+        "description": "This is the most authoritative archive of Barry Boehm's contributions to software engineering. Featuring 42 reprinted articles, along with an introduction and chapter summaries to provide context, it serves as a \"how-to\" reference manual for software engineering best practices. It provides convenient access to Boehm's landmark work on product development and management processes. The book concludes with an insightful look to the future by Dr. Boehm.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780470148730"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "047014873X"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 835,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 3,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.3.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ttaMIFv8bv8C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ttaMIFv8bv8C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=ttaMIFv8bv8C&printsec=frontcover&dq=software+engineering&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=ttaMIFv8bv8C&dq=software+engineering&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Software_Engineering.html?hl=&id=ttaMIFv8bv8C"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Software_Engineering-sample-pdf.acsm?id=ttaMIFv8bv8C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ttaMIFv8bv8C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This is the most authoritative archive of Barry Boehm&#39;s contributions to software engineering."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3Tla6d153uwC",
+      "etag": "mpD4B2pL5wc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3Tla6d153uwC",
+      "volumeInfo": {
+        "title": "Encyclopedia of Computer Science and Technology",
+        "authors": [
+          "Harry Henderson"
+        ],
+        "publisher": "Infobase Publishing",
+        "publishedDate": "2009",
+        "description": "Presents an illustrated A-Z encyclopedia containing approximately 600 entries on computer and technology related topics.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781438110035"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1438110030"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 593,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3Tla6d153uwC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3Tla6d153uwC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=3Tla6d153uwC&pg=PA444&dq=software+engineering&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=3Tla6d153uwC&dq=software+engineering&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Encyclopedia_of_Computer_Science_and_Tec.html?hl=&id=3Tla6d153uwC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Encyclopedia_of_Computer_Science_and_Tec-sample-pdf.acsm?id=3Tla6d153uwC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3Tla6d153uwC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003esoftware development\u003c/b\u003e as a linear process of progress through the above steps . The &quot; spiral &quot; approach , on the other hand , sees the steps of planning , risk analysis , development , and evaluation being applied repeatedly , until the&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "M-tBXNwT080C",
+      "etag": "bXiBcVlRqYM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/M-tBXNwT080C",
+      "volumeInfo": {
+        "title": "Formal Foundations for Software Engineering Methods",
+        "authors": [
+          "Heinrich Hußmann"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "1997-09-23",
+        "description": "In this book, Hussmann builds a bridge between the pragmatic methods for the design of information systems and the formal, mathematical background. Firstly, the principal feasibility of an integration of the different methods is demonstrated. Secondly, the formalism is used as a systematic semantic analysis of the concepts in SSADM, a British standard structured software engineering method. Thirdly, a way of obtaining a hybrid formal-pragmatic specification using a combination of SSADM notations and formal (SPECTRUM) specifications is shown. This well-written book encourages scientists and software engineers to apply formal methods to practical software development problems.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "3540636137"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9783540636137"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 308,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.7.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=M-tBXNwT080C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=M-tBXNwT080C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=M-tBXNwT080C&printsec=frontcover&dq=software+engineering&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=M-tBXNwT080C&dq=software+engineering&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Formal_Foundations_for_Software_Engineer.html?hl=&id=M-tBXNwT080C"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Formal_Foundations_for_Software_Engineer-sample-epub.acsm?id=M-tBXNwT080C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Formal_Foundations_for_Software_Engineer-sample-pdf.acsm?id=M-tBXNwT080C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=M-tBXNwT080C&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "In this book, Hussmann builds a bridge between the pragmatic methods for the design of information systems and the formal, mathematical background."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "JOOkDwAAQBAJ",
+      "etag": "52/tlV5EujI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JOOkDwAAQBAJ",
+      "volumeInfo": {
+        "title": "The Essentials of Modern Software Engineering",
+        "subtitle": "Free the Practices from the Method Prisons!",
+        "authors": [
+          "Ivar Jacobson",
+          "Harold \"Bud\" Lawson",
+          "Pan-Wei Ng",
+          "Paul E. McMahon",
+          "Michael Goedicke"
+        ],
+        "publisher": "Morgan & Claypool",
+        "publishedDate": "2019-07-19",
+        "description": "The first course in software engineering is the most critical. Education must start from an understanding of the heart of software development, from familiar ground that is common to all software development endeavors. This book is an in-depth introduction to software engineering that uses a systematic, universal kernel to teach the essential elements of all software engineering methods. This kernel, Essence, is a vocabulary for defining methods and practices. Essence was envisioned and originally created by Ivar Jacobson and his colleagues, developed by Software Engineering Method and Theory (SEMAT) and approved by The Object Management Group (OMG) as a standard in 2014. Essence is a practice-independent framework for thinking and reasoning about the practices we have and the practices we need. Essence establishes a shared and standard understanding of what is at the heart of software development. Essence is agnostic to any particular method, lifecycle independent, programming language independent, concise, scalable, extensible, and formally specified. Essence frees the practices from their method prisons. The first part of the book describes Essence, the essential elements to work with, the essential things to do and the essential competencies you need when developing software. The other three parts describe more and more advanced use cases of Essence. Using real but manageable examples, it covers the fundamentals of Essence and the innovative use of serious games to support software engineering. It also explains how current practices such as user stories, use cases, Scrum, and micro-services can be described using Essence, and illustrates how their activities can be represented using the Essence notions of cards and checklists. The fourth part of the book offers a vision how Essence can be scaled to support large, complex systems engineering. Essence is supported by an ecosystem developed and maintained by a community of experienced people worldwide. From this ecosystem, professors and students can select what they need and create their own way of working, thus learning how to create ONE way of working that matches the particular situation and needs.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781947487253"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1947487256"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 401,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=JOOkDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=JOOkDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=JOOkDwAAQBAJ&printsec=frontcover&dq=software+engineering&hl=&cd=16&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=JOOkDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=JOOkDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 2986.94,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 2986.94,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=JOOkDwAAQBAJ&rdid=book-JOOkDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 2986940000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 2986940000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/The_Essentials_of_Modern_Software_Engine-sample-pdf.acsm?id=JOOkDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JOOkDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book is an in-depth introduction to software engineering that uses a systematic, universal kernel to teach the essential elements of all software engineering methods."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "D98mAAAAMAAJ",
+      "etag": "K+GxgN2nljM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/D98mAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Software Engineering",
+        "subtitle": "Concepts and Management",
+        "authors": [
+          "Allen Macro"
+        ],
+        "publishedDate": "1990",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015018474992"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 568,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=D98mAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=D98mAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=D98mAAAAMAAJ&q=software+engineering&dq=software+engineering&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=D98mAAAAMAAJ&dq=software+engineering&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Software_Engineering.html?hl=&id=D98mAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=D98mAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ILLcsh36RpEC",
+      "etag": "MHZxB1qvU6o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ILLcsh36RpEC",
+      "volumeInfo": {
+        "title": "Handbook of Software Engineering and Knowledge Engineering",
+        "authors": [
+          "Shi Kuo Chang"
+        ],
+        "publisher": "World Scientific",
+        "publishedDate": "2001",
+        "description": "This is the first handbook to cover comprehensively both software engineering and knowledge engineering OCo two important fields that have become interwoven in recent years. Over 60 international experts have contributed to the book. Each chapter has been written in such a way that a practitioner of software engineering and knowledge engineering can easily understand and obtain useful information. Each chapter covers one topic and can be read independently of other chapters, providing both a general survey of the topic and an in-depth exposition of the state of the art. Practitioners will find this handbook useful when looking for solutions to practical problems. Researchers can use it for quick access to the background, current trends and most important references regarding a certain topic. The handbook consists of two volumes. Volume One covers the basic principles and applications of software engineering and knowledge engineering. Volume Two will cover the basic principles and applications of visual and multimedia software engineering, knowledge engineering, data mining for software knowledge, and emerging topics in software engineering and knowledge engineering. Sample Chapter(s). Chapter 1.1: Introduction (97k). Chapter 1.2: Theoretical Language Research (97k). Chapter 1.3: Experimental Science (96k). Chapter 1.4: Evolutionary Versus Revolutionary (108k). Chapter 1.5: Concurrency and Parallelisms (232k). Chapter 1.6: Summary (123k). Contents: Computer Language Advances (D E Cooke et al.); Software Maintenance (G Canfora & A Cimitile); Requirements Engineering (A T Berztiss); Software Engineering Standards: Review and Perspectives (Y-X Wang); A Large Scale Neural Network and Its Applications (D Graupe & H Kordylewski); Software Configuration Management in Software and Hypermedia Engineering: A Survey (L Bendix et al.); The Knowledge Modeling Paradigm in Knowledge Engineering (E Motta); Software Engineering and Knowledge Engineering Issues in Bioinformatics (J T L Wang et al.); Conceptual Modeling in Software Engineering and Knowledge Engineering: Concepts, Techniques and Trends (O Dieste et al.); Rationale Management in Software Engineering (A H Dutoit & B Paech); Exploring Ontologies (Y Kalfoglou), and other papers. Readership: Graduate students, researchers, programmers, managers and academics in software engineering and knowledge engineering.\"",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789812389718"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9812389717"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 939,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ILLcsh36RpEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ILLcsh36RpEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=ILLcsh36RpEC&printsec=frontcover&dq=software+engineering&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=ILLcsh36RpEC&dq=software+engineering&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Handbook_of_Software_Engineering_and_Kno.html?hl=&id=ILLcsh36RpEC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Handbook_of_Software_Engineering_and_Kno-sample-pdf.acsm?id=ILLcsh36RpEC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ILLcsh36RpEC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This is the first handbook to cover comprehensively both software engineering and knowledge engineering OCo two important fields that have become interwoven in recent years. Over 60 international experts have contributed to the book."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "NWREAAAAQBAJ",
+      "etag": "mx1jCY/iBHE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/NWREAAAAQBAJ",
+      "volumeInfo": {
+        "title": "Perspectives on the Future of Software Engineering",
+        "subtitle": "Essays in Honor of Dieter Rombach",
+        "authors": [
+          "Jürgen Münch",
+          "Klaus Schmid"
+        ],
+        "publisher": "Springer Science & Business Media",
+        "publishedDate": "2013-06-13",
+        "description": "The dependence on quality software in all areas of life is what makes software engineering a key discipline for today’s society. Thus, over the last few decades it has been increasingly recognized that it is particularly important to demonstrate the value of software engineering methods in real-world environments, a task which is the focus of empirical software engineering. One of the leading protagonists of this discipline worldwide is Prof. Dr. Dr. h.c. Dieter Rombach, who dedicated his entire career to empirical software engineering. For his many important contributions to the field he has received numerous awards and recognitions, including the U.S. National Science Foundation’s Presidential Young Investigator Award and the Cross of the Order of Merit of the Federal Republic of Germany. He is a Fellow of both the ACM and the IEEE Computer Society. This book, published in honor of his 60th birthday, is dedicated to Dieter Rombach and his contributions to software engineering in general, as well as to empirical software engineering in particular. This book presents invited contributions from a number of the most internationally renowned software engineering researchers like Victor Basili, Barry Boehm, Manfred Broy, Carlo Ghezzi, Michael Jackson, Leon Osterweil, and, of course, by Dieter Rombach himself. Several key experts from the Fraunhofer IESE, the institute founded and led by Dieter Rombach, also contributed to the book. The contributions summarize some of the most important trends in software engineering today and outline a vision for the future of the field. The book is structured into three main parts. The first part focuses on the classical foundations of software engineering, such as notations, architecture, and processes, while the second addresses empirical software engineeringin particular as the core field of Dieter Rombach’s contributions. Finally, the third part discusses a broad vision for the future of software engineering.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783642373954"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "364237395X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 370,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.4.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=NWREAAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=NWREAAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=NWREAAAAQBAJ&printsec=frontcover&dq=software+engineering&hl=&cd=19&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=NWREAAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=NWREAAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5571.94,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 3900.36,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=NWREAAAAQBAJ&rdid=book-NWREAAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5571940000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 3900360000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Perspectives_on_the_Future_of_Software_E-sample-epub.acsm?id=NWREAAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Perspectives_on_the_Future_of_Software_E-sample-pdf.acsm?id=NWREAAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=NWREAAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book, published in honor of his 60th birthday, is dedicated to Dieter Rombach and his contributions to software engineering in general, as well as to empirical software engineering in particular."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1g1fn46anOsC",
+      "etag": "J+CEjRAVi50",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1g1fn46anOsC",
+      "volumeInfo": {
+        "title": "Study of a Prototype Software Engineering Environment",
+        "authors": [
+          "Dolores R. Wallace"
+        ],
+        "publishedDate": "1986",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UIUC:30112075697430"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 30,
+        "printType": "BOOK",
+        "categories": [
+          "Computer software"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=1g1fn46anOsC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=1g1fn46anOsC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=1g1fn46anOsC&q=software+engineering&dq=software+engineering&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=1g1fn46anOsC&dq=software+engineering&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Study_of_a_Prototype_Software_Engineerin.html?hl=&id=1g1fn46anOsC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1g1fn46anOsC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003esoftware engineering\u003c/b\u003e environment was studied as part of the program to provide information to Federal agencies on software tools for improving quality and pro- ductivity in \u003cb\u003esoftware development\u003c/b\u003e and maintenance . The purpose of a&nbsp;..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1468 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1000000,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "glg_AQAAIAAJ",
+      "etag": "2AengvH8OG4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/glg_AQAAIAAJ",
+      "volumeInfo": {
+        "title": "The art of computer programming",
+        "authors": [
+          "Donald Ervin Knuth"
+        ],
+        "publishedDate": "2008",
+        "description": "« New material for Volume 4 will first appear in beta-test form as fascicles of approximately 128 pages each, issued approximately twice per year. These fascicles will represent my best attempt to write a comprehensive account; but computer science has grown to the point where I cannot hope to be an authority on all the material covered in these books. Therefore I'll need feedback from readers in order to prepare the official volumes later. For example, the following fascicles appeared before the hardcover editions of Volumes 4A and 4B were complete. »--",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0321534964"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780321534965"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 248,
+        "printType": "BOOK",
+        "categories": [
+          "Algorithms"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=glg_AQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=glg_AQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=glg_AQAAIAAJ&dq=subject:programming&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=glg_AQAAIAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_art_of_computer_programming.html?hl=&id=glg_AQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=glg_AQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2u9QAAAAMAAJ",
+      "etag": "SmOOsBq8/pQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2u9QAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Optimization Techniques",
+        "subtitle": "An Introduction",
+        "authors": [
+          "L. R. Foulds"
+        ],
+        "publisher": "Springer",
+        "publishedDate": "1981-11-09",
+        "description": "This is a practical introduction to optimization, covering the main optimization techniques currently in use--e.g., mathematical programming, network, and classical methods--at an advanced undergraduate level. Using arguments which are intuitive rather than highly technical, the author focuses on familiar real-life problems, proceeding by induction to the underlying theory. New formulations and models in integer programming are covered, and algorithms are simply explained with illustrative numerical examples. [It] includes numerous exercises suitable for mathematics, engineering, and business courses; the straightforward style of the text makes it useful for researchers in transport planning as well as operations research and planning personnel.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015047360352"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 524,
+        "printType": "BOOK",
+        "categories": [
+          "Language Arts & Disciplines"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2u9QAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2u9QAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=2u9QAAAAMAAJ&dq=subject:programming&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=2u9QAAAAMAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Optimization_Techniques.html?hl=&id=2u9QAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2u9QAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "w3DoXr_nH8cC",
+      "etag": "eJ5unUL+ih4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/w3DoXr_nH8cC",
+      "volumeInfo": {
+        "title": "The Essential Guide to Flash Games",
+        "subtitle": "Building Interactive Entertainment with ActionScript",
+        "authors": [
+          "Jeff Fulton",
+          "Steve Fulton"
+        ],
+        "publisher": "Apress",
+        "publishedDate": "2010-04-28",
+        "description": "The Essential Guide to Flash Games is a unique tool for Flash game developers. Rather than focusing on a bunch of low-level how-to material, this book dives straight into building games. The book is divided into specific game genre projects, covering everything from old classics such as a Missile Command-style game, to hot new genres such as retro evolved. The chapters build in complexity through the book, and new tools are introduced along the way that can be reused for other games. The game projects covered start simple and increase in complexity as more and more tools are added to your tool chest. Ten full game projects are discussed in detail. Each solves a very different game development problem and builds on the knowledge gained from the previous project. Many advanced game development techniques are covered, including particle systems, advanced controls, artificial intelligence, blitting, scrolling, and more.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781430226154"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1430226153"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 655,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.6.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=w3DoXr_nH8cC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=w3DoXr_nH8cC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=w3DoXr_nH8cC&printsec=frontcover&dq=subject:programming&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=w3DoXr_nH8cC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=w3DoXr_nH8cC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3065.88,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 2146.12,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=w3DoXr_nH8cC&rdid=book-w3DoXr_nH8cC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3065880000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 2146120000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/The_Essential_Guide_to_Flash_Games-sample-epub.acsm?id=w3DoXr_nH8cC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/The_Essential_Guide_to_Flash_Games-sample-pdf.acsm?id=w3DoXr_nH8cC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=w3DoXr_nH8cC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "0A12EAAAQBAJ",
+      "etag": "IzS61vwZ1/c",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/0A12EAAAQBAJ",
+      "volumeInfo": {
+        "title": "The Influence of Delay on Cloud Gaming Quality of Experience",
+        "authors": [
+          "Saeed Shafiee Sabet"
+        ],
+        "publisher": "Springer Nature",
+        "publishedDate": "2022-06-18",
+        "description": "This book provides an understanding of the impact of delay on cloud gaming Quality of Experience (QoE) and proposes techniques to compensate for this impact, leading to a better gaming experience when there are network delays. The author studies why some games in the cloud are more delay sensitive than others by identifying game characteristics influencing a user's delay perception and predicting the gaming QoE degraded by the delay. The author also investigates the impact of jitter and serial-position effects on gaming QoE and delay. Using the insight gained, the author presents delay compensation techniques that can mitigate the negative influence of delay on gaming QoE that use the game characteristics to adapt the games.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783030998691"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "303099869X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 166,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=0A12EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=0A12EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=0A12EAAAQBAJ&printsec=frontcover&dq=subject:programming&hl=&cd=4&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=0A12EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=0A12EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 7429.42,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 7429.42,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=0A12EAAAQBAJ&rdid=book-0A12EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 7429420000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 7429420000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/The_Influence_of_Delay_on_Cloud_Gaming_Q-sample-epub.acsm?id=0A12EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/The_Influence_of_Delay_on_Cloud_Gaming_Q-sample-pdf.acsm?id=0A12EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=0A12EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jKBQAAAAMAAJ",
+      "etag": "9WmHCMSNo7A",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jKBQAAAAMAAJ",
+      "volumeInfo": {
+        "title": "The Psychology of Computer Programming",
+        "authors": [
+          "Gerald M. Weinberg"
+        ],
+        "publisher": "New York : Van Nostrand Reinhold",
+        "publishedDate": "1971",
+        "description": "This classic volume probes how a program reflects its writer's personality; the effects of working environment on productivity; and many additional computer psychology issues.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015002110867"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 316,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jKBQAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jKBQAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=jKBQAAAAMAAJ&dq=subject:programming&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=jKBQAAAAMAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Psychology_of_Computer_Programming.html?hl=&id=jKBQAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jKBQAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GFsZAQAAIAAJ",
+      "etag": "aTrg2IR1IWY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GFsZAQAAIAAJ",
+      "volumeInfo": {
+        "title": "Programming the World Wide Web",
+        "authors": [
+          "Robert W. Sebesta"
+        ],
+        "publisher": "Addison Wesley Publishing Company",
+        "publishedDate": "2005",
+        "description": "Programming the World Wide Web provides a comprehensive introduction to the programming tools and skills required for building and maintaining server sites on the Web. This book is intended for readers who have experience programming with an object-oriented language.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "STANFORD:36105123674207"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 678,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.8.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=GFsZAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=GFsZAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=GFsZAQAAIAAJ&dq=subject:programming&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=GFsZAQAAIAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Programming_the_World_Wide_Web.html?hl=&id=GFsZAQAAIAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GFsZAQAAIAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VMKcK0CYfmMC",
+      "etag": "4xwDWK9Wtj4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VMKcK0CYfmMC",
+      "volumeInfo": {
+        "title": "Numerical Conformal Mapping",
+        "subtitle": "Domain Decomposition and the Mapping of Quadrilaterals",
+        "authors": [
+          "Nicolas Papamichael",
+          "Nikos Stylianopoulos"
+        ],
+        "publisher": "World Scientific",
+        "publishedDate": "2010",
+        "description": "This is a unique monograph on numerical conformal mapping that gives a comprehensive account of the theoretical, computational and application aspects of the problems of determining conformal modules of quadrilaterals and of mapping conformally onto a rectangle. It contains a detailed study of the theory and application of a domain decomposition method for computing the modules and associated conformal mappings of elongated quadrilaterals, of the type that occur in engineering applications. The reader will find a highly useful and up-to-date survey of available numerical methods and associated computer software for conformal mapping. The book also highlights the crucial role that function theory plays in the development of numerical conformal mapping methods, and illustrates the theoretical insight that can be gained from the results of numerical experiments.This is a valuable resource for mathematicians, who are interested in numerical conformal mapping and wish to study some of the recent developments in the subject, and for engineers and scientists who use, or would like to use, conformal transformations and wish to find out more about the capabilities of modern numerical conformal mapping.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789814289535"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9814289531"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 242,
+        "printType": "BOOK",
+        "categories": [
+          "Mathematics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VMKcK0CYfmMC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VMKcK0CYfmMC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=VMKcK0CYfmMC&printsec=frontcover&dq=subject:programming&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=VMKcK0CYfmMC&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Numerical_Conformal_Mapping.html?hl=&id=VMKcK0CYfmMC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Numerical_Conformal_Mapping-sample-pdf.acsm?id=VMKcK0CYfmMC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VMKcK0CYfmMC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "SESUnQEACAAJ",
+      "etag": "Kn9jB7AVhRA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/SESUnQEACAAJ",
+      "volumeInfo": {
+        "title": "Art of Unix Programming",
+        "authors": [
+          "Eric Steven Raymond"
+        ],
+        "publishedDate": "2006",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:777520439"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 525,
+        "printType": "BOOK",
+        "categories": [
+          "Programming"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=SESUnQEACAAJ&dq=subject:programming&hl=&cd=8&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=SESUnQEACAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Art_of_Unix_Programming.html?hl=&id=SESUnQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=SESUnQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MNqRDwAAQBAJ",
+      "etag": "uMchuE0Rtis",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MNqRDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Ray Tracing Gems",
+        "subtitle": "High-Quality and Real-Time Rendering with DXR and Other APIs",
+        "authors": [
+          "Eric Haines",
+          "Tomas Akenine-Möller"
+        ],
+        "publisher": "Apress",
+        "publishedDate": "2019-02-25",
+        "description": "This book is a must-have for anyone serious about rendering in real time. With the announcement of new ray tracing APIs and hardware to support them, developers can easily create real-time applications with ray tracing as a core component. As ray tracing on the GPU becomes faster, it will play a more central role in real-time rendering. Ray Tracing Gems provides key building blocks for developers of games, architectural applications, visualizations, and more. Experts in rendering share their knowledge by explaining everything from nitty-gritty techniques that will improve any ray tracer to mastery of the new capabilities of current and future hardware. What you'll learn: The latest ray tracing techniques for developing real-time applications in multiple domains Guidance, advice, and best practices for rendering applications with Microsoft DirectX Raytracing (DXR) How to implement high-performance graphics for interactive visualizations, games, simulations, and more Who this book is for: Developers who are looking to leverage the latest APIs and GPU technology for real-time rendering and ray tracing Students looking to learn about best practices in these areas Enthusiasts who want to understand and experiment with their new GPUs",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781484244272"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1484244273"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 622,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "0.2.3.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=MNqRDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=MNqRDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=MNqRDwAAQBAJ&printsec=frontcover&dq=subject:programming&hl=&cd=9&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=MNqRDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=MNqRDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 0,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 0,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=MNqRDwAAQBAJ&rdid=book-MNqRDwAAQBAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Ray_Tracing_Gems-sample-pdf.acsm?id=MNqRDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MNqRDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "VsbTCQAAQBAJ",
+      "etag": "jfTYo2JKa3o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/VsbTCQAAQBAJ",
+      "volumeInfo": {
+        "title": "Studies in Abstract Families of Languages",
+        "authors": [
+          "Seymour Ginsburg",
+          "Sheila Greibach",
+          "John E. Hopcroft"
+        ],
+        "publisher": "American Mathematical Soc.",
+        "publishedDate": "1969",
+        "description": "The first paper introduces the notion of an abstract family of languages (AFL) and is concerned with the properties and characterizations of such families. The second is concerned with the independence of the abstract family of languages (AFL) axioms. The third is concerned with families of languages which are usually not AFL but give rise to AFL when closed under homomorphisms.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780821812877"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0821812874"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 58,
+        "printType": "BOOK",
+        "categories": [
+          "Computational linguistics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=VsbTCQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=VsbTCQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=VsbTCQAAQBAJ&printsec=frontcover&dq=subject:programming&hl=&cd=10&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=VsbTCQAAQBAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Studies_in_Abstract_Families_of_Language.html?hl=&id=VsbTCQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Studies_in_Abstract_Families_of_Language-sample-pdf.acsm?id=VsbTCQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=VsbTCQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "vfArzQEACAAJ",
+      "etag": "NSLaJYimup4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/vfArzQEACAAJ",
+      "volumeInfo": {
+        "title": "Physics for Flash Games, Animation, and Simulations",
+        "authors": [
+          "Adrian Dobre",
+          "Dev Ramtal"
+        ],
+        "publisher": "Apress",
+        "publishedDate": "2011-10-18",
+        "description": "Physics for Flash Games, Animation, and Simulations teaches ActionScript programmers how to incorporate real physics into their Flash animations, games, user interfaces, and simulations. Introduces Flash physics in an accurate, but approachable way, covering what is required to produce physically realistic simulations (as opposed to animations that look roughly right) Packed full of practical examples of how physics can be applied to your own games and applications Addresses the diverse needs of game developers, animators, artists, and e-learning developers The book assumes a basic knowledge of ActionScript and Flash. However, no previous knowledge of physics is required—only some very basic math skills. The authors present everything from basic principles to advanced concepts, so you'll be able to follow the logic and easily adapt the principles to your own applications. The book builds on your physics knowledge, enabling you to create not only visual effects, but also more complex models and simulations.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1430236744"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781430236740"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 558,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=vfArzQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=vfArzQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=vfArzQEACAAJ&dq=subject:programming&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=vfArzQEACAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Physics_for_Flash_Games_Animation_and_Si.html?hl=&id=vfArzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=vfArzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "rI0c8kWbxooC",
+      "etag": "i+ofug8JF6s",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/rI0c8kWbxooC",
+      "volumeInfo": {
+        "title": "C and the 8051",
+        "authors": [
+          "Thomas W. Schultz",
+          "Thomas Schultz"
+        ],
+        "publisher": "PageFree Publishing, Inc.",
+        "publishedDate": "2004",
+        "description": "This totally reworked book combines two previous books with material on networking. It is a complete guide to programming and interfacing the 8051 microcontroller-family devices for embedded applications.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "158961237X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781589612372"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 444,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 5,
+        "ratingsCount": 3,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "6.9.11.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=rI0c8kWbxooC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=rI0c8kWbxooC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=rI0c8kWbxooC&printsec=frontcover&dq=subject:programming&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=rI0c8kWbxooC&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/C_and_the_8051.html?hl=&id=rI0c8kWbxooC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/C_and_the_8051-sample-pdf.acsm?id=rI0c8kWbxooC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=rI0c8kWbxooC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "486kDwAAQBAJ",
+      "etag": "51jdvTXWbqU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/486kDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Making Smart Cities More Playable",
+        "subtitle": "Exploring Playable Cities",
+        "authors": [
+          "Anton Nijholt"
+        ],
+        "publisher": "Springer",
+        "publishedDate": "2019-07-23",
+        "description": "This book explores the ways in which the broad range of technologies that make up the smart city infrastructure can be harnessed to incorporate more playfulness into the day-to-day activities that take place within smart cities, making them not only more efficient but also more enjoyable for the people who live and work within their confines. The book addresses various topics that will be of interest to playable cities stakeholders, including the human–computer interaction and game designer communities, computer scientists researching sensor and actuator technology in public spaces, urban designers, and (hopefully) urban policymakers. This is a follow-up to another book on Playable Cities edited by Anton Nijholt and published in 2017 in the same book series, Gaming Media and Social Effects.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789811397653"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9811397651"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 374,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=486kDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=486kDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=486kDwAAQBAJ&printsec=frontcover&dq=subject:programming&hl=&cd=13&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=486kDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=486kDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 9286.91,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 9286.91,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=486kDwAAQBAJ&rdid=book-486kDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 9286910000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 9286910000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Making_Smart_Cities_More_Playable-sample-epub.acsm?id=486kDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Making_Smart_Cities_More_Playable-sample-pdf.acsm?id=486kDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=486kDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dJUr0AEACAAJ",
+      "etag": "j9YE+JNRkz8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dJUr0AEACAAJ",
+      "volumeInfo": {
+        "title": "A Primer on Generative Adversarial Networks",
+        "authors": [
+          "Sanaa Kaddoura"
+        ],
+        "publishedDate": "2023",
+        "description": "This book is meant for readers who want to understand GANs without the need for a strong mathematical background. Moreover, it covers the practical applications of GANs, making it an excellent resource for beginners. A Primer on Generative Adversarial Networks is suitable for researchers, developers, students, and anyone who wishes to learn about GANs. It is assumed that the reader has a basic understanding of machine learning and neural networks. The book comes with ready-to-run scripts that readers can use for further research. Python is used as the primary programming language, so readers should be familiar with its basics. The book starts by providing an overview of GAN architecture, explaining the concept of generative models. It then introduces the most straightforward GAN architecture, which explains how GANs work and covers the concepts of generator and discriminator. The book then goes into the more advanced real-world applications of GANs, such as human face generation, deep fake, CycleGANs, and more. By the end of the book, readers will have an essential understanding of GANs and be able to write their own GAN code. They can apply this knowledge to their projects, regardless of whether they are beginners or experienced machine learning practitioners.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "3031326628"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9783031326622"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=dJUr0AEACAAJ&dq=subject:programming&hl=&cd=14&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=dJUr0AEACAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Primer_on_Generative_Adversarial_Netwo.html?hl=&id=dJUr0AEACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dJUr0AEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "MRRJvgAACAAJ",
+      "etag": "hg2SE6RZrSo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/MRRJvgAACAAJ",
+      "volumeInfo": {
+        "title": "IT Through Experiential Learning",
+        "subtitle": "Learn, Deploy and Adopt IT through Gamification",
+        "authors": [
+          "Shreekant W Shiralkar"
+        ],
+        "publisher": "Apress",
+        "publishedDate": "2016-11-19",
+        "description": "This concise book shows you how experiential learning can be used to overcome the challenges posed in applying and delivering information technology (IT) to your business needs through an innovative, game-based approach. Technology innovations and evolving business models are part of a rapid change that is forcing corporate and management professionals to learn, deploy, and adopt IT in new ways in order to maintain a competitive advantage. Many are doing this through experiential learning. You’ll begin by reviewing the basics of experiential learning and its relevance to IT, followed by six chapters that apply the hands-on concept through various scenarios. Make IT Through Experiential Learning one of your valued resources today. What You'll Learn: Innovative and proven IT-related application scenarios Generic management and leadership skill development Guidance for applying the learning methods for generating extraordinary results over conventional methods Who This Book Is For: IT professionals, higher education students, and those engaged in training and organizational development.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1484224205"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781484224205"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 98,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=MRRJvgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=MRRJvgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=MRRJvgAACAAJ&dq=subject:programming&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=MRRJvgAACAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/IT_Through_Experiential_Learning.html?hl=&id=MRRJvgAACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=MRRJvgAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5Qwbal3AY6oC",
+      "etag": "OFdnPDHf4gY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5Qwbal3AY6oC",
+      "volumeInfo": {
+        "title": "Advances in Genetic Programming",
+        "authors": [
+          "Kenneth E. Kinnear",
+          "Peter J. Angeline",
+          "Lee Spector"
+        ],
+        "publisher": "MIT Press",
+        "publishedDate": "1994",
+        "description": "Advances in Genetic Programming reports significant results in improving the power of genetic programming, presenting techniques that can be employed immediately in the solution of complex problems in many areas, including machine learning and the simulation of autonomous behavior. Popular languages such as C and C++ are used in manu of the applications and experiments, illustrating how genetic programming is not restricted to symbolic computing languages such as LISP. Researchers interested in getting started in genetic programming will find information on how to begin, on what public-domain code is available, and on how to become part of the active genetic programming community via electronic mail.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0262194236"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780262194235"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 504,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.8.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=5Qwbal3AY6oC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=5Qwbal3AY6oC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=5Qwbal3AY6oC&printsec=frontcover&dq=subject:programming&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=5Qwbal3AY6oC&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Advances_in_Genetic_Programming.html?hl=&id=5Qwbal3AY6oC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Advances_in_Genetic_Programming-sample-pdf.acsm?id=5Qwbal3AY6oC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5Qwbal3AY6oC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "nlXQzQEACAAJ",
+      "etag": "iyBN28jianc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nlXQzQEACAAJ",
+      "volumeInfo": {
+        "title": "Modern C++ Programming Cookbook - Second Edition",
+        "authors": [
+          "MARIUS. BANCILA"
+        ],
+        "publishedDate": "2020-09-11",
+        "description": "Over 100 recipes to help you overcome your difficulties with C++ programming and gain a deeper understanding of the working of modern C++ Key Features Explore the most important language and library features of C++17, including containers, algorithms, regular expressions, threads, and more, Get going with unit testing frameworks Boost.Test, Google Test and Catch, Extend your C++ knowledge and take your development skills to new heights by making your applications fast, robust, and scalable. Book Description C++ is one of the most widely used programming languages. Fast, efficient, and flexible, it is used to solve many problems. The latest versions of C++ have seen programmers change the way they code, giving up on the old-fashioned C-style programming and adopting modern C++ instead. Beginning with the modern language features, each recipe addresses a specific problem, with a discussion that explains the solution and offers insight into how it works. You will learn major concepts about the core programming language as well as common tasks faced while building a wide variety of software. You will learn about concepts such as concurrency, performance, meta-programming, lambda expressions, regular expressions, testing, and many more in the form of recipes. These recipes will ensure you can make your applications robust and fast. By the end of the book, you will understand the newer aspects of C++11/14/17 and will be able to overcome tasks that are time-consuming or would break your stride while developing. What you will learn Get to know about the new core language features and the problems they were intended to solve Understand the standard support for threading and concurrency and know how to put them on work for daily basic tasks Leverage C++'s features to get increased robustness and performance Explore the widely-used testing frameworks for C++ and implement various useful patterns and idioms Work with various types of strings and look at the various aspects of compilation Explore functions and callable objects with a focus on modern features Leverage the standard library and work with containers, algorithms, and iterators Use regular expressions for find and replace string operations Take advantage of the new filesystem library to work with files and directories Use the new utility additions to the standard library to solve common problems developers encounter including string_view, any, optional and variant types Who this book is for If you want to overcome difficult phases of development with C++ and leverage its features using modern programming practices, then this book is for you. The book is designed for both experienced C++ programmers as well as people with strong knowledge of OOP concepts.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1800208987"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781800208988"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 750,
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nlXQzQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nlXQzQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=nlXQzQEACAAJ&dq=subject:programming&hl=&cd=17&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=nlXQzQEACAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Modern_C++_Programming_Cookbook_Second_E.html?hl=&id=nlXQzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nlXQzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "9c2qCgAAQBAJ",
+      "etag": "hM5UeNfwjUw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/9c2qCgAAQBAJ",
+      "volumeInfo": {
+        "title": "Android Programming Concepts",
+        "authors": [
+          "Trish Cornez",
+          "Cornez"
+        ],
+        "publisher": "Jones & Bartlett Publishers",
+        "publishedDate": "2015-10",
+        "description": "Using a hands-on, student-friendly approach, Android Programming Concepts provides a comprehensive foundation for the development of mobile applications for devices and tablets powered by Android. This text explores Android Java and the Android SDK, the implementation of interactivity using touchscreen gesture detection and sensors, and current concepts and techniques for constructing mobile apps that take advantage of the latest Android features. Each chapter features a collection of well-designed and classroom tested labs that provide clear guidance of Android concepts. Each lab is geared toward one or two specific Android concepts, which eliminated distractions and gives the reader better focus on the concepts at hand.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781284070705"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1284070700"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 846,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=9c2qCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=9c2qCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=9c2qCgAAQBAJ&printsec=frontcover&dq=subject:programming&hl=&cd=18&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=9c2qCgAAQBAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Android_Programming_Concepts.html?hl=&id=9c2qCgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Android_Programming_Concepts-sample-pdf.acsm?id=9c2qCgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=9c2qCgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "j4NdrhxnqIwC",
+      "etag": "KT/UBObp6is",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/j4NdrhxnqIwC",
+      "volumeInfo": {
+        "title": "Isometric Game Programming with DirectX 7.0",
+        "authors": [
+          "Ernest Pazera"
+        ],
+        "publisher": "Course Technology",
+        "publishedDate": "2001",
+        "description": "Isometric game programming is an alternative to 3D programming, it is less math intensive and can often achieve the same level of graphical aesthetics as 3D programming. Despite their use of 2D images, they still offer 3D projections.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0761530894"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780761530893"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 752,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.15.6.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=j4NdrhxnqIwC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=j4NdrhxnqIwC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=j4NdrhxnqIwC&dq=subject:programming&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=j4NdrhxnqIwC&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Isometric_Game_Programming_with_DirectX.html?hl=&id=j4NdrhxnqIwC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=j4NdrhxnqIwC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "KMsmAAAAMAAJ",
+      "etag": "NgF4HD2f6zU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/KMsmAAAAMAAJ",
+      "volumeInfo": {
+        "title": "IBM PC Public Domain Software",
+        "authors": [
+          "Gary Phillips"
+        ],
+        "publishedDate": "1984",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015007652202"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 562,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "2.12.5.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=KMsmAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=KMsmAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=KMsmAAAAMAAJ&dq=subject:programming&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=KMsmAAAAMAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/IBM_PC_Public_Domain_Software.html?hl=&id=KMsmAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=KMsmAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

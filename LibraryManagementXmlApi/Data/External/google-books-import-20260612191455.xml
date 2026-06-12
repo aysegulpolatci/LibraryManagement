@@ -1,0 +1,339 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Books>
+  <Book>
+    <Id>1</Id>
+    <Title>Computer Literature Bibliography: 1964-1967</Title>
+    <Author>W. W. Youden</Author>
+    <Year>1965</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>2</Id>
+    <Title>Computer Literature Bibliography: 1946-1963</Title>
+    <Author>W. W. Youden</Author>
+    <Year>1965</Year>
+    <Category>Computer science</Category>
+  </Book>
+  <Book>
+    <Id>3</Id>
+    <Title>Processing</Title>
+    <Author>Casey Reas</Author>
+    <Year>2007</Year>
+    <Category>Art</Category>
+  </Book>
+  <Book>
+    <Id>4</Id>
+    <Title>A Selected Annotated Bibliography on the Analysis of Water Resource Systems</Title>
+    <Author>Unknown</Author>
+    <Year>1969</Year>
+    <Category>Water resources development</Category>
+  </Book>
+  <Book>
+    <Id>5</Id>
+    <Title>Programming in Martin-Löf's Type Theory</Title>
+    <Author>Bengt Nordström</Author>
+    <Year>1990</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>6</Id>
+    <Title>Unifying Theories of Programming</Title>
+    <Author>Charles Antony Richard Hoare</Author>
+    <Year>1998</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>7</Id>
+    <Title>Library of Congress Subject Headings</Title>
+    <Author>Library of Congress</Author>
+    <Year>1992</Year>
+    <Category>Subject headings, Library of Congress</Category>
+  </Book>
+  <Book>
+    <Id>8</Id>
+    <Title>Borland C++ 4.0 Programming for Windows</Title>
+    <Author>Paul Yao</Author>
+    <Year>1994</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>9</Id>
+    <Title>Fundamentals of Structured Programming Using FORTRAN with SF/k and WATFIV-S</Title>
+    <Author>Richard C. Holt</Author>
+    <Year>1977</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>10</Id>
+    <Title>CICS Application and System Programming</Title>
+    <Author>Barry K. Nirmal</Author>
+    <Year>1992</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>11</Id>
+    <Title>Beginning Object-Oriented Programming with C#</Title>
+    <Author>Jack Purdum</Author>
+    <Year>2012</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>12</Id>
+    <Title>Perl CGI Programming</Title>
+    <Author>Erik Strom</Author>
+    <Year>1997</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>13</Id>
+    <Title>Real-time Systems and Their Programming Languages</Title>
+    <Author>Alan Burns</Author>
+    <Year>1990</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>14</Id>
+    <Title>Programming Languages and Systems</Title>
+    <Author>Pierpaolo Degano</Author>
+    <Year>2003</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>15</Id>
+    <Title>Computer Organization and Programming</Title>
+    <Author>Charles William Gear</Author>
+    <Year>1974</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>16</Id>
+    <Title>Start Programming Using HTML, CSS, and JavaScript</Title>
+    <Author>Iztok Fajfar</Author>
+    <Year>2015</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>17</Id>
+    <Title>An Introduction to Programming in Prolog</Title>
+    <Author>Patrick Saint-Dizier</Author>
+    <Year>2012</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>18</Id>
+    <Title>Dr. Dobb's Journal of Software Tools for the Professional Programmer</Title>
+    <Author>Unknown</Author>
+    <Year>1988</Year>
+    <Category>Microcomputers</Category>
+  </Book>
+  <Book>
+    <Id>19</Id>
+    <Title>Computer Programming and Cyber Security for Beginners</Title>
+    <Author>Zach Codings</Author>
+    <Year>2021</Year>
+    <Category>General</Category>
+  </Book>
+  <Book>
+    <Id>20</Id>
+    <Title>Exploring Computer Science with Scheme</Title>
+    <Author>Oliver Grillmeyer</Author>
+    <Year>1998</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>21</Id>
+    <Title>The Future of Computer Science Research in the U.S.</Title>
+    <Author>United States. Congress. House. Committee on Science</Author>
+    <Year>2005</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>22</Id>
+    <Title>The Magic of Computer Science</Title>
+    <Author>Donald Kossmann</Author>
+    <Year>2021</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>23</Id>
+    <Title>Encyclopedia of Computer Science</Title>
+    <Author>Edwin D. Reilly</Author>
+    <Year>1993</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>24</Id>
+    <Title>Computer Science Principles</Title>
+    <Author>Kevin Hare</Author>
+    <Year>2022</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>25</Id>
+    <Title>Computer Science</Title>
+    <Author>L. Goldschlager</Author>
+    <Year>1988</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>26</Id>
+    <Title>Introduction to Computer Science</Title>
+    <Author>ITL Education Solutions Limited</Author>
+    <Year>2011</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>27</Id>
+    <Title>The Second Age of Computer Science</Title>
+    <Author>Subrata Dasgupta</Author>
+    <Year>2018</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>28</Id>
+    <Title>Past, Present and Future of Computing Education Research</Title>
+    <Author>Mikko Apiola</Author>
+    <Year>2023</Year>
+    <Category>Education</Category>
+  </Book>
+  <Book>
+    <Id>29</Id>
+    <Title>Great Ideas in Computer Science, second edition</Title>
+    <Author>Alan W. Biermann</Author>
+    <Year>1997</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>30</Id>
+    <Title>The Making of a New Science</Title>
+    <Author>Giorgio Ausiello</Author>
+    <Year>2018</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>31</Id>
+    <Title>Engineering the Computer Science and IT</Title>
+    <Author>Safeeullah Soomro</Author>
+    <Year>2009</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>32</Id>
+    <Title>Essential Computational Thinking</Title>
+    <Author>Ricky J. Sethi</Author>
+    <Year>2020</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>33</Id>
+    <Title>Computer Science Illuminated</Title>
+    <Author>Nell Dale</Author>
+    <Year>2023</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>34</Id>
+    <Title>Principles of Computer Science</Title>
+    <Author>Joshua Crotts</Author>
+    <Year>2023</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>35</Id>
+    <Title>Basics of a Computer Science</Title>
+    <Author>Mustafa Ali</Author>
+    <Year>2024</Year>
+    <Category>Business &amp; Economics</Category>
+  </Book>
+  <Book>
+    <Id>36</Id>
+    <Title>Advances in Intelligent Systems, Computer Science and Digital Economics II</Title>
+    <Author>Zhengbing Hu</Author>
+    <Year>2021</Year>
+    <Category>Technology &amp; Engineering</Category>
+  </Book>
+  <Book>
+    <Id>37</Id>
+    <Title>Problem Solving and Critical Thinking for Computer Science Educators</Title>
+    <Author>Cathleen A. Norris</Author>
+    <Year>1991</Year>
+    <Category>Computer literacy</Category>
+  </Book>
+  <Book>
+    <Id>38</Id>
+    <Title>The New Software Engineering</Title>
+    <Author>Sue A. Conger</Author>
+    <Year>1994</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>39</Id>
+    <Title>YAZILIM MÜHENDİSLİĞİNDE MODERN YAKLAŞIMLAR - Modern Approaches in Software Engineering</Title>
+    <Author>Fatih Yücalar</Author>
+    <Year>2000</Year>
+    <Category>Education</Category>
+  </Book>
+  <Book>
+    <Id>40</Id>
+    <Title>Encyclopedia of Software Engineering Three-Volume Set (Print)</Title>
+    <Author>Phillip A. Laplante</Author>
+    <Year>2010</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>41</Id>
+    <Title>Software Engineering Foundations</Title>
+    <Author>Yingxu Wang</Author>
+    <Year>2007</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>42</Id>
+    <Title>Software Engineering for Image Processing Systems</Title>
+    <Author>Philip A. Laplante</Author>
+    <Year>2003</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>43</Id>
+    <Title>Experimentation in Software Engineering</Title>
+    <Author>Claes Wohlin</Author>
+    <Year>2024</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>44</Id>
+    <Title>Effective Methods for Software Engineering</Title>
+    <Author>Boyd L. Summers</Author>
+    <Year>2020</Year>
+    <Category>Software engineering</Category>
+  </Book>
+  <Book>
+    <Id>45</Id>
+    <Title>Engineer Your Software!</Title>
+    <Author>Scott A. Whitmire</Author>
+    <Year>2022</Year>
+    <Category>Technology &amp; Engineering</Category>
+  </Book>
+  <Book>
+    <Id>46</Id>
+    <Title>Software Engineering</Title>
+    <Author>Elvis Foster</Author>
+    <Year>2021</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>47</Id>
+    <Title>Database Design Using Entity-Relationship Diagrams</Title>
+    <Author>Sikha Bagui</Author>
+    <Year>2003</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>48</Id>
+    <Title>Research and Evidence in Software Engineering</Title>
+    <Author>Varun Gupta</Author>
+    <Year>2021</Year>
+    <Category>Computers</Category>
+  </Book>
+</Books>

@@ -1,0 +1,712 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1000000,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "uwEazgEACAAJ",
+      "etag": "KmL9VuI6JRg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/uwEazgEACAAJ",
+      "volumeInfo": {
+        "title": "Practical System Programming for Rust Developers",
+        "subtitle": "Build Fast and Secure Software for Linux/Unix Systems with the Help of Practical Examples",
+        "authors": [
+          "Prabhu Eshwarla"
+        ],
+        "publishedDate": "2020-12-24",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1800560966"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781800560963"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 388,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=uwEazgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=uwEazgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=uwEazgEACAAJ&dq=subject:programming&hl=&cd=41&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=uwEazgEACAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Practical_System_Programming_for_Rust_De.html?hl=&id=uwEazgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=uwEazgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "v2hbngEACAAJ",
+      "etag": "17/EY871Bro",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/v2hbngEACAAJ",
+      "volumeInfo": {
+        "title": "Programming Microsoft Visual Basic.Net",
+        "authors": [
+          "Francesco Balena"
+        ],
+        "publishedDate": "2002",
+        "description": "Accelerate your productivity with Visual Basic® .NET—and quickly create powerful Win32® applications and high-performance, scalable applications for the Web—with this indispensable tutorial and reference. Building on the success of the author's popular programming book for Visual Basic 6.0, this new book teaches you the best practices for porting and reusing existing Visual Basic code in the .NET Framework as well as for exploiting the language's advanced new object-oriented capabilities. It covers the common language runtime (CLR), multithreaded programs, Windows® Forms applications, GDI+ graphic programming, Windows services, ADO.NET classes for database programs, ASP.NET Web Forms, and Web Services. It includes advanced optimization techniques and tips for leveraging the power of the Microsoft® Visual Studio® .NET environment. Topics covered include: Getting started with Visual Basic .NET Modules, variables, and error handling Object-oriented features, including inheritance Delegates and attributes Arrays, lists, and collections Files, directories, and streams Object serialization Regular expressions Threading Assemblies and AppDomains Reflection Windows Forms applications and GDI+ Windows Forms custom control creation Windows services ADO.NET XML ASP.NET Web Forms applications User controls and custom controls XML Web services CD+DVD INSIDE! CD-ROM features: A fully searchable electronic copy of PROGRAMMING MICROSOFT VISUAL BASIC 6.0 Sample applications written in Visual Basic .NET A Note Regarding the CD or DVD The print version of this book ships with a CD or DVD. For those customers purchasing one of the digital formats in which this book is available, we are pleased to offer the CD/DVD content as a free download via O'Reilly Media's Digital Distribution services. To download this content, please visit O'Reilly's web site, search for the title of this book to find its catalog page, and click on the link below the cover image (Examples, Companion Content, or Practice Files). Note that while we provide as much of the media content as we are able via free download, we are sometimes limited by licensing restrictions. Please direct any questions or concerns to booktech@oreilly.com.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0735613753"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780735613751"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 1576,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=v2hbngEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=v2hbngEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=v2hbngEACAAJ&dq=subject:programming&hl=&cd=42&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=v2hbngEACAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Programming_Microsoft_Visual_Basic_Net.html?hl=&id=v2hbngEACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=v2hbngEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zMxkKGw2FPYC",
+      "etag": "UCDMQVH/C/8",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zMxkKGw2FPYC",
+      "volumeInfo": {
+        "title": "Android Arcade Game App",
+        "subtitle": "A Real World Project - Case Study Approach",
+        "authors": [
+          "Jerome DiMarzio"
+        ],
+        "publisher": "Apress",
+        "publishedDate": "2012-10-01",
+        "description": "Apress, the leading Android books publisher, continues to provide you with very hands-on, practical books for teaching and showing app developers how to build and design apps, including game apps, that can be built and deployed in the various Android app stores out there. Android Arcade Game App: A Real World Project - Case Study Approach is no different in that it walks you through creating an arcade style Prison Break game app—top to bottom—for an Android smartphone or tablet. This book teaches you the unique characteristics and challenges of creating an Arcade style game And it provides you with the full source code for this sample game app. After working through this book, you can re-use its Prison Break app as your very own personal template, then customize for your specific variables, design and build your own Android game app - top to bottom. Then, deploy in one or more of the available Android app stores. Have fun and get coding.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781430245469"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1430245468"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 98,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.7.6.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zMxkKGw2FPYC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zMxkKGw2FPYC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=zMxkKGw2FPYC&printsec=frontcover&dq=subject:programming&hl=&cd=43&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=zMxkKGw2FPYC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=zMxkKGw2FPYC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 983.43,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 688.4,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=zMxkKGw2FPYC&rdid=book-zMxkKGw2FPYC&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 983430000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 688400000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Android_Arcade_Game_App-sample-epub.acsm?id=zMxkKGw2FPYC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Android_Arcade_Game_App-sample-pdf.acsm?id=zMxkKGw2FPYC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zMxkKGw2FPYC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cVNyywEACAAJ",
+      "etag": "yTOFzZmiSW0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cVNyywEACAAJ",
+      "volumeInfo": {
+        "title": "Practical Rust Projects",
+        "subtitle": "Building Game, Physical Computing, and Machine Learning Applications",
+        "authors": [
+          "Shing Lyu"
+        ],
+        "publisher": "Apress",
+        "publishedDate": "2020-02-28",
+        "description": "Go beyond the basics and build complete applications using the Rust programming language. The applications in this book include a high-performance web client, a microcontroller (for a robot, for example), a game, an app that runs on Android, and an application that incorporates AI and machine learning. Each chapter will be organized in the following format: what this kind of application looks like; requirements and user stories of our example program; an introduction to the Rust libraries used; the actual implementation of the example program, including common pitfalls and their solutions; and a brief comparison of libraries for building each application, if there is no clear winner. Practical Rust Projects will open your eyes to the world of practical applications of Rust. After reading the book, you will be able to apply your Rust knowledge to build your own projects. What You Will Learn Write Rust code that runs on microcontrollers Build a 2D game Create Rust-based mobile Android applications Use Rust to build AI and machine learning applications Who This Book Is For Someone with basic Rust knowledge, wishing to learn more about how to apply Rust in a real-world scenario.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1484255984"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781484255988"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 257,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cVNyywEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cVNyywEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=cVNyywEACAAJ&dq=subject:programming&hl=&cd=44&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=cVNyywEACAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Practical_Rust_Projects.html?hl=&id=cVNyywEACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cVNyywEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BowtzQEACAAJ",
+      "etag": "Q1/AyXaFQJw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BowtzQEACAAJ",
+      "volumeInfo": {
+        "title": "Pro HTML5 Games",
+        "authors": [
+          "Aditya Ravi Shankar"
+        ],
+        "publisher": "Apress",
+        "publishedDate": "2012-12-11",
+        "description": "Build your next game on a bigger scale with Pro HTML5 Games. This book teaches you the essentials of advanced game programming in HTML5. You’ll learn techniques that you can transfer to any area of HTML5 game development to make your own professional HTML5 games! Led by an expert game programmer, you’ll build two complete games in HTML5: a strategy puzzle game based on the Box2d physics engine and in the style of Angry Birds and a real-time strategy (RTS) game complete with units, buildings, path-finding, artificial intelligence, and multiplayer support. In the process, you’ll learn how to do the following: Create realistic physics in your game by incorporating the Box2d physics engine Design large worlds with lots of characters and let users interact with them Use sprite sheets, panning, parallax scrolling, and sound effects to build a more polished game Incorporate pathfinding and steering to help characters navigate through your world Create challenging levels with intelligent enemies by using decision trees, state machines, and scripted events Add multiplayer in your games using Node.js and the WebSocket API This book will help you take your HTML5/JavaScript programming experience to the next level. It gives you the knowledge and skills you need to develop more complex, bolder games and become an HTML5 games pro.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "143024710X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781430247104"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BowtzQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BowtzQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=BowtzQEACAAJ&dq=subject:programming&hl=&cd=45&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=BowtzQEACAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Pro_HTML5_Games.html?hl=&id=BowtzQEACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BowtzQEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "TGVGAAAAYAAJ",
+      "etag": "MyziacVrzz4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/TGVGAAAAYAAJ",
+      "volumeInfo": {
+        "title": "Sams Teach Yourself Palm Programming in 24 Hours",
+        "authors": [
+          "Gavin Maxwell"
+        ],
+        "publisher": "Sams Publishing",
+        "publishedDate": "1999",
+        "description": "Sams Teach Yourself Palm Programming in 24 Hours is a step-by-step tutorial that teaches you how to create fully functioning Palm applications using a variety of end-user and development tools. A variety of methods requiring different levels of programming are covered. Learn several different methods for customizing your Palm or Palm-compatible PDA. Topics include: Understanding the Palm OS Architecture, Event-Driven Programming, Palm User Interfaces, Desktop verses Conduit, Managing Memory and Storing Data, Programming with Satellite Forms, Programming with PenDragon, Programming CbasPad, Programming with CodeWarrior, and the Palm OS API.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UVA:X004283504"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 506,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.8.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=TGVGAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=TGVGAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=TGVGAAAAYAAJ&dq=subject:programming&hl=&cd=46&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=TGVGAAAAYAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Sams_Teach_Yourself_Palm_Programming_in.html?hl=&id=TGVGAAAAYAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=TGVGAAAAYAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "qB47AAAAMAAJ",
+      "etag": "tFrBu98XRhU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/qB47AAAAMAAJ",
+      "volumeInfo": {
+        "title": "Desktop Publishing for Librarians on the Apple Macintosh",
+        "authors": [
+          "Peter Stubley"
+        ],
+        "publisher": "Gower Publishing Company, Limited",
+        "publishedDate": "1989",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015015505731"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 232,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.12.4.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=qB47AAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=qB47AAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=qB47AAAAMAAJ&dq=subject:programming&hl=&cd=47&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=qB47AAAAMAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Desktop_Publishing_for_Librarians_on_the.html?hl=&id=qB47AAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=qB47AAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zzJpzgEACAAJ",
+      "etag": "RORNN/aMpeE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zzJpzgEACAAJ",
+      "volumeInfo": {
+        "title": "Smart Pedagogy of Game-based Learning",
+        "authors": [
+          "Linda Daniela"
+        ],
+        "publisher": "Springer",
+        "publishedDate": "2021-09-12",
+        "description": "This book addresses the role of appropriate, specialized, structured pedagogy for game-based learning. It is an important reference for researchers who have carried out studies in the field of game-based learning with a focus on the digital learning environment. The educational landscape has dramatically changed in times of global pandemic urging us to search for new solutions, new educational pathways, and new agents for knowledge development. There is a need to support learning by using digital learning materials during remote learning or distance learning, where pedagogically structured game-based learning elements can play a role in motivating students to achieve. Utilizing game-based learning in education is not new, but this book adds substantially to the research base of the topic. The book reveals many new concepts, such as, balancing games and learning, supporting knowledge development, supporting the development of motivation, supporting balanced cognitive load in an effort to avoid ineffective forms of game-based learning",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "3030769852"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9783030769857"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 220,
+        "printType": "BOOK",
+        "categories": [
+          "Education"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zzJpzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zzJpzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=zzJpzgEACAAJ&dq=subject:programming&hl=&cd=48&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=zzJpzgEACAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Smart_Pedagogy_of_Game_based_Learning.html?hl=&id=zzJpzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zzJpzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "PbdQAAAAMAAJ",
+      "etag": "lhQ8EjkjAO4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/PbdQAAAAMAAJ",
+      "volumeInfo": {
+        "title": "8086/8088, 80286, 80386, and 80486 Assembly Language Programming",
+        "authors": [
+          "Barry B. Brey"
+        ],
+        "publisher": "Prentice Hall",
+        "publishedDate": "1994",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015032878251"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 496,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.3.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=PbdQAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=PbdQAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=PbdQAAAAMAAJ&dq=subject:programming&hl=&cd=49&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=PbdQAAAAMAAJ&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/8086_8088_80286_80386_and_80486_Assembly.html?hl=&id=PbdQAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=PbdQAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "cLFbN64jVPkC",
+      "etag": "i46t2bYqgyE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/cLFbN64jVPkC",
+      "volumeInfo": {
+        "title": "Palm OS Game Programming",
+        "authors": [
+          "Nicholas Pleis"
+        ],
+        "publisher": "Course Technology",
+        "publishedDate": "2002",
+        "description": "Introduces the basic structure of Palm OS programs and the image processing concepts necessary to develop games that run on handheld devices. Written for programmers familiar with C++, the book explains sprites, user input, tile-based games, the physics of motion, multiplayer games, and simulated intelligence. The CD-ROM contains PGL tools, the Palm OS 4.0 SDK, source code, and demonstration software. Annotation copyrighted by Book News, Inc., Portland, OR",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1931841195"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781931841191"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 466,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=cLFbN64jVPkC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=cLFbN64jVPkC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=cLFbN64jVPkC&dq=subject:programming&hl=&cd=50&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=cLFbN64jVPkC&dq=subject:programming&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Palm_OS_Game_Programming.html?hl=&id=cLFbN64jVPkC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=cLFbN64jVPkC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

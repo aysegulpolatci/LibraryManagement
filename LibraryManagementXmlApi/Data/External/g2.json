@@ -1,0 +1,1574 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1000000,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "QNEqAAAAMAAJ",
+      "etag": "57SDhpVSIig",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QNEqAAAAMAAJ",
+      "volumeInfo": {
+        "title": "The Future of Computer Science Research in the U.S.",
+        "subtitle": "Hearing Before the Committee on Science, House of Representatives, One Hundred Ninth Congress, First Session, May 12, 2005",
+        "authors": [
+          "United States. Congress. House. Committee on Science"
+        ],
+        "publishedDate": "2005",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "LOC:00170203999"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 144,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.10.14.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QNEqAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QNEqAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=QNEqAAAAMAAJ&pg=PA24&dq=computer+science&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=QNEqAAAAMAAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=QNEqAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=QNEqAAAAMAAJ&rdid=book-QNEqAAAAMAAJ&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com.tr/books/download/The_Future_of_Computer_Science_Research.epub?id=QNEqAAAAMAAJ&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QNEqAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... science that is receiving less federal funding than it needs . \u003cb\u003eComputer Sciences\u003c/b\u003e must be made central to research at academic in- stitutions for the long term well - being of our nation . Mr. Chairman , I could understand that maybe&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "4o4qEAAAQBAJ",
+      "etag": "+thpVkz1k00",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/4o4qEAAAQBAJ",
+      "volumeInfo": {
+        "title": "The Magic of Computer Science",
+        "authors": [
+          "Donald Kossmann"
+        ],
+        "publisher": "vdf Hochschulverlag AG",
+        "publishedDate": "2021-05-10",
+        "description": "We are living in the era of digital transformation. Computers are rapidly becoming the most important tool for companies, science, society, and indeed our everyday life. We all need a basic understanding of Computer Science to make sense of the world, to make decisions, and to improve our lives. Yet there are many misunderstandings about Computer Science. The reason is that it is a nascent discipline that has evolved rapidly and had to reinvent itself several times over the last 100 years – from the beginnings of scientific computing to the modern era of smartphones and the cloud. This book gives an intuitive introduction to the foundations and main concepts of Computer Science. It describes the basic ideas of solving problems with algorithms, modern data-driven approaches, and artificial intelligence (AI). It also provides many examples that require no background in technology. This book is directed toward teenagers who may wonder whether they should major in Computer Science, though it will also appeal to anyone who wants to immerse themselves in the art of Computer Science and modern information technology. Of course, not everyone must become a computer expert, but everyone should take advantage of and understand the innovations and advances of modern technology.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783728140562"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "3728140562"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 128,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=4o4qEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=4o4qEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=4o4qEAAAQBAJ&pg=PA18&dq=computer+science&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=4o4qEAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=4o4qEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 999.99,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 999.99,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=4o4qEAAAQBAJ&rdid=book-4o4qEAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 999990000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 999990000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/The_Magic_of_Computer_Science-sample-pdf.acsm?id=4o4qEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=4o4qEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ecomputer science\u003c/b\u003e from mainframe computers to the cloud. The cloud is the basis for the era of Artificial Intelligence (AI), which is still in its infancy and ... \u003cb\u003eComputer Science\u003c/b\u003e Want to Be? 2.2 What Does \u003cb\u003eComputer Science\u003c/b\u003e Want to Be?"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "ayMXPQIcMTIC",
+      "etag": "QKIy1HI0h5U",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/ayMXPQIcMTIC",
+      "volumeInfo": {
+        "title": "Encyclopedia of Computer Science",
+        "authors": [
+          "Edwin D. Reilly"
+        ],
+        "publisher": "Van Nostrand Reinhold Company",
+        "publishedDate": "1993",
+        "description": "The reference of choice for everyone who works with computers, this manual has long been the only single-source volume reference to cover the entire field of computer science. The new edition will maintain this source as the #1 authority in the field, by providing valuable data on the most current computing systems, operating systems, and distributed computing environments. About 70 percent of the information has been revised--with nearly 175 completely new entries. The encyclopedia's renowned editorial board has made sure this databank encompasses everything from the history of electronic computing to the most current research in computer technology. 12-page color insert.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "MINN:31951D010174349"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 1598,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.5.2.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=ayMXPQIcMTIC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=ayMXPQIcMTIC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=ayMXPQIcMTIC&dq=computer+science&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=ayMXPQIcMTIC&dq=computer+science&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Encyclopedia_of_Computer_Science.html?hl=&id=ayMXPQIcMTIC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=ayMXPQIcMTIC&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The reference of choice for everyone who works with computers, this manual has long been the only single-source volume reference to cover the entire field of computer science."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "GY5iEQAAQBAJ",
+      "etag": "xWX2IG86Zg0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/GY5iEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Computer Science Principles",
+        "subtitle": "The Foundational Concepts of Computer Science (4th ed.)",
+        "authors": [
+          "Kevin Hare"
+        ],
+        "publisher": "Yellow Dart Publishing",
+        "publishedDate": "2022-03-18",
+        "description": "As a new field, computer science can seem intimidating, but it should not be scary to learn or difficult to understand. If you have ever turned on a phone or surfed the Internet then you have used a computer and should have a basic understanding of what happens when you click the mouse or touch the screen—and how fast it happens! Computer Science Principles introduces the creative side of computing. Once you've made your way through this book, you'll be editing photos, designing websites, coding JavaScript, and getting organized with spreadsheets—and along the way you'll learn the foundational concepts of computer science. How do computers convert information into ones and zeros and send it thousands of miles in a blink of the eye? What is an IP address? What do TCP/IP, DNS, HTML, and CSS stand for? How can a hard drive store large movies and thousands of songs? How can secrets be sent in plain sight? These questions—and more—are answered in Computer Science Principles.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781734554939"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1734554932"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 276,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.2.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=GY5iEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=GY5iEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=GY5iEQAAQBAJ&printsec=frontcover&dq=computer+science&hl=&cd=4&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=GY5iEQAAQBAJ&dq=computer+science&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Computer_Science_Principles.html?hl=&id=GY5iEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Computer_Science_Principles-sample-pdf.acsm?id=GY5iEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=GY5iEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Once you&#39;ve made your way through this book, you&#39;ll be editing photos, designing websites, coding JavaScript, and getting organized with spreadsheets—and along the way you&#39;ll learn the foundational concepts of computer science."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "jYpQAAAAMAAJ",
+      "etag": "V7g+40zaHSI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/jYpQAAAAMAAJ",
+      "volumeInfo": {
+        "title": "Computer Science",
+        "subtitle": "A Modern Introduction",
+        "authors": [
+          "L. Goldschlager",
+          "Les Goldschlager",
+          "Andrew Lister"
+        ],
+        "publishedDate": "1988",
+        "description": "Provides an introductory overview of the discipline of computer science, using the notion of algorithms as the unifying concept.",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "UOM:39015013069854"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 358,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.11.6.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=jYpQAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=jYpQAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=jYpQAAAAMAAJ&q=computer+science&dq=computer+science&hl=&cd=5&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=jYpQAAAAMAAJ&dq=computer+science&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Computer_Science.html?hl=&id=jYpQAAAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=jYpQAAAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Provides an introductory overview of the discipline of computer science, using the notion of algorithms as the unifying concept."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "CsNiKdmufvYC",
+      "etag": "vK6iot3jMQc",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/CsNiKdmufvYC",
+      "volumeInfo": {
+        "title": "Introduction to Computer Science",
+        "authors": [
+          "ITL Education Solutions Limited"
+        ],
+        "publisher": "Pearson Education India",
+        "publishedDate": "2011",
+        "description": "Covers basic concepts of computer science and programming. Introduces algorithms, data structures, and problem-solving techniques. Explores software development, networking, and cybersecurity. Provides real-world applications and case studies. Suitable for beginners in computing.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "8131760308"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9788131760307"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 536,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 4.5,
+        "ratingsCount": 6,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.4.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=CsNiKdmufvYC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=CsNiKdmufvYC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=CsNiKdmufvYC&printsec=frontcover&dq=computer+science&hl=&cd=6&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=CsNiKdmufvYC&dq=computer+science&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Introduction_to_Computer_Science.html?hl=&id=CsNiKdmufvYC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Introduction_to_Computer_Science-sample-pdf.acsm?id=CsNiKdmufvYC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=CsNiKdmufvYC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Covers basic concepts of computer science and programming."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "bnhUDwAAQBAJ",
+      "etag": "Q2otGVgBuEE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/bnhUDwAAQBAJ",
+      "volumeInfo": {
+        "title": "The Second Age of Computer Science",
+        "subtitle": "From ALGOL Genes to Neural Nets",
+        "authors": [
+          "Subrata Dasgupta"
+        ],
+        "publisher": "Oxford University Press",
+        "publishedDate": "2018",
+        "description": "Between the genesis of computer science in the 1960s and the advent of the World Wide Web around 1990, computer science evolved in significant ways. The author has termed this period the \"second age of computer science.\" This book describes its evolution in the form of several interconnected parallel histories.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780190843861"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0190843861"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 361,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.1.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=bnhUDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=bnhUDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=bnhUDwAAQBAJ&printsec=frontcover&dq=computer+science&hl=&cd=7&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=bnhUDwAAQBAJ&dq=computer+science&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/The_Second_Age_of_Computer_Science.html?hl=&id=bnhUDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/The_Second_Age_of_Computer_Science-sample-pdf.acsm?id=bnhUDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=bnhUDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The author has termed this period the &quot;second age of computer science.&quot; This book describes its evolution in the form of several interconnected parallel histories."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "xTu6EAAAQBAJ",
+      "etag": "9q/FFKtM0DI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/xTu6EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Past, Present and Future of Computing Education Research",
+        "subtitle": "A Global Perspective",
+        "authors": [
+          "Mikko Apiola",
+          "Sonsoles López-Pernas",
+          "Mohammed Saqr"
+        ],
+        "publisher": "Springer Nature",
+        "publishedDate": "2023-04-17",
+        "description": "This book presents a collection of meta-studies, reviews, and scientometric analyses that together reveal a fresh picture about the past, present, and future of computing education research (CER) as a field of science. The book begins with three chapters that discuss and summarise meta-research about the foundations of CER, its disciplinary identity, and use of research methodologies and theories. Based on this, the book proceeds with several scientometric analyses, which explore authors and their collaboration networks, dissemination practices, international collaboration, and shifts in research focus over the years. Analyses of dissemination are deepened in two chapters that focus on some of the most influential publication venues of CER. The book also contains a series of country-, or region-level analyses, including chapters that focus on the evolution of CER in the Baltic Region, Finland, Australasia, Israel, and in the UK & Ireland. Two chapters present case studies of influential CER initiatives in Sweden and Namibia. This book also includes chapters that focus on CER conducted at school level, and cover crucially important issues such as technology ethics, algorithmic bias, and their implications for CER.In all, this book contributes to building an understanding of the past, present and future of CER. This book also contributes new practical guidelines, highlights topical areas of research, shows who to connect with, where to publish, and gives ideas of innovative research niches. The book takes a unique methodological approach by presenting a combination of meta-studies, scientometric analyses of publication metadata, and large-scale studies about the evolution of CER in different geographical regions. This book is intended for educational practitioners, researchers, students, and anyone interested in CER. This book was written in collaboration with some of the leading experts of the field.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783031253362"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "3031253361"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 549,
+        "printType": "BOOK",
+        "categories": [
+          "Education"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.5.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=xTu6EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=xTu6EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=xTu6EAAAQBAJ&pg=PA209&dq=computer+science&hl=&cd=8&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=xTu6EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=xTu6EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 17274.61,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 17274.61,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=xTu6EAAAQBAJ&rdid=book-xTu6EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 17274610000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 17274610000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Past_Present_and_Future_of_Computing_Edu-sample-epub.acsm?id=xTu6EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Past_Present_and_Future_of_Computing_Edu-sample-pdf.acsm?id=xTu6EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=xTu6EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ecomputer science\u003c/b\u003e introductory course students to persist in the major. In: Proceedings of the 40th ACM Technical Symposium on \u003cb\u003eComputer Science\u003c/b\u003e Education, SIGCSE &#39;09, pp. 153–157. Association for Computing Machinery, New York, NY, USA&nbsp;..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "dyglbwrZcgkC",
+      "etag": "SeNqomctdBo",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/dyglbwrZcgkC",
+      "volumeInfo": {
+        "title": "Great Ideas in Computer Science, second edition",
+        "subtitle": "A Gentle Introduction",
+        "authors": [
+          "Alan W. Biermann"
+        ],
+        "publisher": "MIT Press",
+        "publishedDate": "1997-03-06",
+        "description": "In Great Ideas in Computer Science: A Gentle Introduction, Alan Biermann presents the \"great ideas\" of computer science that together comprise the heart of the field. He condenses a great deal of complex material into a manageable, accessible form. His treatment of programming, for example, presents only a few features of Pascal and restricts all programs to those constructions. Yet most of the important lessons in programming can be taught within these limitations. The student's knowledge of programming then provides the basis for understanding ideas in compilation, operating systems, complexity theory, noncomputability, and other topics. Whenever possible, the author uses common words instead of the specialized vocabulary that might confuse readers. Readers of the book will learn to write a variety of programs in Pascal, design switching circuits, study a variety of Von Neumann and parallel architectures, hand simulate a computer, examine the mechanisms of an operating system, classify various computations as tractable or intractable, learn about noncomputability, and explore many of the important issues in artificial intelligence. This second edition has new chapters on simulation, operating systems, and networks. In addition, the author has upgraded many of the original chapters based on student and instructor comments, with a view toward greater simplicity and readability.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0262522233"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780262522236"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 576,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.9.8.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=dyglbwrZcgkC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=dyglbwrZcgkC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=dyglbwrZcgkC&printsec=frontcover&dq=computer+science&hl=&cd=9&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=dyglbwrZcgkC&dq=computer+science&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Great_Ideas_in_Computer_Science_second_e.html?hl=&id=dyglbwrZcgkC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Great_Ideas_in_Computer_Science_second_e-sample-pdf.acsm?id=dyglbwrZcgkC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=dyglbwrZcgkC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This second edition has new chapters on simulation, operating systems, and networks."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "N4dnDwAAQBAJ",
+      "etag": "uh5AICfARSM",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/N4dnDwAAQBAJ",
+      "volumeInfo": {
+        "title": "The Making of a New Science",
+        "subtitle": "A Personal Journey Through the Early Years of Theoretical Computer Science",
+        "authors": [
+          "Giorgio Ausiello"
+        ],
+        "publisher": "Springer",
+        "publishedDate": "2018-08-06",
+        "description": "This book explains the development of theoretical computer science in its early stages, specifically from 1965 to 1990. The author is among the pioneers of theoretical computer science, and he guides the reader through the early stages of development of this new discipline. He explains the origins of the field, arising from disciplines such as logic, mathematics, and electronics, and he describes the evolution of the key principles of computing in strands such as computability, algorithms, and programming. But mainly it's a story about people – pioneers with diverse backgrounds and characters came together to overcome philosophical and institutional challenges and build a community. They collaborated on research efforts, they established schools and conferences, they developed the first related university courses, they taught generations of future researchers and practitioners, and they set up the key publications to communicate and archive their knowledge. The book is a fascinating insight into the field as it existed and evolved, it will be valuable reading for anyone interested in the history of computing.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783319626802"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "3319626809"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 295,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=N4dnDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=N4dnDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=N4dnDwAAQBAJ&printsec=frontcover&dq=computer+science&hl=&cd=10&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=N4dnDwAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=N4dnDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4643.2,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 3250.24,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=N4dnDwAAQBAJ&rdid=book-N4dnDwAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4643200000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 3250240000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/The_Making_of_a_New_Science-sample-pdf.acsm?id=N4dnDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=N4dnDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book explains the development of theoretical computer science in its early stages, specifically from 1965 to 1990."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "BSqhDwAAQBAJ",
+      "etag": "qFXdJ6J18/0",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/BSqhDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Engineering the Computer Science and IT",
+        "authors": [
+          "Safeeullah Soomro"
+        ],
+        "publisher": "BoD – Books on Demand",
+        "publishedDate": "2009-10-01",
+        "description": "It has been many decades, since Computer Science has been able to achieve tremendous recognition and has been applied in various fields, mainly computer programming and software engineering. Many efforts have been taken to improve knowledge of researchers, educationists and others in the field of computer science and engineering. This book provides a further insight in this direction. It provides innovative ideas in the field of computer science and engineering with a view to face new challenges of the current and future centuries. This book comprises of 25 chapters focusing on the basic and applied research in the field of computer science and information technology. It increases knowledge in the topics such as web programming, logic programming, software debugging, real-time systems, statistical modeling, networking, program analysis, mathematical models and natural language processing.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9789533070124"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "9533070129"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 518,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=BSqhDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=BSqhDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=BSqhDwAAQBAJ&printsec=frontcover&dq=computer+science&hl=&cd=11&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=BSqhDwAAQBAJ&dq=computer+science&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Engineering_the_Computer_Science_and_IT.html?hl=&id=BSqhDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Engineering_the_Computer_Science_and_IT-sample-pdf.acsm?id=BSqhDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=BSqhDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Many efforts have been taken to improve knowledge of researchers, educationists and others in the field of computer science and engineering. This book provides a further insight in this direction."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "QbbvDwAAQBAJ",
+      "etag": "TrHdTsqPnvY",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/QbbvDwAAQBAJ",
+      "volumeInfo": {
+        "title": "Essential Computational Thinking",
+        "subtitle": "Computer Science from Scratch",
+        "authors": [
+          "Ricky J. Sethi"
+        ],
+        "publisher": "Cognella Academic Publishing",
+        "publishedDate": "2020-06-17",
+        "description": "Essential Computational Thinking: Computer Science from Scratch helps students build a theoretical and practical foundation for learning computer science. Rooted in fundamental science, this text defines elementary ideas including data and information, quantifies these ideas mathematically, and, through key concepts in physics and computation, demonstrates the relationship between computer science and the universe itself. In Part I, students explore the theoretical underpinnings of computer science in a wide-ranging manner. Readers receive a robust overview of essential computational theories and programming ideas, as well as topics that examine the mathematical and physical foundations of computer science. Part 2 presents the basics of computation and underscores programming as an invaluable tool in the discipline. Students can apply their newfound knowledge and begin writing substantial programs immediately. Finally, Part 3 explores more sophisticated computational ideas, including object-oriented programing, databases, data science, and some of the underlying principles of machine learning. Essential Computational Thinking is an ideal text for a firmly technical CS0 course in computer science. It is also a valuable resource for highly-motivated non-computer science majors at the undergraduate or graduate level who are interested in learning more about the discipline for either professional or personal development.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781516583218"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1516583213"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 328,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.1.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=QbbvDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=QbbvDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=QbbvDwAAQBAJ&printsec=frontcover&dq=computer+science&hl=&cd=12&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=QbbvDwAAQBAJ&dq=computer+science&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Essential_Computational_Thinking.html?hl=&id=QbbvDwAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=QbbvDwAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Rooted in fundamental science, this text defines elementary ideas including data and information, quantifies these ideas mathematically, and, through key concepts in physics and computation, demonstrates the relationship between computer ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "JkDkEAAAQBAJ",
+      "etag": "0SNqBVelQMA",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/JkDkEAAAQBAJ",
+      "volumeInfo": {
+        "title": "Computer Science Illuminated",
+        "authors": [
+          "Nell Dale",
+          "John Lewis"
+        ],
+        "publisher": "Jones & Bartlett Learning",
+        "publishedDate": "2023-11-07",
+        "description": "\"Computer Science Illuminated is designed for the introductory, breadth-first course, providing students with an overall introduction to the field of computing. It is also appropriate for AP Computer Science Principles course. The authors provide a unique and innovative layered approach, moving through the levels from an organized, language-neutral perspective\"--",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781284275070"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1284275078"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 724,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=JkDkEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=JkDkEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=JkDkEAAAQBAJ&printsec=frontcover&dq=computer+science&hl=&cd=13&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=JkDkEAAAQBAJ&dq=computer+science&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Computer_Science_Illuminated.html?hl=&id=JkDkEAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Computer_Science_Illuminated-sample-pdf.acsm?id=JkDkEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=JkDkEAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "&quot;Computer Science Illuminated is designed for the introductory, breadth-first course, providing students with an overall introduction to the field of computing."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zhRJEQAAQBAJ",
+      "etag": "asiipVi0P7g",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zhRJEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Basics of a Computer Science",
+        "authors": [
+          "Mustafa Ali"
+        ],
+        "publisher": "Mustafa Ali",
+        "publishedDate": "2024-07-05",
+        "description": "Computer science is basically the language of computers. It teaches you how to talk to them, solve problems with them, and understand how they work. In short, it's the foundation of most tech today",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 31,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zhRJEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zhRJEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=zhRJEQAAQBAJ&printsec=frontcover&dq=computer+science&hl=&cd=14&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=zhRJEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=zhRJEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 55.49,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 55.49,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=zhRJEQAAQBAJ&rdid=book-zhRJEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 55490000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 55490000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Basics_of_a_Computer_Science-sample-epub.acsm?id=zhRJEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Basics_of_a_Computer_Science-sample-pdf.acsm?id=zhRJEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zhRJEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Computer science is basically the language of computers. It teaches you how to talk to them, solve problems with them, and understand how they work. In short, it&#39;s the foundation of most tech today"
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "du6YEQAAQBAJ",
+      "etag": "UMJfv8ICXPg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/du6YEQAAQBAJ",
+      "volumeInfo": {
+        "title": "Principles of Computer Science",
+        "subtitle": "An Invigorating, Hands-on Approach",
+        "authors": [
+          "Joshua Crotts"
+        ],
+        "publisher": "J. Ross Publishing",
+        "publishedDate": "2023-10-10",
+        "description": "Principles of Computer Science is an invigorating and rapid adventure that covers core introductory theoretical computer science topics, including discrete mathematics, logic, programming languages, and programming language pragmatics. Readers dive deep into the syntax and semantics of constructing a small yet usable programming language (interpreter) containing paradigms from functional and non-functional programming. Additionally, users will gain an understanding of compilation by writing functions that translate code written in their high-level language down to low-level machine language. Moreover, Crotts provides a perspective on event-driven programming, memory management via garbage collection, and much more. Principles of Computer Science assumes no prior programming experience— all topics are taught from scratch, making this a highly approachable and inclusive textbook.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781604278521"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1604278528"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 759,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=du6YEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=du6YEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=du6YEQAAQBAJ&printsec=frontcover&dq=computer+science&hl=&cd=15&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=du6YEQAAQBAJ&dq=computer+science&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Principles_of_Computer_Science.html?hl=&id=du6YEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Principles_of_Computer_Science-sample-epub.acsm?id=du6YEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Principles_of_Computer_Science-sample-pdf.acsm?id=du6YEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=du6YEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Principles of Computer Science is an invigorating and rapid adventure that covers core introductory theoretical computer science topics, including discrete mathematics, logic, programming languages, and programming language pragmatics."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "3SGRQwAACAAJ",
+      "etag": "RvvKEYp2mrg",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/3SGRQwAACAAJ",
+      "volumeInfo": {
+        "title": "Exploring Computer Science with Scheme",
+        "authors": [
+          "Oliver Grillmeyer"
+        ],
+        "publisher": "Springer",
+        "publishedDate": "1998-10-30",
+        "description": "A presentation of the central and basic concepts, techniques, and tools of computer science, with the emphasis on presenting a problem-solving approach and on providing a survey of all of the most important topics covered in degree programmes. Scheme is used throughout as the programming language and the author stresses a functional programming approach to create simple functions so as to obtain the desired programming goal. Such simple functions are easily tested individually, which greatly helps in producing programs that work correctly first time. Throughout, the author aids to writing programs, and makes liberal use of boxes with \"Mistakes to Avoid.\" Programming examples include: * abstracting a problem; * creating pseudo code as an intermediate solution; * top-down and bottom-up design; * building procedural and data abstractions; * writing progams in modules which are easily testable. Numerous exercises help readers test their understanding of the material and develop ideas in greater depth, making this an ideal first course for all students coming to computer science for the first time.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "0387948953"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780387948959"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 582,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=3SGRQwAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=3SGRQwAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=3SGRQwAACAAJ&dq=computer+science&hl=&cd=16&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=3SGRQwAACAAJ&dq=computer+science&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Exploring_Computer_Science_with_Scheme.html?hl=&id=3SGRQwAACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=3SGRQwAACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "A presentation of the central and basic concepts, techniques, and tools of computer science, with the emphasis on presenting a problem-solving approach and on providing a survey of all of the most important topics covered in degree ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "FdqJJE5NNOwC",
+      "etag": "TXwh2UgdsBE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/FdqJJE5NNOwC",
+      "volumeInfo": {
+        "title": "Library of Congress Subject Headings",
+        "authors": [
+          "Library of Congress"
+        ],
+        "publishedDate": "2010",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "WISC:89110490992"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": true
+        },
+        "pageCount": 2056,
+        "printType": "BOOK",
+        "categories": [
+          "Subject headings, Library of Congress"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.6.6.0.full.1",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=FdqJJE5NNOwC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=FdqJJE5NNOwC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=FdqJJE5NNOwC&pg=PA1748&dq=computer+science&hl=&cd=17&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=FdqJJE5NNOwC&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=FdqJJE5NNOwC"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FREE",
+        "isEbook": true,
+        "buyLink": "https://play.google.com/store/books/details?id=FdqJJE5NNOwC&rdid=book-FdqJJE5NNOwC&rdot=1&source=gbs_api"
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "ALL_PAGES",
+        "embeddable": true,
+        "publicDomain": true,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false,
+          "downloadLink": "http://books.google.com.tr/books/download/Library_of_Congress_Subject_Headings.epub?id=FdqJJE5NNOwC&hl=&output=epub&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=FdqJJE5NNOwC&hl=&source=gbs_api",
+        "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Library of Congress. Computer programmers ( Continued ) -Credits UF Credits of computer programmers NT Easter eggs ( Computer programs ) \u003cb\u003eComputer programming\u003c/b\u003e ( May ... \u003cb\u003eComputer science\u003c/b\u003e literature ( May Subd Geog ) BT Scientific 1748."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Tbk0EAAAQBAJ",
+      "etag": "6RKh658bceQ",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Tbk0EAAAQBAJ",
+      "volumeInfo": {
+        "title": "Advances in Intelligent Systems, Computer Science and Digital Economics II",
+        "authors": [
+          "Zhengbing Hu",
+          "Sergey Petoukhov",
+          "Matthew He"
+        ],
+        "publisher": "Springer Nature",
+        "publishedDate": "2021-06-23",
+        "description": "This book comprises high-quality refereed research papers presented at The Second International Symposium on Computer Science, Digital Economy and Intelligent Systems (CSDEIS2020), held in Moscow, Russia, on December 18–20, 2020, organized jointly by Moscow State Technical University and the International Research Association of Modern Education and Computer Science. The topics discussed in the book include state-of-the-art papers in computer science and their technological applications; intelligent systems and intellectual approaches; digital economics and methodological approaches. It is an excellent source of references for researchers, graduate students, engineers, management practitioners, and undergraduate students interested in computer science and their applications in engineering and management.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9783030804787"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "303080478X"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 193,
+        "printType": "BOOK",
+        "categories": [
+          "Technology & Engineering"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.2.2.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Tbk0EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Tbk0EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=Tbk0EAAAQBAJ&printsec=frontcover&dq=computer+science&hl=&cd=18&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Tbk0EAAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Tbk0EAAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 5571.94,
+          "currencyCode": "TRY"
+        },
+        "retailPrice": {
+          "amount": 3900.36,
+          "currencyCode": "TRY"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Tbk0EAAAQBAJ&rdid=book-Tbk0EAAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 5571940000,
+              "currencyCode": "TRY"
+            },
+            "retailPrice": {
+              "amountInMicros": 3900360000,
+              "currencyCode": "TRY"
+            }
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Advances_in_Intelligent_Systems_Computer-sample-epub.acsm?id=Tbk0EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com.tr/books/download/Advances_in_Intelligent_Systems_Computer-sample-pdf.acsm?id=Tbk0EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Tbk0EAAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This book comprises high-quality refereed research papers presented at The Second International Symposium on Computer Science, Digital Economy and Intelligent Systems (CSDEIS2020), held in Moscow, Russia, on December 18–20, 2020, ..."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "1_oZAQAAMAAJ",
+      "etag": "Jp97AUxDjpw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/1_oZAQAAMAAJ",
+      "volumeInfo": {
+        "title": "Problem Solving and Critical Thinking for Computer Science Educators",
+        "authors": [
+          "Cathleen A. Norris",
+          "James L. Poirot"
+        ],
+        "publishedDate": "1991",
+        "description": "The eight papers presented in this monograph are a result of the Problem Solving and Critical Thinking Research Workshop that was held in conjunction with the 1990 National Educational Computing Conference (NECC). The intent of the workshop was to provide a unique forum for researchers to share ideas in a special area of educational computing. The monograph provides an overview of the general issues of problem solving and critical thinking in education as well as specialized areas of interest in intelligent tutoring and program construction. The papers included in this monograph are: (1) \"Problem Solving, Critical Thinking, and Computing: An Overview\" (Cathleen A. Norris and James L. Poirot); (2) \"'Mindstorms' Revisited: Computers, Problem Solving, and Knowledge-based Instruction\" (Karen Swan); (3) \"Defining Programming and Logo as Vehicles for Developing Higher Order Thinking Skills\" (Jim Dunne); (4) \"Abstracted Knowledge: A Mid-Road Transfer Approach to Critical Thinking\" (Clifton S. Harris); (5) \"Resolving the Impasse in Software Engineering: Problem Solving in Program Construction\" (Warren Moseley); (6) \"Critical Thinking and Intelligent Tutoring Systems\" (James T. Streib); (7) \"Critical Thinking and Open Courseware\" (Eduardo Rivera); and (8) \"'What Can We Learn from Each Other's Experiences?': Observations of a Research-Oriented Workshop by a Classroom Teacher\" (Sylvia Robinson). References are included with most papers. (ALF)",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "PSU:000022414533"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 82,
+        "printType": "BOOK",
+        "categories": [
+          "Computer literacy"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.4.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=1_oZAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=1_oZAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=1_oZAQAAMAAJ&q=computer+science&dq=computer+science&hl=&cd=19&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=1_oZAQAAMAAJ&dq=computer+science&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Problem_Solving_and_Critical_Thinking_fo.html?hl=&id=1_oZAQAAMAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=1_oZAQAAMAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "... \u003cb\u003ecomputer programming\u003c/b\u003e . New Ideas in Psychology , 2 ( 2 ) , 137-167 . Ryle , G. ( 1949 ) . The concept of mind . New York : Hutchinson . Salomon , G. ( 1981 ) . Interaction of media , cognition , and ... \u003cb\u003eComputer Science\u003c/b\u003e Educators 19."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "5s6xzgEACAAJ",
+      "etag": "+VOfLF6Mmf4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/5s6xzgEACAAJ",
+      "volumeInfo": {
+        "title": "Graph-Theoretic Concepts in Computer Science",
+        "subtitle": "28th International Workshop, WG 2002, Cesky Krumlov, Czech Republic, June 13-15, 2002, Revised Papers",
+        "authors": [
+          "Ludek Kucera"
+        ],
+        "publisher": "Springer",
+        "publishedDate": "2002-12-13",
+        "description": "The 28th International Workshop on Graph-Theoretic Concepts in Computer ? Science (WG 2002) was held in Cesky ́ Krumlov, a beautiful small town in the southern part of the Czech Republic on the river Vltava (Moldau), June 13–15, 2002. The workshop was organized by the Department of Applied Mathematics of the Faculty of Mathematics and Physics of Charles University in Prague. Since 1975, WG has taken place in Germany 20 times, twice in Austria and The Netherlands, and once in Italy, Slovakia, and Switzerland. As in previous years, the workshop aimed at uniting theory and practice by demonstrating how graph-theoretic concepts can be applied to various areas in Computer Science, or by extracting new problems from applications.The workshop was devoted to the theoretical and practical aspects of graph concepts in computer science, and its contributed talks showed how recent research results from algorithmic graph theory can be used in computer science and which graph-theoretic questions arise from new developments in computer science. Altogether 61 research papers were submitted and reviewed by the program committee. The program committee represented the wide scienti?c spectrum, and in a careful reviewing process with four reports per submission it selected 36papersforpresentationattheworkshop.Thereferees’commentsaswellasthe numerous fruitful discussions during the workshop have been taken into account by the authors of these conference proceedings.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "3540003312"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9783540003311"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 422,
+        "printType": "BOOK",
+        "categories": [
+          "Computers"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com.tr/books?id=5s6xzgEACAAJ&dq=computer+science&hl=&cd=20&source=gbs_api",
+        "infoLink": "http://books.google.com.tr/books?id=5s6xzgEACAAJ&dq=computer+science&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Graph_Theoretic_Concepts_in_Computer_Sci.html?hl=&id=5s6xzgEACAAJ"
+      },
+      "saleInfo": {
+        "country": "TR",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "TR",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=5s6xzgEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "The 28th International Workshop on Graph-Theoretic Concepts in Computer ? Science (WG 2002) was held in Cesky ́ Krumlov, a beautiful small town in the southern part of the Czech Republic on the river Vltava (Moldau), June 13–15, 2002."
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+@host = https://localhost:7254
+@xml = application/xml
+@json = application/json
+
+### Get all books (XML)
+GET {{host}}/api/v1/books
+Accept: {{xml}}
+
+### Get book by id (XML)
+GET {{host}}/api/v1/books/1
+Accept: {{xml}}
+
+### Filter by category
+GET {{host}}/api/v1/books?category=Programming
+Accept: {{xml}}
+
+### Sort by year
+GET {{host}}/api/v1/books?sort=year
+Accept: {{xml}}
+
+### Create book (XML)
+POST {{host}}/api/v1/books
+Content-Type: {{xml}}
+Accept: {{xml}}
+
+<Book>
+  <Id>0</Id>
+  <Title>XML Processing in .NET</Title>
+  <Author>Sample Author</Author>
+  <Year>2024</Year>
+  <Category>XML</Category>
+</Book>
+
+### Book not found (404)
+GET {{host}}/api/v1/books/999
+Accept: {{json}}
+
+### XPath examples
+GET {{host}}/api/xpath/examples
+
+### XSD validation success
+GET {{host}}/api/validation/books
+
+### XSD validation failure
+GET {{host}}/api/validation/invalid-books
+
+### XSLT HTML report
+GET {{host}}/api/reports/books
+
+### Open Library external search (XML)
+GET {{host}}/api/external/book-search?query=clean+code
+Accept: {{xml}}

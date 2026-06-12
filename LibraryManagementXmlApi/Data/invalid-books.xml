@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Books>
+  <Book>
+    <Id>ABC</Id>
+    <Title>Invalid Book</Title>
+  </Book>
+</Books>
