@@ -44,8 +44,18 @@ GET {{host}}/api/validation/books
 ### XSD validation failure
 GET {{host}}/api/validation/invalid-books
 
+### Validate latest Open Library snapshot
+GET {{host}}/api/validation/external/openlibrary
+
 ### XSLT HTML report
 GET {{host}}/api/reports/books
+
+### Malformed XML body (400)
+POST {{host}}/api/v1/books
+Content-Type: {{xml}}
+Accept: {{json}}
+
+<Book><Id>1</Id><Title>Broken
 
 ### Open Library external search (XML)
 GET {{host}}/api/external/book-search?query=clean+code

@@ -1,5 +1,6 @@
 using System.Text.Json;
 using System.Xml.Linq;
+using LibraryManagementXmlApi.Services;
 
 namespace LibraryManagementXmlApi.External;
 
@@ -7,18 +8,26 @@ public class OpenLibraryService
 {
   private readonly HttpClient _httpClient;
   private readonly string _outputDirectory;
+  private readonly XmlValidationService _validationService;
+  private readonly string _externalSchemaPath;
   private readonly ILogger<OpenLibraryService> _logger;
 
-  public OpenLibraryService(HttpClient httpClient, IWebHostEnvironment env, ILogger<OpenLibraryService> logger)
+  public OpenLibraryService(
+    HttpClient httpClient,
+    IWebHostEnvironment env,
+    XmlValidationService validationService,
+    ILogger<OpenLibraryService> logger)
   {
     _httpClient = httpClient;
     _outputDirectory = Path.Combine(env.ContentRootPath, "Data", "External");
+    _validationService = validationService;
+    _externalSchemaPath = _validationService.ExternalSearchSchemaPath(env);
     _logger = logger;
 
     Directory.CreateDirectory(_outputDirectory);
   }
 
-  public async Task<string> SearchAndSaveAsXmlAsync(string query)
+  public async Task<ExternalSearchResult> SearchAndSaveAsXmlAsync(string query)
   {
     var encodedQuery = Uri.EscapeDataString(query);
     var url = $"https://openlibrary.org/search.json?q={encodedQuery}";
@@ -36,8 +45,23 @@ public class OpenLibraryService
     var filePath = Path.Combine(_outputDirectory, fileName);
     xml.Save(filePath);
 
+    var validation = _validationService.ValidateXmlString(xml.ToString(), _externalSchemaPath);
+    if (!validation.IsValid)
+    {
+      _logger.LogWarning("Open Library XML failed schema validation: {Messages}", string.Join("; ", validation.Messages));
+    }
+    else
+    {
+      _logger.LogInformation("Open Library XML passed external-search.xsd validation");
+    }
+
     _logger.LogInformation("Saved Open Library XML result to {FilePath}", filePath);
-    return xml.ToString();
+    return new ExternalSearchResult
+    {
+      Xml = xml.ToString(),
+      SavedPath = filePath,
+      Validation = validation
+    };
   }
 
   private static XElement ConvertJsonToXml(JsonElement element, string rootName)
@@ -65,4 +89,11 @@ public class OpenLibraryService
 
     return value.Length > 40 ? value[..40] : value;
   }
+}
+
+public class ExternalSearchResult
+{
+  public string Xml { get; set; } = string.Empty;
+  public string SavedPath { get; set; } = string.Empty;
+  public LibraryManagementXmlApi.Models.XmlValidationResult Validation { get; set; } = new();
 }

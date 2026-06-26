@@ -1,5 +1,7 @@
 using System.Net;
 using System.Text.Json;
+using System.Xml;
+using System.Xml.Schema;
 using LibraryManagementXmlApi.Models;
 
 namespace LibraryManagementXmlApi.Middleware;
@@ -20,6 +22,21 @@ public class ExceptionHandlingMiddleware
     try
     {
       await _next(context);
+    }
+    catch (XmlException ex)
+    {
+      _logger.LogWarning(ex, "Malformed XML in request");
+      await WriteErrorAsync(context, HttpStatusCode.BadRequest, "Malformed XML input.", [ex.Message]);
+    }
+    catch (XmlSchemaValidationException ex)
+    {
+      _logger.LogWarning(ex, "Schema validation failed");
+      await WriteErrorAsync(context, HttpStatusCode.BadRequest, "XML schema validation failed.", [ex.Message]);
+    }
+    catch (InvalidOperationException ex) when (ex.Message.Contains("Malformed XML", StringComparison.OrdinalIgnoreCase))
+    {
+      _logger.LogWarning(ex, "Malformed XML in data file");
+      await WriteErrorAsync(context, HttpStatusCode.BadRequest, ex.Message);
     }
     catch (Exception ex)
     {

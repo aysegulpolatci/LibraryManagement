@@ -1,3 +1,4 @@
+using System.Xml.Schema;
 using LibraryManagementXmlApi.Models;
 using LibraryManagementXmlApi.Services;
 using Microsoft.AspNetCore.Mvc;
@@ -54,8 +55,33 @@ public class BooksController : ControllerBase
       return BadRequest(new ErrorResponse { Message = "Title and Author are required." });
     }
 
-    var created = _bookService.Add(book);
-    return CreatedAtAction(nameof(GetById), new { id = created.Id }, created);
+    if (book.Year < 1000 || book.Year > 2100)
+    {
+      return BadRequest(new ErrorResponse
+      {
+        Message = "Year must be between 1000 and 2100.",
+        Details = ["Schema validation would fail for PublicationYear constraint."]
+      });
+    }
+
+    if (string.IsNullOrWhiteSpace(book.Category))
+    {
+      return BadRequest(new ErrorResponse { Message = "Category is required." });
+    }
+
+    try
+    {
+      var created = _bookService.Add(book);
+      return CreatedAtAction(nameof(GetById), new { id = created.Id }, created);
+    }
+    catch (XmlSchemaValidationException ex)
+    {
+      return BadRequest(new ErrorResponse
+      {
+        Message = "Book XML failed schema validation.",
+        Details = [ex.Message]
+      });
+    }
   }
 
   /// <summary>Updates an existing book.</summary>
@@ -65,13 +91,24 @@ public class BooksController : ControllerBase
   [ProducesResponseType(typeof(ErrorResponse), StatusCodes.Status404NotFound)]
   public ActionResult<Book> Update(int id, [FromBody] Book book)
   {
-    var updated = _bookService.Update(id, book);
-    if (updated is null)
+    try
     {
-      return NotFound(new ErrorResponse { Message = "Book not found" });
-    }
+      var updated = _bookService.Update(id, book);
+      if (updated is null)
+      {
+        return NotFound(new ErrorResponse { Message = "Book not found" });
+      }
 
-    return Ok(updated);
+      return Ok(updated);
+    }
+    catch (XmlSchemaValidationException ex)
+    {
+      return BadRequest(new ErrorResponse
+      {
+        Message = "Book XML failed schema validation.",
+        Details = [ex.Message]
+      });
+    }
   }
 
   /// <summary>Deletes a book by id.</summary>

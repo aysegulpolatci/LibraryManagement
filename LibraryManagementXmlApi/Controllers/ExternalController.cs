@@ -29,8 +29,9 @@ public class ExternalController : ControllerBase
       return Content("<Error><Message>Query parameter is required.</Message></Error>", "application/xml");
     }
 
-    var xml = await _openLibraryService.SearchAndSaveAsXmlAsync(query);
-    return Content(xml, "application/xml");
+    var result = await _openLibraryService.SearchAndSaveAsXmlAsync(query);
+    Response.Headers.Append("X-Schema-Valid", result.Validation.IsValid.ToString());
+    return Content(result.Xml, "application/xml");
   }
 
   /// <summary>Searches Google Books API, converts JSON to XML, saves result, and returns XML.</summary>
@@ -58,6 +59,7 @@ public class ExternalController : ControllerBase
   {
     var result = await _googleBooksService.ImportBooksToXmlAsync(count, query);
     Response.Headers.Append("X-Imported-Count", result.ImportedCount.ToString());
+    Response.Headers.Append("X-Schema-Valid", result.Validation.IsValid.ToString());
 
     if (Request.Headers.Accept.Any(h => h?.Contains("application/xml") == true))
     {

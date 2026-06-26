@@ -3,6 +3,7 @@ using System.Text.Json;
 using System.Xml;
 using System.Xml.Linq;
 using LibraryManagementXmlApi.Models;
+using LibraryManagementXmlApi.Services;
 using Microsoft.Extensions.Options;
 
 namespace LibraryManagementXmlApi.External;
@@ -13,18 +14,23 @@ public class GoogleBooksService
   private readonly GoogleBooksOptions _options;
   private readonly string _booksPath;
   private readonly string _outputDirectory;
+  private readonly string _schemaPath;
+  private readonly XmlValidationService _validationService;
   private readonly ILogger<GoogleBooksService> _logger;
 
   public GoogleBooksService(
     HttpClient httpClient,
     IOptions<GoogleBooksOptions> options,
     IWebHostEnvironment env,
+    XmlValidationService validationService,
     ILogger<GoogleBooksService> logger)
   {
     _httpClient = httpClient;
     _options = options.Value;
     _booksPath = Path.Combine(env.ContentRootPath, "Data", "books.xml");
     _outputDirectory = Path.Combine(env.ContentRootPath, "Data", "External");
+    _schemaPath = validationService.SchemaPath(env);
+    _validationService = validationService;
     _logger = logger;
 
     Directory.CreateDirectory(_outputDirectory);
@@ -34,12 +40,22 @@ public class GoogleBooksService
   {
     var json = await FetchVolumesJsonAsync(query, Math.Min(maxResults, 40), 0);
     var xml = ConvertGoogleBooksJsonToXml(json);
+    var xmlString = xml.ToString();
+    var validation = _validationService.ValidateXmlString(xmlString, Path.Combine(
+      Path.GetDirectoryName(_schemaPath)!,
+      "external-search.xsd"));
+
+    if (!validation.IsValid)
+    {
+      _logger.LogWarning("Google Books search XML failed schema validation: {Messages}", string.Join("; ", validation.Messages));
+    }
+
     var fileName = $"google-search-{SanitizeFileName(query)}-{DateTime.UtcNow:yyyyMMddHHmmss}.xml";
     var filePath = Path.Combine(_outputDirectory, fileName);
     xml.Save(filePath);
 
     _logger.LogInformation("Saved Google Books XML to {FilePath}", filePath);
-    return xml.ToString();
+    return xmlString;
   }
 
   public async Task<GoogleBooksImportResult> ImportBooksToXmlAsync(int count = 50, string? query = null)
@@ -97,6 +113,12 @@ public class GoogleBooksService
     var snapshotPath = Path.Combine(_outputDirectory, $"google-books-import-{DateTime.UtcNow:yyyyMMddHHmmss}.xml");
     SaveBooksDocument(document, snapshotPath);
 
+    var validation = _validationService.ValidateXml(_booksPath, _schemaPath);
+    if (!validation.IsValid)
+    {
+      _logger.LogWarning("Imported books.xml failed schema validation: {Messages}", string.Join("; ", validation.Messages));
+    }
+
     _logger.LogInformation("Imported {Count} books from Google Books into {Path}", books.Count, _booksPath);
 
     return new GoogleBooksImportResult
@@ -104,7 +126,8 @@ public class GoogleBooksService
       ImportedCount = books.Count,
       BooksPath = _booksPath,
       SnapshotPath = snapshotPath,
-      Xml = document.ToString()
+      Xml = document.ToString(),
+      Validation = validation
     };
   }
 
@@ -266,4 +289,5 @@ public class GoogleBooksImportResult
   public string BooksPath { get; set; } = string.Empty;
   public string SnapshotPath { get; set; } = string.Empty;
   public string Xml { get; set; } = string.Empty;
+  public XmlValidationResult Validation { get; set; } = new();
 }

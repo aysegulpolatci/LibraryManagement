@@ -50,7 +50,7 @@ All CRUD operations read and write directly to these XML files.
 
 ## XSD Validation
 
-Schema file: `Schemas/library.xsd`
+Schema file: `Schemas/schema.xsd` (same rules as `Schemas/library.xsd`)
 
 Validates:
 
@@ -58,14 +58,19 @@ Validates:
 - Integer types and positive `Id`
 - Publication year range (1000–2100)
 
+Invalid example: `Data/invalid-books.xml` — see `Data/invalid-books.EXPLANATION.md` for why validation fails.
+
 ### Endpoints
 
 ```http
 GET /api/validation/books
 GET /api/validation/invalid-books
+GET /api/validation/external/openlibrary
 ```
 
 Service: `XmlValidationService.ValidateXml(xmlPath, schemaPath)`
+
+POST/PUT book operations validate against `schema.xsd` before writing to `books.xml`.
 
 ## XPath Queries
 
@@ -169,14 +174,47 @@ The dataset `Data/books.xml` contains **50 books imported from Google Books**.
 GET /api/external/book-search?query=clean+code
 ```
 
+JSON response is converted to XML, saved under `Data/External/`, and validated against `Schemas/external-search.xsd`. Response header `X-Schema-Valid` indicates validation result.
+
 ## Error Handling
 
 | Scenario | Status | Example |
 |----------|--------|---------|
 | Resource not found | 404 | `GET /api/v1/books/999` → `{ "message": "Book not found" }` |
-| Invalid request/XML | 400 | Malformed XML body |
-| XSD validation failure | 200 with `isValid: false` | `GET /api/validation/invalid-books` |
+| Invalid request/XML | 400 | Malformed XML body or missing required fields |
+| Schema validation on create/update | 400 | Book with invalid `Year` or missing `Category` |
+| XSD validation failure (demo file) | 200 with `isValid: false` | `GET /api/validation/invalid-books` |
 | Unhandled exception | 500 | Global middleware returns JSON error |
+
+## Reproducibility and Expected Output
+
+After `dotnet run`, verify with these calls:
+
+| Step | Endpoint | Expected result |
+|------|----------|-----------------|
+| 1 | `GET /api/validation/books` | `{ "isValid": true, "messages": [] }` |
+| 2 | `GET /api/validation/invalid-books` | `{ "isValid": false, "messages": ["[Error] ..."] }` |
+| 3 | `GET /api/xpath/examples` | JSON array with 6 XPath query results |
+| 4 | `GET /api/reports/books` | HTML table with Title, Author, Year, Category |
+| 5 | `GET /api/v1/books/1` + `Accept: application/xml` | Single `<Book>` XML element |
+| 6 | `GET /api/external/book-search?query=programming` | XML from Open Library; `X-Schema-Valid: True` |
+
+See `Samples/sample-responses.md` and `Samples/requests.http` for copy-paste examples.
+
+## Mandatory Requirements Checklist (Zorunlu)
+
+| Requirement | Status | Evidence in project |
+|-------------|--------|---------------------|
+| XML dataset (25+ records, nested structure) | Yes | `Data/books.xml` (49 books), `members.xml`, `borrows.xml` |
+| XSD validation (`schema.xsd`) | Yes | `Schemas/schema.xsd`, `GET /api/validation/books` |
+| Invalid XML example + explanation | Yes | `Data/invalid-books.xml`, `invalid-books.EXPLANATION.md` |
+| 5+ meaningful XPath queries | Yes | 6 queries at `GET /api/xpath/examples` |
+| XSLT transformation (HTML/XML) | Yes | `Xslt/books-report.xslt`, `GET /api/reports/books` |
+| XML parsing in code (read/modify/write) | Yes | `BookXmlService`, `MemberXmlService`, `BorrowXmlService` |
+| REST API with XML (4+ endpoints) | Yes | Books/Members/Borrows CRUD with `application/xml` |
+| API documentation | Yes | Swagger at `/swagger`, this README |
+| External service integration | Yes | Open Library + Google Books (JSON→XML + validation) |
+| Error handling (invalid XML, schema, 404/400/500) | Yes | Middleware, validation endpoints, controller checks |
 
 ## Bonus Features
 

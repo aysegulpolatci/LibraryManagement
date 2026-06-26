@@ -8,11 +8,18 @@ namespace LibraryManagementXmlApi.Services;
 public class BookXmlService
 {
   private readonly string _filePath;
+  private readonly string _schemaPath;
+  private readonly XmlValidationService _validationService;
   private readonly ILogger<BookXmlService> _logger;
 
-  public BookXmlService(IWebHostEnvironment env, ILogger<BookXmlService> logger)
+  public BookXmlService(
+    IWebHostEnvironment env,
+    XmlValidationService validationService,
+    ILogger<BookXmlService> logger)
   {
     _filePath = Path.Combine(env.ContentRootPath, "Data", "books.xml");
+    _schemaPath = validationService.SchemaPath(env);
+    _validationService = validationService;
     _logger = logger;
   }
 
@@ -171,6 +178,7 @@ public class BookXmlService
 
   private void SaveDocument(XDocument document)
   {
+    _validationService.EnsureValidOrThrow(document.ToString(), _schemaPath);
     document.Save(_filePath);
   }
 
