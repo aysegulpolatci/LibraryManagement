@@ -1,4 +1,4 @@
-@host = https://localhost:7254
+@host = http://localhost:5142
 @xml = application/xml
 @json = application/json
 
@@ -7,7 +7,7 @@ GET {{host}}/api/v1/books
 Accept: {{xml}}
 
 ### Get book by id (XML)
-GET {{host}}/api/v1/books/1
+GET {{host}}/api/v1/books/5
 Accept: {{xml}}
 
 ### Filter by category

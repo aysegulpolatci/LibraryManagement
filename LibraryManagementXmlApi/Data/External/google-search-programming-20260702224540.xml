@@ -1,13 +1,13 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <GoogleBooksSearch>
   <QueryInfo>
-    <TotalItems>1000000</TotalItems>
+    <TotalItems>300</TotalItems>
   </QueryInfo>
   <Volumes>
     <Volume>
       <kind>books#volume</kind>
       <id>Pei5AF0ccGwC</id>
-      <etag>O0Du34cC41I</etag>
+      <etag>R7a0HYrhVnY</etag>
       <selfLink>https://www.googleapis.com/books/v1/volumes/Pei5AF0ccGwC</selfLink>
       <volumeInfo>
         <title>Computer Literature Bibliography: 1964-1967</title>
@@ -76,7 +76,7 @@
     <Volume>
       <kind>books#volume</kind>
       <id>otw9AQAAIAAJ</id>
-      <etag>fc8Ap3BxyZY</etag>
+      <etag>TWFlLNVrTqQ</etag>
       <selfLink>https://www.googleapis.com/books/v1/volumes/otw9AQAAIAAJ</selfLink>
       <volumeInfo>
         <title>Computer Literature Bibliography: 1946-1963</title>
@@ -144,86 +144,8 @@
     </Volume>
     <Volume>
       <kind>books#volume</kind>
-      <id>tqW75bfJkxIC</id>
-      <etag>pjCvgMPDAHo</etag>
-      <selfLink>https://www.googleapis.com/books/v1/volumes/tqW75bfJkxIC</selfLink>
-      <volumeInfo>
-        <title>Processing</title>
-        <subtitle>A Programming Handbook for Visual Designers and Artists</subtitle>
-        <authors>
-          <Item>Casey Reas</Item>
-          <Item>Ben Fry</Item>
-        </authors>
-        <publisher>MIT Press</publisher>
-        <publishedDate>2007</publishedDate>
-        <description>An introduction to the ideas of computer programming within the context of the visual arts that also serves as a reference and text for Processing, an open-source programming language designed for creating images, animation, and interactivity.</description>
-        <industryIdentifiers>
-          <Item>
-            <type>ISBN_13</type>
-            <identifier>9780262182621</identifier>
-          </Item>
-          <Item>
-            <type>ISBN_10</type>
-            <identifier>0262182629</identifier>
-          </Item>
-        </industryIdentifiers>
-        <readingModes>
-          <text>false</text>
-          <image>true</image>
-        </readingModes>
-        <pageCount>737</pageCount>
-        <printType>BOOK</printType>
-        <categories>
-          <Item>Art</Item>
-        </categories>
-        <averageRating>4.5</averageRating>
-        <ratingsCount>14</ratingsCount>
-        <maturityRating>NOT_MATURE</maturityRating>
-        <allowAnonLogging>false</allowAnonLogging>
-        <contentVersion>0.3.3.0.preview.1</contentVersion>
-        <panelizationSummary>
-          <containsEpubBubbles>false</containsEpubBubbles>
-          <containsImageBubbles>false</containsImageBubbles>
-        </panelizationSummary>
-        <imageLinks>
-          <smallThumbnail>http://books.google.com/books/content?id=tqW75bfJkxIC&amp;printsec=frontcover&amp;img=1&amp;zoom=5&amp;edge=curl&amp;source=gbs_api</smallThumbnail>
-          <thumbnail>http://books.google.com/books/content?id=tqW75bfJkxIC&amp;printsec=frontcover&amp;img=1&amp;zoom=1&amp;edge=curl&amp;source=gbs_api</thumbnail>
-        </imageLinks>
-        <language>en</language>
-        <previewLink>http://books.google.com.tr/books?id=tqW75bfJkxIC&amp;printsec=frontcover&amp;dq=programming&amp;hl=&amp;cd=3&amp;source=gbs_api</previewLink>
-        <infoLink>http://books.google.com.tr/books?id=tqW75bfJkxIC&amp;dq=programming&amp;hl=&amp;source=gbs_api</infoLink>
-        <canonicalVolumeLink>https://books.google.com/books/about/Processing.html?hl=&amp;id=tqW75bfJkxIC</canonicalVolumeLink>
-      </volumeInfo>
-      <saleInfo>
-        <country>TR</country>
-        <saleability>NOT_FOR_SALE</saleability>
-        <isEbook>false</isEbook>
-      </saleInfo>
-      <accessInfo>
-        <country>TR</country>
-        <viewability>PARTIAL</viewability>
-        <embeddable>true</embeddable>
-        <publicDomain>false</publicDomain>
-        <textToSpeechPermission>ALLOWED</textToSpeechPermission>
-        <epub>
-          <isAvailable>false</isAvailable>
-        </epub>
-        <pdf>
-          <isAvailable>true</isAvailable>
-          <acsTokenLink>http://books.google.com.tr/books/download/Processing-sample-pdf.acsm?id=tqW75bfJkxIC&amp;format=pdf&amp;output=acs4_fulfillment_token&amp;dl_type=sample&amp;source=gbs_api</acsTokenLink>
-        </pdf>
-        <webReaderLink>http://play.google.com/books/reader?id=tqW75bfJkxIC&amp;hl=&amp;source=gbs_api</webReaderLink>
-        <accessViewStatus>SAMPLE</accessViewStatus>
-        <quoteSharingAllowed>false</quoteSharingAllowed>
-      </accessInfo>
-      <searchInfo>
-        <textSnippet>An introduction to the ideas of computer programming within the context of the visual arts that also serves as a reference and text for Processing, an open-source programming language designed for creating images, animation, and ...</textSnippet>
-      </searchInfo>
-    </Volume>
-    <Volume>
-      <kind>books#volume</kind>
       <id>cz9u2mpUrakC</id>
-      <etag>pnh2wXR3DGY</etag>
+      <etag>IpPWU6IC+pc</etag>
       <selfLink>https://www.googleapis.com/books/v1/volumes/cz9u2mpUrakC</selfLink>
       <volumeInfo>
         <title>A Selected Annotated Bibliography on the Analysis of Water Resource Systems</title>
@@ -255,7 +177,7 @@
           <thumbnail>http://books.google.com/books/content?id=cz9u2mpUrakC&amp;printsec=frontcover&amp;img=1&amp;zoom=1&amp;edge=curl&amp;source=gbs_api</thumbnail>
         </imageLinks>
         <language>en</language>
-        <previewLink>http://books.google.com.tr/books?id=cz9u2mpUrakC&amp;pg=PA421&amp;dq=programming&amp;hl=&amp;cd=4&amp;source=gbs_api</previewLink>
+        <previewLink>http://books.google.com.tr/books?id=cz9u2mpUrakC&amp;pg=PA421&amp;dq=programming&amp;hl=&amp;cd=3&amp;source=gbs_api</previewLink>
         <infoLink>https://play.google.com/store/books/details?id=cz9u2mpUrakC&amp;source=gbs_api</infoLink>
         <canonicalVolumeLink>https://play.google.com/store/books/details?id=cz9u2mpUrakC</canonicalVolumeLink>
       </volumeInfo>
@@ -289,7 +211,7 @@
     <Volume>
       <kind>books#volume</kind>
       <id>mZhQAAAAMAAJ</id>
-      <etag>VaZeaGHwuSs</etag>
+      <etag>KqRoM4RZvXw</etag>
       <selfLink>https://www.googleapis.com/books/v1/volumes/mZhQAAAAMAAJ</selfLink>
       <volumeInfo>
         <title>Programming in Martin-Löf's Type Theory</title>
@@ -328,7 +250,7 @@
           <thumbnail>http://books.google.com/books/content?id=mZhQAAAAMAAJ&amp;printsec=frontcover&amp;img=1&amp;zoom=1&amp;source=gbs_api</thumbnail>
         </imageLinks>
         <language>en</language>
-        <previewLink>http://books.google.com.tr/books?id=mZhQAAAAMAAJ&amp;q=programming&amp;dq=programming&amp;hl=&amp;cd=5&amp;source=gbs_api</previewLink>
+        <previewLink>http://books.google.com.tr/books?id=mZhQAAAAMAAJ&amp;q=programming&amp;dq=programming&amp;hl=&amp;cd=4&amp;source=gbs_api</previewLink>
         <infoLink>http://books.google.com.tr/books?id=mZhQAAAAMAAJ&amp;dq=programming&amp;hl=&amp;source=gbs_api</infoLink>
         <canonicalVolumeLink>https://books.google.com/books/about/Programming_in_Martin_L%C3%B6f_s_Type_Theory.html?hl=&amp;id=mZhQAAAAMAAJ</canonicalVolumeLink>
       </volumeInfo>
@@ -355,6 +277,75 @@
       </accessInfo>
       <searchInfo>
         <textSnippet>... &lt;b&gt;programming&lt;/b&gt; process and the &lt;b&gt;programming&lt;/b&gt; language . The specification process is the ac- tivity of finding and formulating the problem which the program is to solve . This process is not dealt with in this book . We assume that the&amp;nbsp;...</textSnippet>
+      </searchInfo>
+    </Volume>
+    <Volume>
+      <kind>books#volume</kind>
+      <id>WpdQAAAAMAAJ</id>
+      <etag>K/ElbaIP8Xs</etag>
+      <selfLink>https://www.googleapis.com/books/v1/volumes/WpdQAAAAMAAJ</selfLink>
+      <volumeInfo>
+        <title>Unifying Theories of Programming</title>
+        <authors>
+          <Item>Charles Antony Richard Hoare</Item>
+          <Item>He Jifeng</Item>
+        </authors>
+        <publishedDate>1998</publishedDate>
+        <description>This book provides a synthesis of the theory of programming. It aims to use mathematical theory of programming to provide a similar basis for specification, design and implementation of programs. It is wide ranging both in its subject matter and also in its approach and style. The first five chapters justify and introduce the main concepts and methods to be used within the text, relating the goal of unification to the achievements of other branches of science and mathematics. The remaining chapters introduce more advanced programming language features one by one. The main methods of programming are summarised and concluded in a manner suitable for those already familiar with programming semantics. Definitions are accompanied by examples and the theorems by meticulous proof.</description>
+        <industryIdentifiers>
+          <Item>
+            <type>OTHER</type>
+            <identifier>UOM:39015047062917</identifier>
+          </Item>
+        </industryIdentifiers>
+        <readingModes>
+          <text>false</text>
+          <image>false</image>
+        </readingModes>
+        <pageCount>328</pageCount>
+        <printType>BOOK</printType>
+        <categories>
+          <Item>Computers</Item>
+        </categories>
+        <maturityRating>NOT_MATURE</maturityRating>
+        <allowAnonLogging>false</allowAnonLogging>
+        <contentVersion>0.11.4.0.preview.0</contentVersion>
+        <panelizationSummary>
+          <containsEpubBubbles>false</containsEpubBubbles>
+          <containsImageBubbles>false</containsImageBubbles>
+        </panelizationSummary>
+        <imageLinks>
+          <smallThumbnail>http://books.google.com/books/content?id=WpdQAAAAMAAJ&amp;printsec=frontcover&amp;img=1&amp;zoom=5&amp;source=gbs_api</smallThumbnail>
+          <thumbnail>http://books.google.com/books/content?id=WpdQAAAAMAAJ&amp;printsec=frontcover&amp;img=1&amp;zoom=1&amp;source=gbs_api</thumbnail>
+        </imageLinks>
+        <language>en</language>
+        <previewLink>http://books.google.com.tr/books?id=WpdQAAAAMAAJ&amp;q=programming&amp;dq=programming&amp;hl=&amp;cd=5&amp;source=gbs_api</previewLink>
+        <infoLink>http://books.google.com.tr/books?id=WpdQAAAAMAAJ&amp;dq=programming&amp;hl=&amp;source=gbs_api</infoLink>
+        <canonicalVolumeLink>https://books.google.com/books/about/Unifying_Theories_of_Programming.html?hl=&amp;id=WpdQAAAAMAAJ</canonicalVolumeLink>
+      </volumeInfo>
+      <saleInfo>
+        <country>TR</country>
+        <saleability>NOT_FOR_SALE</saleability>
+        <isEbook>false</isEbook>
+      </saleInfo>
+      <accessInfo>
+        <country>TR</country>
+        <viewability>NO_PAGES</viewability>
+        <embeddable>false</embeddable>
+        <publicDomain>false</publicDomain>
+        <textToSpeechPermission>ALLOWED</textToSpeechPermission>
+        <epub>
+          <isAvailable>false</isAvailable>
+        </epub>
+        <pdf>
+          <isAvailable>false</isAvailable>
+        </pdf>
+        <webReaderLink>http://play.google.com/books/reader?id=WpdQAAAAMAAJ&amp;hl=&amp;source=gbs_api</webReaderLink>
+        <accessViewStatus>NONE</accessViewStatus>
+        <quoteSharingAllowed>false</quoteSharingAllowed>
+      </accessInfo>
+      <searchInfo>
+        <textSnippet>... &lt;b&gt;Programming&lt;/b&gt; BEN - ARI , M. , Mathematical Logic for Computer Science BEST , E. , Semantics of Sequential and Parallel Programs BIRD , R. , and DE MOOR , O. , The Algebra of &lt;b&gt;Programming&lt;/b&gt; BIRD , R. , and WADLER , P. , Introduction to&amp;nbsp;...</textSnippet>
       </searchInfo>
     </Volume>
   </Volumes>

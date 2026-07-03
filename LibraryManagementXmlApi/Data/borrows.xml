@@ -1,11 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Borrows>
-  <Borrow>
-    <Id>1</Id>
-    <BookId>1</BookId>
-    <MemberId>1</MemberId>
-    <BorrowDate>2025-01-10</BorrowDate>
-  </Borrow>
   <Borrow>
     <Id>2</Id>
     <BookId>2</BookId>
@@ -131,5 +125,17 @@
     <BookId>20</BookId>
     <MemberId>10</MemberId>
     <BorrowDate>2025-03-15</BorrowDate>
+  </Borrow>
+  <Borrow>
+    <Id>23</Id>
+    <BookId>3</BookId>
+    <MemberId>3</MemberId>
+    <BorrowDate>2026-07-02</BorrowDate>
+  </Borrow>
+  <Borrow>
+    <Id>24</Id>
+    <BookId>30</BookId>
+    <MemberId>13</MemberId>
+    <BorrowDate>2026-07-02</BorrowDate>
   </Borrow>
 </Borrows>

@@ -1,11 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <OpenLibrarySearch>
-  <numFound>112</numFound>
+  <numFound>109</numFound>
   <start>0</start>
   <numFoundExact>true</numFoundExact>
-  <num_found>112</num_found>
+  <num_found>109</num_found>
   <documentation_url>https://openlibrary.org/dev/docs/api/search</documentation_url>
-  <q>clean code</q>
+  <q>clean+code</q>
   <offset />
   <docs>
     <Item>
@@ -80,26 +80,6 @@
     </Item>
     <Item>
       <author_key>
-        <Item>OL11153947A</Item>
-      </author_key>
-      <author_name>
-        <Item>Elijah Lewis</Item>
-      </author_name>
-      <cover_edition_key>OL41866115M</cover_edition_key>
-      <cover_i>13170844</cover_i>
-      <ebook_access>no_ebook</ebook_access>
-      <edition_count>1</edition_count>
-      <first_publish_year>2020</first_publish_year>
-      <has_fulltext>false</has_fulltext>
-      <key>/works/OL30453215W</key>
-      <language>
-        <Item>eng</Item>
-      </language>
-      <public_scan_b>false</public_scan_b>
-      <title>Clean Code</title>
-    </Item>
-    <Item>
-      <author_key>
         <Item>OL2653686A</Item>
       </author_key>
       <author_name>
@@ -123,6 +103,26 @@
       </language>
       <public_scan_b>false</public_scan_b>
       <title>The clean coder</title>
+    </Item>
+    <Item>
+      <author_key>
+        <Item>OL11153947A</Item>
+      </author_key>
+      <author_name>
+        <Item>Elijah Lewis</Item>
+      </author_name>
+      <cover_edition_key>OL41866115M</cover_edition_key>
+      <cover_i>13170844</cover_i>
+      <ebook_access>no_ebook</ebook_access>
+      <edition_count>1</edition_count>
+      <first_publish_year>2020</first_publish_year>
+      <has_fulltext>false</has_fulltext>
+      <key>/works/OL30453215W</key>
+      <language>
+        <Item>eng</Item>
+      </language>
+      <public_scan_b>false</public_scan_b>
+      <title>Clean Code</title>
     </Item>
     <Item>
       <author_key>
@@ -546,6 +546,26 @@
     </Item>
     <Item>
       <author_key>
+        <Item>OL9580085A</Item>
+      </author_key>
+      <author_name>
+        <Item>Patrick Viafore</Item>
+      </author_name>
+      <cover_edition_key>OL33934860M</cover_edition_key>
+      <cover_i>12932198</cover_i>
+      <ebook_access>no_ebook</ebook_access>
+      <edition_count>3</edition_count>
+      <first_publish_year>2021</first_publish_year>
+      <has_fulltext>false</has_fulltext>
+      <key>/works/OL25332205W</key>
+      <language>
+        <Item>eng</Item>
+      </language>
+      <public_scan_b>false</public_scan_b>
+      <title>Robust Python</title>
+    </Item>
+    <Item>
+      <author_key>
         <Item>OL575675A</Item>
       </author_key>
       <author_name>
@@ -561,6 +581,23 @@
       </language>
       <public_scan_b>false</public_scan_b>
       <title>Clean coding in Borland C plusplus</title>
+    </Item>
+    <Item>
+      <author_key>
+        <Item>OL7633830A</Item>
+      </author_key>
+      <author_name>
+        <Item>Sunil Kapil</Item>
+      </author_name>
+      <cover_edition_key>OL27332196M</cover_edition_key>
+      <cover_i>8796749</cover_i>
+      <ebook_access>no_ebook</ebook_access>
+      <edition_count>1</edition_count>
+      <first_publish_year>2019</first_publish_year>
+      <has_fulltext>false</has_fulltext>
+      <key>/works/OL20152177W</key>
+      <public_scan_b>false</public_scan_b>
+      <title>Clean Python</title>
     </Item>
     <Item>
       <author_key>
@@ -597,6 +634,26 @@
       </language>
       <public_scan_b>false</public_scan_b>
       <title>F*ck It Smells - Clean Code in C#</title>
+    </Item>
+    <Item>
+      <author_key>
+        <Item>OL9523711A</Item>
+      </author_key>
+      <author_name>
+        <Item>Tom Hombergs</Item>
+      </author_name>
+      <cover_edition_key>OL33666429M</cover_edition_key>
+      <cover_i>13612930</cover_i>
+      <ebook_access>no_ebook</ebook_access>
+      <edition_count>4</edition_count>
+      <first_publish_year>2019</first_publish_year>
+      <has_fulltext>false</has_fulltext>
+      <key>/works/OL25219878W</key>
+      <language>
+        <Item>eng</Item>
+      </language>
+      <public_scan_b>false</public_scan_b>
+      <title>Get Your Hands Dirty on Clean Architecture</title>
     </Item>
     <Item>
       <author_key>
@@ -672,23 +729,21 @@
     </Item>
     <Item>
       <author_key>
-        <Item>OL9580085A</Item>
+        <Item>OL5234290A</Item>
       </author_key>
       <author_name>
-        <Item>Patrick Viafore</Item>
+        <Item>United States. National Recovery Administration</Item>
       </author_name>
-      <cover_edition_key>OL33934860M</cover_edition_key>
-      <cover_i>12932198</cover_i>
       <ebook_access>no_ebook</ebook_access>
-      <edition_count>3</edition_count>
-      <first_publish_year>2021</first_publish_year>
+      <edition_count>415</edition_count>
+      <first_publish_year>1933</first_publish_year>
       <has_fulltext>false</has_fulltext>
-      <key>/works/OL25332205W</key>
+      <key>/works/OL38971170W</key>
       <language>
         <Item>eng</Item>
       </language>
       <public_scan_b>false</public_scan_b>
-      <title>Robust Python</title>
+      <title>Hearing on code of fair practices and competition</title>
     </Item>
     <Item>
       <author_key>
@@ -753,23 +808,6 @@
     </Item>
     <Item>
       <author_key>
-        <Item>OL7633830A</Item>
-      </author_key>
-      <author_name>
-        <Item>Sunil Kapil</Item>
-      </author_name>
-      <cover_edition_key>OL27332196M</cover_edition_key>
-      <cover_i>8796749</cover_i>
-      <ebook_access>no_ebook</ebook_access>
-      <edition_count>1</edition_count>
-      <first_publish_year>2019</first_publish_year>
-      <has_fulltext>false</has_fulltext>
-      <key>/works/OL20152177W</key>
-      <public_scan_b>false</public_scan_b>
-      <title>Clean Python</title>
-    </Item>
-    <Item>
-      <author_key>
         <Item>OL7495529A</Item>
       </author_key>
       <author_name>
@@ -784,61 +822,6 @@
       <key>/works/OL19542982W</key>
       <public_scan_b>false</public_scan_b>
       <title>Reactive Programming with Swift 4: Build asynchronous reactive applications with easy-to-maintain and clean code using RxSwift and Xcode 9</title>
-    </Item>
-    <Item>
-      <author_key>
-        <Item>OL9523711A</Item>
-      </author_key>
-      <author_name>
-        <Item>Tom Hombergs</Item>
-      </author_name>
-      <cover_edition_key>OL33666429M</cover_edition_key>
-      <cover_i>13612930</cover_i>
-      <ebook_access>no_ebook</ebook_access>
-      <edition_count>4</edition_count>
-      <first_publish_year>2019</first_publish_year>
-      <has_fulltext>false</has_fulltext>
-      <key>/works/OL25219878W</key>
-      <language>
-        <Item>eng</Item>
-      </language>
-      <public_scan_b>false</public_scan_b>
-      <title>Get Your Hands Dirty on Clean Architecture</title>
-    </Item>
-    <Item>
-      <author_key>
-        <Item>OL7213600A</Item>
-      </author_key>
-      <author_name>
-        <Item>Uwe Post</Item>
-      </author_name>
-      <cover_edition_key>OL36657668M</cover_edition_key>
-      <cover_i>12549230</cover_i>
-      <ebook_access>no_ebook</ebook_access>
-      <edition_count>1</edition_count>
-      <first_publish_year>2021</first_publish_year>
-      <has_fulltext>false</has_fulltext>
-      <key>/works/OL27039653W</key>
-      <public_scan_b>false</public_scan_b>
-      <title>Besser coden</title>
-    </Item>
-    <Item>
-      <author_key>
-        <Item>OL5234290A</Item>
-      </author_key>
-      <author_name>
-        <Item>United States. National Recovery Administration</Item>
-      </author_name>
-      <ebook_access>no_ebook</ebook_access>
-      <edition_count>415</edition_count>
-      <first_publish_year>1933</first_publish_year>
-      <has_fulltext>false</has_fulltext>
-      <key>/works/OL38971170W</key>
-      <language>
-        <Item>eng</Item>
-      </language>
-      <public_scan_b>false</public_scan_b>
-      <title>Hearing on code of fair practices and competition</title>
     </Item>
     <Item>
       <author_key>
@@ -860,39 +843,38 @@
     </Item>
     <Item>
       <author_key>
-        <Item>OL7495529A</Item>
+        <Item>OL7213600A</Item>
       </author_key>
       <author_name>
-        <Item>Navdeep Singh</Item>
+        <Item>Uwe Post</Item>
       </author_name>
+      <cover_edition_key>OL36657668M</cover_edition_key>
+      <cover_i>12549230</cover_i>
       <ebook_access>no_ebook</ebook_access>
       <edition_count>1</edition_count>
-      <first_publish_year>2018</first_publish_year>
+      <first_publish_year>2021</first_publish_year>
       <has_fulltext>false</has_fulltext>
-      <key>/works/OL39660980W</key>
-      <language>
-        <Item>eng</Item>
-      </language>
+      <key>/works/OL27039653W</key>
       <public_scan_b>false</public_scan_b>
-      <title>Reactive Programming with Swift 4</title>
+      <title>Besser coden</title>
     </Item>
     <Item>
       <author_key>
-        <Item>OL8522458A</Item>
+        <Item>OL7488768A</Item>
       </author_key>
       <author_name>
-        <Item>Anton Angelov</Item>
+        <Item>Mike</Item>
       </author_name>
       <ebook_access>no_ebook</ebook_access>
-      <edition_count>2</edition_count>
-      <first_publish_year>2020</first_publish_year>
+      <edition_count>1</edition_count>
+      <first_publish_year>2025</first_publish_year>
       <has_fulltext>false</has_fulltext>
-      <key>/works/OL25521349W</key>
+      <key>/works/OL45632095W</key>
       <language>
         <Item>eng</Item>
       </language>
       <public_scan_b>false</public_scan_b>
-      <title>Design Patterns for High-Quality Automated Tests</title>
+      <title>Clean Code Programming Book - Software Engineering &amp; Coding Best Practices Guide, Agile Development Handbook, Programming Skills Improvement Book for Developers &amp; Computer Science Students</title>
     </Item>
     <Item>
       <author_key>
@@ -911,24 +893,6 @@
       </language>
       <public_scan_b>false</public_scan_b>
       <title>Flutter Clean Architecture</title>
-    </Item>
-    <Item>
-      <author_key>
-        <Item>OL9845431A</Item>
-      </author_key>
-      <author_name>
-        <Item>Matt Algore</Item>
-      </author_name>
-      <ebook_access>no_ebook</ebook_access>
-      <edition_count>1</edition_count>
-      <first_publish_year>2021</first_publish_year>
-      <has_fulltext>false</has_fulltext>
-      <key>/works/OL30849062W</key>
-      <language>
-        <Item>eng</Item>
-      </language>
-      <public_scan_b>false</public_scan_b>
-      <title>Python for Data Analysis</title>
     </Item>
     <Item>
       <author_key>
@@ -989,6 +953,60 @@
       </language>
       <public_scan_b>false</public_scan_b>
       <title>Mastering JavaScript Functional Programming</title>
+    </Item>
+    <Item>
+      <author_key>
+        <Item>OL7495529A</Item>
+      </author_key>
+      <author_name>
+        <Item>Navdeep Singh</Item>
+      </author_name>
+      <ebook_access>no_ebook</ebook_access>
+      <edition_count>1</edition_count>
+      <first_publish_year>2018</first_publish_year>
+      <has_fulltext>false</has_fulltext>
+      <key>/works/OL39660980W</key>
+      <language>
+        <Item>eng</Item>
+      </language>
+      <public_scan_b>false</public_scan_b>
+      <title>Reactive Programming with Swift 4</title>
+    </Item>
+    <Item>
+      <author_key>
+        <Item>OL8522458A</Item>
+      </author_key>
+      <author_name>
+        <Item>Anton Angelov</Item>
+      </author_name>
+      <ebook_access>no_ebook</ebook_access>
+      <edition_count>2</edition_count>
+      <first_publish_year>2020</first_publish_year>
+      <has_fulltext>false</has_fulltext>
+      <key>/works/OL25521349W</key>
+      <language>
+        <Item>eng</Item>
+      </language>
+      <public_scan_b>false</public_scan_b>
+      <title>Design Patterns for High-Quality Automated Tests</title>
+    </Item>
+    <Item>
+      <author_key>
+        <Item>OL9845431A</Item>
+      </author_key>
+      <author_name>
+        <Item>Matt Algore</Item>
+      </author_name>
+      <ebook_access>no_ebook</ebook_access>
+      <edition_count>1</edition_count>
+      <first_publish_year>2021</first_publish_year>
+      <has_fulltext>false</has_fulltext>
+      <key>/works/OL30849062W</key>
+      <language>
+        <Item>eng</Item>
+      </language>
+      <public_scan_b>false</public_scan_b>
+      <title>Python for Data Analysis</title>
     </Item>
     <Item>
       <author_key>
@@ -1153,6 +1171,26 @@
       </language>
       <public_scan_b>false</public_scan_b>
       <title>Scala Design Patterns</title>
+    </Item>
+    <Item>
+      <author_key>
+        <Item>OL7497148A</Item>
+      </author_key>
+      <author_name>
+        <Item>Gaurav Sood</Item>
+      </author_name>
+      <cover_edition_key>OL26836419M</cover_edition_key>
+      <cover_i>8511978</cover_i>
+      <ebook_access>no_ebook</ebook_access>
+      <edition_count>2</edition_count>
+      <first_publish_year>2016</first_publish_year>
+      <has_fulltext>false</has_fulltext>
+      <key>/works/OL19545820W</key>
+      <language>
+        <Item>eng</Item>
+      </language>
+      <public_scan_b>false</public_scan_b>
+      <title>Scala Test Driven Development</title>
     </Item>
     <Item>
       <ebook_access>no_ebook</ebook_access>
@@ -1468,51 +1506,6 @@
     </Item>
     <Item>
       <author_key>
-        <Item>OL45280A</Item>
-      </author_key>
-      <author_name>
-        <Item>Moses Maimonides</Item>
-      </author_name>
-      <cover_edition_key>OL13517107M</cover_edition_key>
-      <cover_i>5776578</cover_i>
-      <ebook_access>public</ebook_access>
-      <edition_count>176</edition_count>
-      <first_publish_year>1470</first_publish_year>
-      <has_fulltext>true</has_fulltext>
-      <ia>
-        <Item>sefermishnehtora048800</Item>
-        <Item>maimonideskiddus00maimuoft</Item>
-        <Item>ezehhalakhotmiy00maimgoog</Item>
-        <Item>codeofmaimonides0004maim</Item>
-      </ia>
-      <ia_collection>
-        <Item>americana</Item>
-        <Item>inlibrary</Item>
-        <Item>internetarchivebooks</Item>
-        <Item>printdisabled</Item>
-        <Item>robarts</Item>
-        <Item>toronto</Item>
-        <Item>trent_university</Item>
-        <Item>university_of_illinois_urbana-champaign</Item>
-        <Item>university_of_toronto</Item>
-      </ia_collection>
-      <key>/works/OL158334W</key>
-      <language>
-        <Item>ger</Item>
-        <Item>heb</Item>
-        <Item>eng</Item>
-        <Item>lat</Item>
-        <Item>spa</Item>
-        <Item>rus</Item>
-        <Item>hun</Item>
-      </language>
-      <lending_edition_s>OL26218403M</lending_edition_s>
-      <lending_identifier_s>sefermishnehtora048800</lending_identifier_s>
-      <public_scan_b>true</public_scan_b>
-      <title>Mishneh Torah (Codification of Talmudic laws)</title>
-    </Item>
-    <Item>
-      <author_key>
         <Item>OL5906872A</Item>
       </author_key>
       <author_name>
@@ -1664,6 +1657,24 @@
     </Item>
     <Item>
       <author_key>
+        <Item>OL10282951A</Item>
+      </author_key>
+      <author_name>
+        <Item>Swati Saxena</Item>
+      </author_name>
+      <ebook_access>no_ebook</ebook_access>
+      <edition_count>1</edition_count>
+      <first_publish_year>2019</first_publish_year>
+      <has_fulltext>false</has_fulltext>
+      <key>/works/OL45608170W</key>
+      <language>
+        <Item>eng</Item>
+      </language>
+      <public_scan_b>false</public_scan_b>
+      <title>Kotlin at a Glance</title>
+    </Item>
+    <Item>
+      <author_key>
         <Item>OL7494960A</Item>
         <Item>OL7964135A</Item>
       </author_key>
@@ -1702,37 +1713,6 @@
     </Item>
     <Item>
       <author_key>
-        <Item>OL7237685A</Item>
-      </author_key>
-      <author_name>
-        <Item>Alberta. Alberta Environmental Protection</Item>
-      </author_name>
-      <cover_edition_key>OL25904763M</cover_edition_key>
-      <cover_i>13388250</cover_i>
-      <ebook_access>public</ebook_access>
-      <edition_count>1</edition_count>
-      <first_publish_year>1997</first_publish_year>
-      <has_fulltext>true</has_fulltext>
-      <ia>
-        <Item>codeofpracticefo00albe_29</Item>
-      </ia>
-      <ia_collection>
-        <Item>albertagovernmentpublications</Item>
-        <Item>governmentpublications</Item>
-        <Item>toronto</Item>
-        <Item>university_of_alberta_libraries</Item>
-      </ia_collection>
-      <key>/works/OL17328815W</key>
-      <language>
-        <Item>eng</Item>
-      </language>
-      <lending_edition_s>OL25904763M</lending_edition_s>
-      <lending_identifier_s>codeofpracticefo00albe_29</lending_identifier_s>
-      <public_scan_b>true</public_scan_b>
-      <title>Code of practice for tanker truck washing facilities</title>
-    </Item>
-    <Item>
-      <author_key>
         <Item>OL47374A</Item>
       </author_key>
       <author_name>
@@ -1748,24 +1728,6 @@
       </language>
       <public_scan_b>false</public_scan_b>
       <title>Providing for consideration of the bill (H.R. 2021) to amend the Clean Air Act regarding air pollution from Outer Continental Shelf activities, and providing for consideration of the bill (H.R. 1249) to amend title 35, United States Code, to provide for patent reform</title>
-    </Item>
-    <Item>
-      <author_key>
-        <Item>OL5493382A</Item>
-      </author_key>
-      <author_name>
-        <Item>United States. Bureau of Adult, Vocational and Library Programs.</Item>
-      </author_name>
-      <ebook_access>no_ebook</ebook_access>
-      <edition_count>1</edition_count>
-      <first_publish_year>1969</first_publish_year>
-      <has_fulltext>false</has_fulltext>
-      <key>/works/OL12444594W</key>
-      <language>
-        <Item>eng</Item>
-      </language>
-      <public_scan_b>false</public_scan_b>
-      <title>Building custodian, (D.O.T. occupational code 382.884)</title>
     </Item>
     <Item>
       <author_key>
@@ -1787,36 +1749,6 @@
     </Item>
     <Item>
       <author_key>
-        <Item>OL15251230A</Item>
-      </author_key>
-      <author_name>
-        <Item>United States.: National Recovery Administration</Item>
-      </author_name>
-      <cover_edition_key>OL61418881M</cover_edition_key>
-      <cover_i>15186225</cover_i>
-      <ebook_access>public</ebook_access>
-      <edition_count>1</edition_count>
-      <first_publish_year>1934</first_publish_year>
-      <has_fulltext>true</has_fulltext>
-      <ia>
-        <Item>codeoffaircompet7555unit</Item>
-      </ia>
-      <ia_collection>
-        <Item>americana</Item>
-        <Item>ufnra</Item>
-        <Item>univ_florida_smathers</Item>
-      </ia_collection>
-      <key>/works/OL45021445W</key>
-      <language>
-        <Item>eng</Item>
-      </language>
-      <lending_edition_s>OL61418881M</lending_edition_s>
-      <lending_identifier_s>codeoffaircompet7555unit</lending_identifier_s>
-      <public_scan_b>true</public_scan_b>
-      <title>Code of fair competition for the cleanser manufacturing industry as approved on September 1, 1934</title>
-    </Item>
-    <Item>
-      <author_key>
         <Item>OL4381532A</Item>
       </author_key>
       <author_name>
@@ -1832,52 +1764,6 @@
       </language>
       <public_scan_b>false</public_scan_b>
       <title>Food and home cookery</title>
-    </Item>
-    <Item>
-      <author_key>
-        <Item>OL15251230A</Item>
-      </author_key>
-      <author_name>
-        <Item>United States.: National Recovery Administration</Item>
-      </author_name>
-      <ebook_access>public</ebook_access>
-      <edition_count>1</edition_count>
-      <first_publish_year>1934</first_publish_year>
-      <has_fulltext>true</has_fulltext>
-      <ia>
-        <Item>codeoffaircompet3106unit</Item>
-      </ia>
-      <ia_collection>
-        <Item>americana</Item>
-        <Item>ufnra</Item>
-        <Item>univ_florida_smathers</Item>
-      </ia_collection>
-      <key>/works/OL43148278W</key>
-      <language>
-        <Item>eng</Item>
-      </language>
-      <lending_edition_s>OL58766068M</lending_edition_s>
-      <lending_identifier_s>codeoffaircompet3106unit</lending_identifier_s>
-      <public_scan_b>true</public_scan_b>
-      <title>Code of fair competition for the broom manufacturing industry as approved on June 18, 1934</title>
-    </Item>
-    <Item>
-      <author_key>
-        <Item>OL4586149A</Item>
-      </author_key>
-      <author_name>
-        <Item>Ohio</Item>
-      </author_name>
-      <ebook_access>no_ebook</ebook_access>
-      <edition_count>1</edition_count>
-      <first_publish_year>1997</first_publish_year>
-      <has_fulltext>false</has_fulltext>
-      <key>/works/OL11017044W</key>
-      <language>
-        <Item>eng</Item>
-      </language>
-      <public_scan_b>false</public_scan_b>
-      <title>Specific safety requirements of the Ohio Bureau of Workers' Compensation, Division of Safety and Hygiene</title>
     </Item>
     <Item>
       <author_key>
@@ -1898,24 +1784,6 @@
       </language>
       <public_scan_b>false</public_scan_b>
       <title>D.C. Justice Reform Act of 1992; efforts in the D.C. Omnibus Anticrime Act of 1992; and remove gender specific references from D.C. Code</title>
-    </Item>
-    <Item>
-      <author_key>
-        <Item>OL2351086A</Item>
-      </author_key>
-      <author_name>
-        <Item>American Foundrymen's Society. Industrial Hygiene Codes Committee.</Item>
-      </author_name>
-      <ebook_access>no_ebook</ebook_access>
-      <edition_count>1</edition_count>
-      <first_publish_year>1938</first_publish_year>
-      <has_fulltext>false</has_fulltext>
-      <key>/works/OL7650458W</key>
-      <language>
-        <Item>eng</Item>
-      </language>
-      <public_scan_b>false</public_scan_b>
-      <title>... Tentative recommended good practice code and handbook on the fundamentals of design, construction, operation, and maintenance of exhaust systems</title>
     </Item>
     <Item>
       <author_key>
@@ -1952,6 +1820,110 @@
       </language>
       <public_scan_b>false</public_scan_b>
       <title>Providing for consideration of the bill (H.R. 3221) moving the United States toward greater energy independence and security, developing innovative new technologies, reducing carbon emissions, creating green jobs, protecting consumers, increasing clean renewable energy production, and modernizing our energy infrastructure, and for consideration of the bill (H.R. 2776) to amend the Internal Revenue Code of 1986 to provide tax incentives for the production of renewable energy and energy conservation</title>
+    </Item>
+    <Item>
+      <author_key>
+        <Item>OL8139182A</Item>
+      </author_key>
+      <author_name>
+        <Item>Houghton Mifflin Company Staff</Item>
+      </author_name>
+      <cover_edition_key>OL37452164M</cover_edition_key>
+      <cover_i>13211255</cover_i>
+      <ebook_access>borrowable</ebook_access>
+      <edition_count>61</edition_count>
+      <first_publish_year>2004</first_publish_year>
+      <has_fulltext>true</has_fulltext>
+      <ia>
+        <Item>houghtonmifflins0000houg_h3b0</Item>
+        <Item>houghtonmifflins0000houg_p8c8</Item>
+        <Item>houghtonmifflins0000houg_e5o4</Item>
+        <Item>houghtonmifflins0000houg_z1f4</Item>
+      </ia>
+      <ia_collection>
+        <Item>inlibrary</Item>
+        <Item>internetarchivebooks</Item>
+        <Item>printdisabled</Item>
+      </ia_collection>
+      <key>/works/OL27468155W</key>
+      <language>
+        <Item>eng</Item>
+      </language>
+      <lending_edition_s>OL37452161M</lending_edition_s>
+      <lending_identifier_s>houghtonmifflins0000houg_h3b0</lending_identifier_s>
+      <public_scan_b>false</public_scan_b>
+      <title>Houghton Mifflin Social Studies</title>
+    </Item>
+    <Item>
+      <author_key>
+        <Item>OL6839743A</Item>
+      </author_key>
+      <author_name>
+        <Item>Marijn Haverbeke</Item>
+      </author_name>
+      <cover_i>7082166</cover_i>
+      <ebook_access>public</ebook_access>
+      <edition_count>11</edition_count>
+      <first_publish_year>2009</first_publish_year>
+      <has_fulltext>true</has_fulltext>
+      <ia>
+        <Item>2018eloquentjavascript</Item>
+        <Item>eloquentjavascri0000have_t2s7</Item>
+      </ia>
+      <ia_collection>
+        <Item>folkscanomy</Item>
+        <Item>folkscanomy_computer</Item>
+        <Item>inlibrary</Item>
+        <Item>internetarchivebooks</Item>
+        <Item>printdisabled</Item>
+        <Item>programming_books</Item>
+      </ia_collection>
+      <key>/works/OL15444205W</key>
+      <language>
+        <Item>eng</Item>
+      </language>
+      <lending_edition_s>OL26832992M</lending_edition_s>
+      <lending_identifier_s>2018eloquentjavascript</lending_identifier_s>
+      <public_scan_b>true</public_scan_b>
+      <title>Eloquent Javascript</title>
+    </Item>
+    <Item>
+      <author_key>
+        <Item>OL7518877A</Item>
+      </author_key>
+      <author_name>
+        <Item>Chip Huyen</Item>
+      </author_name>
+      <cover_edition_key>OL54058212M</cover_edition_key>
+      <cover_i>15091156</cover_i>
+      <ebook_access>no_ebook</ebook_access>
+      <edition_count>2</edition_count>
+      <first_publish_year>2024</first_publish_year>
+      <has_fulltext>false</has_fulltext>
+      <key>/works/OL39671094W</key>
+      <language>
+        <Item>eng</Item>
+        <Item>ita</Item>
+      </language>
+      <public_scan_b>false</public_scan_b>
+      <title>AI Engineering</title>
+    </Item>
+    <Item>
+      <author_key>
+        <Item>OL8585930A</Item>
+      </author_key>
+      <author_name>
+        <Item>Saša Milivojev</Item>
+      </author_name>
+      <cover_edition_key>OL32307206M</cover_edition_key>
+      <cover_i>10932185</cover_i>
+      <ebook_access>no_ebook</ebook_access>
+      <edition_count>3</edition_count>
+      <first_publish_year>2011</first_publish_year>
+      <has_fulltext>false</has_fulltext>
+      <key>/works/OL24394500W</key>
+      <public_scan_b>false</public_scan_b>
+      <title>DEČAK IZ ŽUTE KUĆE</title>
     </Item>
   </docs>
 </OpenLibrarySearch>

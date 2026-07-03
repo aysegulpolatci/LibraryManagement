@@ -1,277 +1,284 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Books>
   <Book>
+    <Id>1</Id>
+    <Title>C++ Programming</Title>
+    <Author>Tom Clark</Author>
+    <Year>2021</Year>
+    <Category>General</Category>
+  </Book>
+  <Book>
     <Id>2</Id>
-    <Title>The Dram-shop</Title>
-    <Author>Émile Zola</Author>
-    <Year>1897</Year>
-    <Category>Expurgated books</Category>
+    <Title>Computer Literature Bibliography: 1964-1967</Title>
+    <Author>W. W. Youden</Author>
+    <Year>1965</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>3</Id>
-    <Title>The Works of William Shakespeare: Timon of Athens. Julius Caesar. Macbeth. Hamlet</Title>
-    <Author>William Shakespeare</Author>
-    <Year>1892</Year>
-    <Category>General</Category>
+    <Title>Computer Literature Bibliography: 1946-1963</Title>
+    <Author>W. W. Youden</Author>
+    <Year>1965</Year>
+    <Category>Computer science</Category>
   </Book>
   <Book>
     <Id>4</Id>
-    <Title>The Works of William Shakespeare: Hamlet</Title>
-    <Author>William Shakespeare</Author>
-    <Year>1894</Year>
-    <Category>General</Category>
+    <Title>Understanding Programming Languages</Title>
+    <Author>M. Ben-Ari</Author>
+    <Year>1996</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>5</Id>
-    <Title>The Works of William Shakespeare</Title>
-    <Author>William Shakespeare</Author>
-    <Year>1894</Year>
-    <Category>General</Category>
+    <Title>A Selected Annotated Bibliography on the Analysis of Water Resource Systems</Title>
+    <Author>Unknown</Author>
+    <Year>1969</Year>
+    <Category>Water resources development</Category>
   </Book>
   <Book>
     <Id>6</Id>
-    <Title>The dram-shop. (Engl. version). Ed. by E.A. Vizetelly</Title>
-    <Author>Émile Édouard C.A. Zola</Author>
-    <Year>1897</Year>
-    <Category>General</Category>
+    <Title>Programming in Martin-Löf's Type Theory</Title>
+    <Author>Bengt Nordström</Author>
+    <Year>1990</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>7</Id>
-    <Title>Provisions of Dram Shop Acts in 22 States</Title>
-    <Author>Illinois. General Assembly. Legislative Council</Author>
-    <Year>1964</Year>
-    <Category>Alcohol</Category>
+    <Title>Unifying Theories of Programming</Title>
+    <Author>Charles Antony Richard Hoare</Author>
+    <Year>1998</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>8</Id>
-    <Title>Laxton's Price Book</Title>
-    <Author>Unknown</Author>
-    <Year>1877</Year>
-    <Category>General</Category>
+    <Title>Library of Congress Subject Headings</Title>
+    <Author>Library of Congress</Author>
+    <Year>1992</Year>
+    <Category>Subject headings, Library of Congress</Category>
   </Book>
   <Book>
     <Id>9</Id>
-    <Title>Hamlet</Title>
-    <Author>William Shakespeare</Author>
-    <Year>1877</Year>
-    <Category>General</Category>
+    <Title>The C# Programming Language (Covering C# 4.0)</Title>
+    <Author>Anders Hejlsberg</Author>
+    <Year>2010</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>10</Id>
-    <Title>LAXTON'S PRICE BOOK FOR ARCHITECTS, BUILDERS,ENGINEERS &amp; CONTRACTORS 1879</Title>
-    <Author>Unknown</Author>
-    <Year>1879</Year>
-    <Category>General</Category>
+    <Title>Borland C++ 4.0 Programming for Windows</Title>
+    <Author>Paul Yao</Author>
+    <Year>1994</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>11</Id>
-    <Title>Laxton's Builders' Price Book</Title>
-    <Author>Unknown</Author>
-    <Year>1895</Year>
-    <Category>General</Category>
+    <Title>Planning Extreme Programming</Title>
+    <Author>Kent Beck</Author>
+    <Year>2001</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>12</Id>
-    <Title>Design and Evaluation of an Optical CPU-DRAM Interconnect</Title>
-    <Author>Amit Hadke</Author>
-    <Year>2009</Year>
-    <Category>General</Category>
+    <Title>Fundamentals of Structured Programming Using FORTRAN with SF/k and WATFIV-S</Title>
+    <Author>Richard C. Holt</Author>
+    <Year>1977</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>13</Id>
-    <Title>Biennial Report of the Attorney General to the Governor of Illinois</Title>
-    <Author>Illinois. Attorney General's Office</Author>
-    <Year>1900</Year>
-    <Category>Attorneys general's opinions</Category>
+    <Title>CICS Application and System Programming</Title>
+    <Author>Barry K. Nirmal</Author>
+    <Year>1992</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>14</Id>
-    <Title>The Revised Statutes of the State of Illinois. 1882</Title>
-    <Author>Illinois</Author>
-    <Year>1882</Year>
-    <Category>Law</Category>
+    <Title>Programming Languages and Systems</Title>
+    <Author>Pierpaolo Degano</Author>
+    <Year>2003</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>15</Id>
-    <Title>Biennial Report of the Attorney General of the State of Illinois</Title>
-    <Author>Illinois. Attorney General's Office</Author>
-    <Year>1900</Year>
-    <Category>Attorneys general's opinions</Category>
+    <Title>Perl CGI Programming</Title>
+    <Author>Erik Strom</Author>
+    <Year>1997</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>16</Id>
-    <Title>A History of Monmouth and Ocean Counties</Title>
-    <Author>Edwin Salter</Author>
-    <Year>1890</Year>
-    <Category>Frontier and pioneer life</Category>
+    <Title>Learning C# by Programming Games</Title>
+    <Author>Arjan Egges</Author>
+    <Year>2013</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>17</Id>
-    <Title>American Observer Medical Monthly</Title>
-    <Author>Unknown</Author>
-    <Year>1875</Year>
-    <Category>General</Category>
+    <Title>Beginner's Step-by-Step Coding Course</Title>
+    <Author>DK</Author>
+    <Year>2026</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>18</Id>
-    <Title>The Farmers' and country gentleman's almanack, ed. by H. Kains-Jackson</Title>
-    <Author>Henry Kains- Jackson</Author>
-    <Year>1873</Year>
-    <Category>General</Category>
+    <Title>Mastering JavaScript Functional Programming</Title>
+    <Author>Federico Kereki</Author>
+    <Year>2023</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>19</Id>
-    <Title>Pharmaceutical Record</Title>
-    <Author>Unknown</Author>
-    <Year>1888</Year>
-    <Category>Pharmacy</Category>
+    <Title>Real-time Systems and Their Programming Languages</Title>
+    <Author>Alan Burns</Author>
+    <Year>1990</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>20</Id>
-    <Title>Albany Law Journal</Title>
-    <Author>Unknown</Author>
-    <Year>1887</Year>
-    <Category>Law</Category>
+    <Title>Beginning Programming</Title>
+    <Author>Adrian Kingsley-Hughes</Author>
+    <Year>2005</Year>
+    <Category>General</Category>
   </Book>
   <Book>
     <Id>21</Id>
-    <Title>The Future of Computer Science Research in the U.S.</Title>
-    <Author>United States. Congress. House. Committee on Science</Author>
-    <Year>2005</Year>
-    <Category>Computers</Category>
-  </Book>
-  <Book>
-    <Id>22</Id>
-    <Title>The Magic of Computer Science</Title>
-    <Author>Donald Kossmann</Author>
-    <Year>2021</Year>
-    <Category>Computers</Category>
-  </Book>
-  <Book>
-    <Id>23</Id>
-    <Title>Encyclopedia of Computer Science</Title>
-    <Author>Edwin D. Reilly</Author>
-    <Year>1993</Year>
-    <Category>Computers</Category>
-  </Book>
-  <Book>
-    <Id>24</Id>
-    <Title>Computer Science Principles</Title>
-    <Author>Kevin Hare</Author>
-    <Year>2022</Year>
-    <Category>Computers</Category>
-  </Book>
-  <Book>
-    <Id>25</Id>
-    <Title>Computer Science</Title>
-    <Author>L. Goldschlager</Author>
-    <Year>1988</Year>
-    <Category>Computers</Category>
-  </Book>
-  <Book>
-    <Id>26</Id>
     <Title>Introduction to Computer Science</Title>
     <Author>ITL Education Solutions Limited</Author>
     <Year>2011</Year>
     <Category>Computers</Category>
   </Book>
   <Book>
+    <Id>22</Id>
+    <Title>Encyclopedia of Computer Science</Title>
+    <Author>Edwin D. Reilly</Author>
+    <Year>1993</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>23</Id>
+    <Title>The Future of Computer Science Research in the U.S.</Title>
+    <Author>United States. Congress. House. Committee on Science</Author>
+    <Year>2005</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>24</Id>
+    <Title>The Magic of Computer Science</Title>
+    <Author>Donald Kossmann</Author>
+    <Year>2021</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>25</Id>
+    <Title>Fundamental Concepts In Computer Science</Title>
+    <Author>Erol Gelenbe</Author>
+    <Year>2009</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>26</Id>
+    <Title>Foundations of Computer Science</Title>
+    <Author>Ashok Arora</Author>
+    <Year>2006</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
     <Id>27</Id>
-    <Title>The Second Age of Computer Science</Title>
-    <Author>Subrata Dasgupta</Author>
-    <Year>2018</Year>
+    <Title>Computer Science</Title>
+    <Author>Ian Sinclair</Author>
+    <Year>2014</Year>
     <Category>Computers</Category>
   </Book>
   <Book>
     <Id>28</Id>
+    <Title>Computing Handbook, Third Edition</Title>
+    <Author>Teofilo Gonzalez</Author>
+    <Year>2014</Year>
+    <Category>Mathematics</Category>
+  </Book>
+  <Book>
+    <Id>29</Id>
+    <Title>Computer Science Illuminated</Title>
+    <Author>Nell Dale</Author>
+    <Year>2009</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>30</Id>
+    <Title>An Introduction to Computer Science</Title>
+    <Author>Jean-Paul Tremblay</Author>
+    <Year>1981</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>31</Id>
     <Title>Past, Present and Future of Computing Education Research</Title>
     <Author>Mikko Apiola</Author>
     <Year>2023</Year>
     <Category>Education</Category>
   </Book>
   <Book>
-    <Id>29</Id>
-    <Title>Great Ideas in Computer Science, second edition</Title>
-    <Author>Alan W. Biermann</Author>
-    <Year>1997</Year>
-    <Category>Computers</Category>
-  </Book>
-  <Book>
-    <Id>30</Id>
-    <Title>The Making of a New Science</Title>
-    <Author>Giorgio Ausiello</Author>
-    <Year>2018</Year>
-    <Category>Computers</Category>
-  </Book>
-  <Book>
-    <Id>31</Id>
-    <Title>Engineering the Computer Science and IT</Title>
-    <Author>Safeeullah Soomro</Author>
-    <Year>2009</Year>
-    <Category>Computers</Category>
-  </Book>
-  <Book>
     <Id>32</Id>
-    <Title>Essential Computational Thinking</Title>
-    <Author>Ricky J. Sethi</Author>
-    <Year>2020</Year>
-    <Category>Computers</Category>
+    <Title>Encyclopedia of Computer Science and Technology</Title>
+    <Author>Unknown</Author>
+    <Year>1975</Year>
+    <Category>Computer science</Category>
   </Book>
   <Book>
     <Id>33</Id>
-    <Title>Computer Science Illuminated</Title>
-    <Author>Nell Dale</Author>
-    <Year>2023</Year>
-    <Category>Computers</Category>
+    <Title>Computer Science and Engineering—Theory and Applications</Title>
+    <Author>Mauricio A. Sanchez</Author>
+    <Year>2018</Year>
+    <Category>Technology &amp; Engineering</Category>
   </Book>
   <Book>
     <Id>34</Id>
-    <Title>Basics of a Computer Science</Title>
-    <Author>Mustafa Ali</Author>
-    <Year>2024</Year>
-    <Category>Business &amp; Economics</Category>
+    <Title>Schaum's Outline of Principles of Computer Science</Title>
+    <Author>Paul Tymann</Author>
+    <Year>2008</Year>
+    <Category>Study Aids</Category>
   </Book>
   <Book>
     <Id>35</Id>
-    <Title>Principles of Computer Science</Title>
-    <Author>Joshua Crotts</Author>
-    <Year>2023</Year>
-    <Category>Computers</Category>
+    <Title>Advances in Computer Science for Engineering and Education</Title>
+    <Author>Zhengbing Hu</Author>
+    <Year>2018</Year>
+    <Category>Technology &amp; Engineering</Category>
   </Book>
   <Book>
     <Id>36</Id>
-    <Title>Exploring Computer Science with Scheme</Title>
-    <Author>Oliver Grillmeyer</Author>
-    <Year>1998</Year>
+    <Title>Software Engineering: Principles and Practices, 2nd Edition</Title>
+    <Author>Khurana Rohit</Author>
+    <Year>2010</Year>
     <Category>Computers</Category>
   </Book>
   <Book>
     <Id>37</Id>
-    <Title>Advances in Intelligent Systems, Computer Science and Digital Economics II</Title>
-    <Author>Zhengbing Hu</Author>
-    <Year>2021</Year>
-    <Category>Technology &amp; Engineering</Category>
+    <Title>Software Engineering for Image Processing Systems</Title>
+    <Author>Philip A. Laplante</Author>
+    <Year>2003</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>38</Id>
-    <Title>Library of Congress Subject Headings</Title>
-    <Author>Library of Congress</Author>
-    <Year>2010</Year>
-    <Category>Subject headings, Library of Congress</Category>
-  </Book>
-  <Book>
-    <Id>39</Id>
-    <Title>Problem Solving and Critical Thinking for Computer Science Educators</Title>
-    <Author>Cathleen A. Norris</Author>
-    <Year>1991</Year>
-    <Category>Computer literacy</Category>
-  </Book>
-  <Book>
-    <Id>40</Id>
     <Title>YAZILIM MÜHENDİSLİĞİNDE MODERN YAKLAŞIMLAR - Modern Approaches in Software Engineering</Title>
     <Author>Fatih Yücalar</Author>
     <Year>2000</Year>
     <Category>Education</Category>
+  </Book>
+  <Book>
+    <Id>39</Id>
+    <Title>Foundations of Software Engineering</Title>
+    <Author>Ashfaque Ahmed</Author>
+    <Year>2016</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>40</Id>
+    <Title>Software Engineering</Title>
+    <Author>Ian Sommerville</Author>
+    <Year>1982</Year>
+    <Category>Computers</Category>
   </Book>
   <Book>
     <Id>41</Id>
@@ -282,65 +289,44 @@
   </Book>
   <Book>
     <Id>42</Id>
-    <Title>Software Engineering Foundations</Title>
-    <Author>Yingxu Wang</Author>
-    <Year>2007</Year>
-    <Category>Computers</Category>
-  </Book>
-  <Book>
-    <Id>43</Id>
-    <Title>Software Engineering for Image Processing Systems</Title>
-    <Author>Philip A. Laplante</Author>
-    <Year>2003</Year>
-    <Category>Computers</Category>
-  </Book>
-  <Book>
-    <Id>44</Id>
-    <Title>Experimentation in Software Engineering</Title>
-    <Author>Claes Wohlin</Author>
-    <Year>2024</Year>
-    <Category>Computers</Category>
-  </Book>
-  <Book>
-    <Id>45</Id>
-    <Title>Effective Methods for Software Engineering</Title>
-    <Author>Boyd L. Summers</Author>
-    <Year>2020</Year>
-    <Category>Software engineering</Category>
-  </Book>
-  <Book>
-    <Id>46</Id>
-    <Title>The New Software Engineering</Title>
-    <Author>Sue A. Conger</Author>
-    <Year>1994</Year>
-    <Category>Computers</Category>
-  </Book>
-  <Book>
-    <Id>47</Id>
-    <Title>Engineer Your Software!</Title>
-    <Author>Scott A. Whitmire</Author>
-    <Year>2022</Year>
-    <Category>Technology &amp; Engineering</Category>
-  </Book>
-  <Book>
-    <Id>48</Id>
-    <Title>Software Engineering</Title>
-    <Author>Elvis Foster</Author>
-    <Year>2021</Year>
-    <Category>Computers</Category>
-  </Book>
-  <Book>
-    <Id>49</Id>
     <Title>Database Design Using Entity-Relationship Diagrams</Title>
     <Author>Sikha Bagui</Author>
     <Year>2003</Year>
     <Category>Computers</Category>
   </Book>
   <Book>
-    <Id>50</Id>
-    <Title>Kürk Mantolu Madonna</Title>
-    <Author>Sabahattin Ali</Author>
-    <Year>1943</Year>
-    <Category>Edebi Kurgu</Category>
+    <Id>43</Id>
+    <Title>Software Engineering Foundations</Title>
+    <Author>Yingxu Wang</Author>
+    <Year>2007</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>44</Id>
+    <Title>A Discipline of Software Engineering</Title>
+    <Author>B. Walraet</Author>
+    <Year>2014</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>45</Id>
+    <Title>What Every Engineer Should Know about Software Engineering</Title>
+    <Author>Philip A. Laplante</Author>
+    <Year>2007</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>46</Id>
+    <Title>Experimentation in Software Engineering</Title>
+    <Author>Claes Wohlin</Author>
+    <Year>2024</Year>
+    <Category>Computers</Category>
+  </Book>
+  <Book>
+    <Id>47</Id>
+    <Title>Effective Methods for Software Engineering</Title>
+    <Author>Boyd Summers</Author>
+    <Year>2020</Year>
+    <Category>Computers</Category>
   </Book>
 </Books>
